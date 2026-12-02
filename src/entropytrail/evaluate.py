@@ -84,6 +84,8 @@ def eval_units(units: list[Path], *, render_fn: Callable[[str | None, Path], dic
             return
         batch = list(pending)
         pending.clear()
+        from entropytrail.pause import wait_if_paused
+        wait_if_paused()
         try:
             img = image_embedder.embed([p for u in batch for p in
                                         (u / "eval.partial" / "load.png", u / "eval.partial" / "interact.png")])

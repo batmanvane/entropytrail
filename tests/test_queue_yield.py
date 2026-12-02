@@ -1,5 +1,4 @@
 import importlib.util
-import signal
 from pathlib import Path
 
 spec = importlib.util.spec_from_file_location("queue_yield", Path(__file__).parents[1] / "scripts" / "queue_yield.py")
@@ -15,13 +14,15 @@ def test_cpu_seconds():
 
 
 def run(monkeypatch, tmp_path, frames, big=False):
-    """frames: list of (now, runner cpu seconds); returns the signals sent to the et job."""
+    """frames: list of (now, runner cpu seconds); returns the pause on/off sequence."""
     sent, calls = [], []
     monkeypatch.setattr(qy, "FLAG", tmp_path / "flag")
+    monkeypatch.setattr(qy, "PAUSE_FILE", tmp_path / "pause")
     monkeypatch.setattr(qy, "log", lambda m: None)
     monkeypatch.setattr(qy, "ollama_big", lambda: big)
     monkeypatch.setattr(qy, "queue_loaded", lambda: True)
-    monkeypatch.setattr(qy, "signal_all", lambda pids, sig: sent.append((tuple(pids), sig)))
+    real = qy.set_pause
+    monkeypatch.setattr(qy, "set_pause", lambda on: (sent.append(on), real(on)))
     monkeypatch.setattr(qy.subprocess, "run", lambda args, **k: calls.append(args[-1]))
     dog = qy.Watchdog()
     for now, cpu in frames:
@@ -35,7 +36,7 @@ def run(monkeypatch, tmp_path, frames, big=False):
 def test_freeze_while_busy_and_continue_after_idle(monkeypatch, tmp_path):
     frames = [(0, 10.0), (1, 10.2), (2, 10.4), (30, 10.4), (62, 10.4)]
     sent, _ = run(monkeypatch, tmp_path, frames)
-    assert sent == [((22,), signal.SIGSTOP), ((22,), signal.SIGCONT)]
+    assert sent == [True, False]
 
 
 def test_idle_runner_never_freezes(monkeypatch, tmp_path):
@@ -46,3 +47,17 @@ def test_idle_runner_never_freezes(monkeypatch, tmp_path):
 def test_large_model_stops_queue(monkeypatch, tmp_path):
     _, calls = run(monkeypatch, tmp_path, [(0, 10.0), (1, 10.0)], big=True)
     assert calls == ["stop"]
+
+
+def test_wait_if_paused(monkeypatch, tmp_path):
+    import threading
+    from entropytrail import pause
+    f = tmp_path / "p"
+    monkeypatch.setattr(pause, "PAUSE_FILE", f)
+    assert pause.wait_if_paused() == 0.0
+    f.touch()
+    threading.Timer(0.3, f.unlink).start()
+    assert pause.wait_if_paused(poll_s=0.05) >= 0.25
+    f.touch()
+    assert pause.wait_if_paused(should_stop=lambda: True) < 0.1
+    f.unlink()

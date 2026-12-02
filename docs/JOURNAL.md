@@ -157,3 +157,11 @@ Studio's services (TurboBlade, WEM demo) and continues 60 s after Ollama is idle
 model (MLX server or Ollama model >= 60 GB) stops the queue completely until 5 min after it is
 gone. GPU work cannot be prioritised on macOS, so freezing is the only way to give the
 services full speed. Seeds are fixed, so results are unaffected. First real yield 19:54-19:58.
+
+Correction the same evening: freezing the job with SIGSTOP is not safe for MLX — after one
+freeze the T = 0.7 grid skip check died with `[METAL] Command buffer execution failed: GPU
+Timeout Error` (no data lost; only the skip check ran). The watchdog now uses a cooperative
+pause (`src/entropytrail/pause.py`): while `~/.config/entropytrail/yield-pause` exists, a job
+waits after the current token (generation), unit (rescore) or batch (eval). Live check with the
+9B model: 400 tokens with and without a 20 s pause in the middle gave identical tokens and
+entropies; the pause is excluded from `seconds`/tokens_per_s.

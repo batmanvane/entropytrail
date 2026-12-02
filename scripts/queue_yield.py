@@ -2,18 +2,20 @@
 
 The queue runs around the clock but gives way to the Studio's interactive LLM services
 (TurboBlade gateway/bridge, WEM demo and anything else on Ollama). The GPU has no process
-priorities on macOS, so instead of `nice` the running `et` job is frozen:
+priorities on macOS, so instead of `nice` the running `et` job pauses:
 
 * soft yield: while an `ollama runner` uses CPU (= is generating; idle runners use ~0),
-  the `et run-window|eval|rescore` process gets SIGSTOP; after IDLE_S seconds without
-  Ollama activity it gets SIGCONT and continues exactly where it stopped (seeds are fixed,
-  so outputs do not change; only tokens_per_s in meta.json includes the pause).
+  the pause file of src/entropytrail/pause.py exists: the running `et` job waits at its
+  next safe point (after the current token, unit or eval batch) with the GPU idle; IDLE_S
+  seconds after Ollama falls quiet the file is removed and the job continues where it
+  stopped. Outputs do not change; the pause is not counted in tokens_per_s. (SIGSTOP is
+  not safe for MLX: the GPU then times out waiting for the frozen process, 2026-12-02.)
 * hard yield: while a large model needs the memory (an MLX server: mlx-serve, paged-moe,
   mlx_lm.server; or an Ollama model >= BIG_GB), the queue is stopped completely with
   `queue-window.sh stop` (frees the ~20 GB of the 9B model) and restarted with
   `queue-window.sh start --force` after HARD_CLEAR_S seconds without such a model.
 * manual pause: while ~/.config/entropytrail/queue-paused exists (`queue-window.sh pause`),
-  the watchdog does nothing except never leaving a job frozen.
+  the watchdog does nothing except never leaving the pause file behind.
 
 Run by the LaunchAgent de.entropytrail.queue-yield (KeepAlive). Log lines start with `yield:`.
 """
@@ -24,12 +26,15 @@ import os
 import re
 import signal
 import subprocess
+import sys
 import time
 import urllib.request
 from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+from entropytrail.pause import PAUSE_FILE  # noqa: E402  (stdlib-only module)
 WINDOW = ROOT / "scripts" / "queue-window.sh"
 FLAG = Path.home() / ".config" / "entropytrail" / "queue-paused"
 LOG = Path.home() / "Library" / "Logs" / "entropytrail-queue.log"
@@ -85,19 +90,19 @@ def queue_loaded() -> bool:
                           capture_output=True).returncode == 0
 
 
-def signal_all(pids: list[int], sig: int) -> None:
-    for p in pids:
-        try:
-            os.kill(p, sig)
-        except ProcessLookupError:
-            pass
+def set_pause(on: bool) -> None:
+    if on:
+        PAUSE_FILE.parent.mkdir(parents=True, exist_ok=True)
+        PAUSE_FILE.touch()
+    else:
+        PAUSE_FILE.unlink(missing_ok=True)
 
 
 class Watchdog:
     def __init__(self) -> None:
         self.last_cpu: dict[int, float] = {}
         self.last_busy = 0.0
-        self.frozen: set[int] = set()
+        self.paused = False
         self.hard_stopped = False
         self.last_hard = 0.0
 
@@ -111,14 +116,14 @@ class Watchdog:
             self.last_busy = now
 
         if FLAG.exists():
-            self.thaw(et, "manual pause flag set")
+            self.resume("manual pause flag set")
             return
 
         hard = bool(any(MLX_SERVERS.search(c) for _, _, c in procs)) or ollama_big()
         if hard:
             self.last_hard = now
             if not self.hard_stopped and (queue_loaded() or et):
-                self.thaw(et, None)
+                self.resume(None)
                 subprocess.run(["/bin/zsh", str(WINDOW), "stop"], capture_output=True)
                 self.hard_stopped = True
                 log("large model needs the memory -> queue stopped")
@@ -129,31 +134,28 @@ class Watchdog:
             log("large model gone -> queue restarted")
             return
 
-        if busy:
-            new = [p for p in et if p not in self.frozen]
-            if new:
-                signal_all(new, signal.SIGSTOP)
-                self.frozen.update(new)
-                log(f"Ollama busy -> job frozen (pid {', '.join(map(str, new))})")
-        elif self.frozen and now - self.last_busy >= IDLE_S:
-            self.thaw(et, f"Ollama idle {int(IDLE_S)} s")
-        self.frozen &= set(et)
+        if busy and not self.paused:
+            set_pause(True)
+            self.paused = True
+            log("Ollama busy -> job pauses at its next token")
+        elif self.paused and not busy and now - self.last_busy >= IDLE_S:
+            self.resume(f"Ollama idle {int(IDLE_S)} s")
 
-    def thaw(self, et: list[int], reason: str | None) -> None:
-        if self.frozen:
-            signal_all(sorted(self.frozen), signal.SIGCONT)
-            if reason:
-                log(f"{reason} -> job continued (pid {', '.join(map(str, sorted(self.frozen)))})")
-            self.frozen.clear()
+    def resume(self, reason: str | None) -> None:
+        if self.paused or PAUSE_FILE.exists():
+            set_pause(False)
+            if reason and self.paused:
+                log(f"{reason} -> job continues")
+            self.paused = False
 
 
 def main() -> None:
     dog = Watchdog()
-    # never leave a job frozen by an earlier watchdog that died
-    signal_all([p for p, _, c in processes() if ET_JOB.search(c)], signal.SIGCONT)
+    # never leave a pause behind from an earlier watchdog that died
+    set_pause(False)
 
     def bye(*_):
-        dog.thaw([], "watchdog exiting")
+        dog.resume("watchdog exiting")
         raise SystemExit(0)
 
     signal.signal(signal.SIGTERM, bye)
@@ -162,8 +164,8 @@ def main() -> None:
     while True:
         try:
             dog.step(time.monotonic())
-        except Exception as e:  # keep running; never leave the job frozen on errors
-            dog.thaw([], f"error {type(e).__name__}: {e}")
+        except Exception as e:  # keep running; never leave a pause behind on errors
+            dog.resume(f"error {type(e).__name__}: {e}")
         time.sleep(POLL_S)
 
 

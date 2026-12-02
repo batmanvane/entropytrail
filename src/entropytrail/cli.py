@@ -280,7 +280,10 @@ def cmd_rescore(args) -> int:
     by_id = {p.id: p for p in ps.prompts}
     eos_ids, _ = tokenizer_io(tok)
     done = skipped = failed = 0
+    from entropytrail.pause import wait_if_paused
+
     for unit in grid_units(data_root() / cond.condition_id, args.prompt_ids):
+        wait_if_paused()
         if is_rescored(unit):
             skipped += 1
             continue
