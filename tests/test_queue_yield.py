@@ -13,7 +13,7 @@ def test_cpu_seconds():
     assert qy.cpu_seconds("1-00:00:01.00") == 86401.0
 
 
-def run(monkeypatch, tmp_path, frames, big=False):
+def run(monkeypatch, tmp_path, frames, big=False, conn=1):
     """frames: list of (now, runner cpu seconds); returns the pause on/off sequence."""
     sent, calls = [], []
     monkeypatch.setattr(qy, "FLAG", tmp_path / "flag")
@@ -21,6 +21,7 @@ def run(monkeypatch, tmp_path, frames, big=False):
     monkeypatch.setattr(qy, "log", lambda m: None)
     monkeypatch.setattr(qy, "ollama_big", lambda cmds, now: big)
     monkeypatch.setattr(qy, "queue_loaded", lambda: True)
+    monkeypatch.setattr(qy, "ollama_connections", lambda: conn)
     real = qy.set_pause
     monkeypatch.setattr(qy, "set_pause", lambda on: (sent.append(on), real(on)))
     monkeypatch.setattr(qy.subprocess, "run", lambda args, **k: calls.append(args[-1]))
@@ -68,3 +69,8 @@ def test_ollama_big_uses_tag_sizes(monkeypatch):
     assert qy.ollama_big(["/x/ollama runner --model vf-mistral-128b:latest --port 1"], 0)
     assert qy.ollama_big(["/x/ollama runner --model vf-mistral-128b --port 1"], 0)
     assert not qy.ollama_big(["/x/ollama runner --model qwen3.6:35b-a3b --port 2"], 0)
+
+
+def test_runner_cpu_noise_without_request_is_ignored(monkeypatch, tmp_path):
+    sent, _ = run(monkeypatch, tmp_path, [(0, 10.0), (1, 10.5), (2, 11.0)], conn=0)
+    assert sent == []

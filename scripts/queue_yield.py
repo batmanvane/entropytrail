@@ -4,7 +4,8 @@ The queue runs around the clock but gives way to the Studio's interactive LLM se
 (TurboBlade gateway/bridge, WEM demo and anything else on Ollama). The GPU has no process
 priorities on macOS, so instead of `nice` the running `et` job pauses:
 
-* soft yield: while an `ollama runner` uses CPU (= is generating; idle runners use ~0),
+* soft yield: while Ollama serves a request (a client connection to 127.0.0.1:11434 is open
+  and an `ollama runner` uses CPU; idle runners show CPU noise, so both are required),
   the pause file of src/entropytrail/pause.py exists: the running `et` job waits at its
   next safe point (after the current token, unit or eval batch) with the GPU idle; IDLE_S
   seconds after Ollama falls quiet the file is removed and the job continues where it
@@ -107,6 +108,20 @@ def ollama_big(runner_cmds: list[str], now: float) -> bool:
     return False
 
 
+def ollama_connections() -> int:
+    """Open client connections to the Ollama server (an active request, streamed or not).
+    lsof sees the server sockets of the user-owned ollama process (checked 2026-12-02)."""
+    out = subprocess.run(["lsof", "-nP", "-iTCP:11434", "-sTCP:ESTABLISHED", "-Fcn"],
+                         capture_output=True, text=True).stdout
+    cmd, n = "", 0
+    for line in out.splitlines():
+        if line.startswith("c"):
+            cmd = line[1:]
+        elif line.startswith("n") and cmd == "ollama" and line.split("->")[0].endswith(":11434"):
+            n += 1
+    return n
+
+
 def queue_loaded() -> bool:
     return subprocess.run(["launchctl", "print", f"gui/{os.getuid()}/de.entropytrail.queue"],
                           capture_output=True).returncode == 0
@@ -132,7 +147,8 @@ class Watchdog:
         procs = processes()
         et = [p for p, _, c in procs if ET_JOB.search(c)]
         runners = {p: t for p, t, c in procs if "ollama runner" in c}
-        busy = any(t - self.last_cpu.get(p, t) >= BUSY_CPU_S for p, t in runners.items())
+        busy = (any(t - self.last_cpu.get(p, t) >= BUSY_CPU_S for p, t in runners.items())
+                and ollama_connections() > 0)
         self.last_cpu = runners
         if busy:
             self.last_busy = now
