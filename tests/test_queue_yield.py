@@ -19,7 +19,7 @@ def run(monkeypatch, tmp_path, frames, big=False):
     monkeypatch.setattr(qy, "FLAG", tmp_path / "flag")
     monkeypatch.setattr(qy, "PAUSE_FILE", tmp_path / "pause")
     monkeypatch.setattr(qy, "log", lambda m: None)
-    monkeypatch.setattr(qy, "ollama_big", lambda: big)
+    monkeypatch.setattr(qy, "ollama_big", lambda cmds, now: big)
     monkeypatch.setattr(qy, "queue_loaded", lambda: True)
     real = qy.set_pause
     monkeypatch.setattr(qy, "set_pause", lambda on: (sent.append(on), real(on)))
@@ -61,3 +61,10 @@ def test_wait_if_paused(monkeypatch, tmp_path):
     f.touch()
     assert pause.wait_if_paused(should_stop=lambda: True) < 0.1
     f.unlink()
+
+
+def test_ollama_big_uses_tag_sizes(monkeypatch):
+    monkeypatch.setattr(qy, "model_sizes", lambda now: {"vf-mistral-128b:latest": 93e9, "qwen3.6:35b-a3b": 24e9})
+    assert qy.ollama_big(["/x/ollama runner --model vf-mistral-128b:latest --port 1"], 0)
+    assert qy.ollama_big(["/x/ollama runner --model vf-mistral-128b --port 1"], 0)
+    assert not qy.ollama_big(["/x/ollama runner --model qwen3.6:35b-a3b --port 2"], 0)

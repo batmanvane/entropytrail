@@ -76,13 +76,35 @@ def cpu_seconds(t: str) -> float:
     return days * 86400 + secs
 
 
-def ollama_big() -> bool:
-    try:
-        with urllib.request.urlopen("http://127.0.0.1:11434/api/ps", timeout=2) as r:
-            models = json.load(r).get("models", [])
-    except Exception:
-        return False
-    return any(m.get("size", 0) >= BIG_GB * 1e9 for m in models)
+_tags: dict[str, float] = {}
+_tags_at = -1e9
+
+
+def model_sizes(now: float) -> dict[str, float]:
+    """Model sizes in bytes from /api/tags (cached 5 min). Not /api/ps: that makes Ollama
+    query every runner's status, which costs runner CPU and would read as "generating"."""
+    global _tags, _tags_at
+    if now - _tags_at > 300:
+        try:
+            with urllib.request.urlopen("http://127.0.0.1:11434/api/tags", timeout=2) as r:
+                _tags = {m["name"]: float(m.get("size", 0)) for m in json.load(r).get("models", [])}
+            _tags_at = now
+        except Exception:
+            pass
+    return _tags
+
+
+def ollama_big(runner_cmds: list[str], now: float) -> bool:
+    """A loaded Ollama model (= running runner) whose weights are >= BIG_GB."""
+    sizes = model_sizes(now)
+    for c in runner_cmds:
+        m = re.search(r"--model (\S+)", c)
+        if m:
+            name = m.group(1)
+            size = sizes.get(name, sizes.get(name + ":latest", 0.0))
+            if size >= BIG_GB * 1e9:
+                return True
+    return False
 
 
 def queue_loaded() -> bool:
@@ -119,7 +141,8 @@ class Watchdog:
             self.resume("manual pause flag set")
             return
 
-        hard = bool(any(MLX_SERVERS.search(c) for _, _, c in procs)) or ollama_big()
+        runner_cmds = [c for _, _, c in procs if "ollama runner" in c]
+        hard = bool(any(MLX_SERVERS.search(c) for _, _, c in procs)) or ollama_big(runner_cmds, now)
         if hard:
             self.last_hard = now
             if not self.hard_stopped and (queue_loaded() or et):
