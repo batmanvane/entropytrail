@@ -17,6 +17,20 @@ the file is re-read before every job. Ollama stays running and idle.
     # pause: launchctl bootout gui/$(id -u)/de.entropytrail.queue  (kills the running job; it is redone)
     tail -f ~/Library/Logs/entropytrail-queue.log
 
+## Night window (since 2026-12-02)
+
+At Robert's request the queue runs only 23:00-05:59 so the Studio's memory is free by day.
+Two user LaunchAgents call `scripts/queue-window.sh`: `de.entropytrail.queue-start` (23:00:
+`launchctl enable` + `bootstrap` of the queue, skipped outside the window, e.g. when launchd
+fires a missed 23:00 after wake) and `de.entropytrail.queue-stop` (06:00: `disable` +
+`bootout`, SIGINT to a running `et` job; its unfinished rollout or unit is redone next night).
+While disabled the queue does not come back at login. Log lines start with `window:`.
+
+    cp ops/launchd/de.entropytrail.queue-{start,stop}.plist ~/Library/LaunchAgents/
+    launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/de.entropytrail.queue-start.plist
+    launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/de.entropytrail.queue-stop.plist
+    # back to 24/7: bootout both agents, then launchctl enable gui/$(id -u)/de.entropytrail.queue + bootstrap
+
 The night daemon and the day agent below are inert while `ET_NIGHT_ENABLED=0` and
 `ET_DAY_GRID=0` (no fork plan) in `ops/night.env`. The night daemon can be removed with
 `sudo launchctl bootout system/de.entropytrail.night`.

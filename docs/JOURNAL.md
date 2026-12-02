@@ -140,3 +140,12 @@ Rating page live at https://batmanvane.github.io/entropytrail/ (branch `gh-pages
 ## 2026-11-26 (D-044: anchor apps on the rating page)
 
 Robert rated two apps and found the scales hard to use consistently. Added before the session: three anchor apps rated first by everyone (k1 free-02/002 blank, k2 tool-tight-01/010 plain converter, k3 free-03/018 polished app; automatic rule, no Claude ratings), verbal scale points 1/3/5, and a per-rating analysis with rater, app and prompt random intercepts (METHODS amendment D-044). Robert's two ratings are kept as an excluded pilot. Size-based anchor rules were tried first and rejected after looking at the screenshots (the "broken" app looked fine on load, the largest error-free app showed an empty canvas). Worker and page redeployed; tested locally (anchors first, then sample apps); test ratings deleted.
+
+## 2026-12-02 — queue only at night
+
+Robert asked to run entropytrail only 23:00-06:00 and free the memory by day (the Studio is
+used for other model tests). New `scripts/queue-window.sh` with LaunchAgents
+`de.entropytrail.queue-start` (23:00) and `-stop` (06:00); during the day the queue agent is
+disabled. Stopped today at 17:36 with plan-main at 2227/2268 rollouts. No change to plans or
+conditions; the remaining jobs (plan-main rest, eval-forks, T = 0.5 grid and eval, rescore)
+continue in the nightly windows.
