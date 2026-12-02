@@ -17,19 +17,30 @@ the file is re-read before every job. Ollama stays running and idle.
     # pause: launchctl bootout gui/$(id -u)/de.entropytrail.queue  (kills the running job; it is redone)
     tail -f ~/Library/Logs/entropytrail-queue.log
 
-## Night window (since 2026-12-02)
+## Yield to the Studio's LLM services (since 2026-12-02)
 
-At Robert's request the queue runs only 23:00-05:59 so the Studio's memory is free by day.
-Two user LaunchAgents call `scripts/queue-window.sh`: `de.entropytrail.queue-start` (23:00:
-`launchctl enable` + `bootstrap` of the queue, skipped outside the window, e.g. when launchd
-fires a missed 23:00 after wake) and `de.entropytrail.queue-stop` (06:00: `disable` +
-`bootout`, SIGINT to a running `et` job; its unfinished rollout or unit is redone next night).
-While disabled the queue does not come back at login. Log lines start with `window:`.
+The queue runs around the clock but gives way to interactive use of the Studio (TurboBlade
+gateway/bridge, WEM demo, anything on Ollama). macOS has no GPU priorities, so the LaunchAgent
+`de.entropytrail.queue-yield` (KeepAlive) runs `scripts/queue_yield.py`, which polls every second:
 
-    cp ops/launchd/de.entropytrail.queue-{start,stop}.plist ~/Library/LaunchAgents/
-    launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/de.entropytrail.queue-start.plist
-    launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/de.entropytrail.queue-stop.plist
-    # back to 24/7: bootout both agents, then launchctl enable gui/$(id -u)/de.entropytrail.queue + bootstrap
+- **soft yield:** while an `ollama runner` uses CPU (it is generating), the running `et` job
+  gets SIGSTOP; after 60 s without Ollama activity it gets SIGCONT and continues where it
+  stopped. Outputs are unchanged (fixed seeds); `tokens_per_s` in meta.json includes pauses.
+  The 9B model (~20 GB) stays in memory meanwhile.
+- **hard yield:** while a large model needs the memory (an MLX server such as mlx-serve or
+  paged-moe, or an Ollama model >= 60 GB), the queue is stopped with `queue-window.sh stop`
+  and restarted 5 min after that model is gone.
+- **manual pause:** `scripts/queue-window.sh pause` (sets ~/.config/entropytrail/queue-paused,
+  the watchdog then leaves the queue off) and `scripts/queue-window.sh resume`.
+
+Log lines start with `yield:` / `window:`. Install:
+
+    cp ops/launchd/de.entropytrail.queue-yield.plist ~/Library/LaunchAgents/
+    launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/de.entropytrail.queue-yield.plist
+
+Fallback, night window only (used 2026-12-02 for a few hours): the LaunchAgents
+`ops/launchd/de.entropytrail.queue-{start,stop}.plist` call `queue-window.sh start` at 23:00
+(skipped outside 23-06 without `--force`) and `stop` at 06:00; unload the yield agent then.
 
 The night daemon and the day agent below are inert while `ET_NIGHT_ENABLED=0` and
 `ET_DAY_GRID=0` (no fork plan) in `ops/night.env`. The night daemon can be removed with

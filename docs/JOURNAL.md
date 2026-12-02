@@ -149,3 +149,11 @@ used for other model tests). New `scripts/queue-window.sh` with LaunchAgents
 disabled. Stopped today at 17:36 with plan-main at 2227/2268 rollouts. No change to plans or
 conditions; the remaining jobs (plan-main rest, eval-forks, T = 0.5 grid and eval, rescore)
 continue in the nightly windows.
+
+Later the same day, at Robert's suggestion, the night window was replaced by a yield
+watchdog (`scripts/queue_yield.py`, LaunchAgent `de.entropytrail.queue-yield`): the queue runs
+around the clock, the running `et` job is frozen (SIGSTOP) while Ollama generates for the
+Studio's services (TurboBlade, WEM demo) and continues 60 s after Ollama is idle; a large
+model (MLX server or Ollama model >= 60 GB) stops the queue completely until 5 min after it is
+gone. GPU work cannot be prioritised on macOS, so freezing is the only way to give the
+services full speed. Seeds are fixed, so results are unaffected. First real yield 19:54-19:58.
