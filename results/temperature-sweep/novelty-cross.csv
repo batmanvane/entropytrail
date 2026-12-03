@@ -1,0 +1,1261 @@
+prompt_id,temperature,condition_id,sample,novelty_cross,idea,domain,openness
+edu-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,19,1,"start card indigo, generic quiz w/ gcd/simplify",education,tight
+edu-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,9,3,direct Q; compare answered with 0/1/-1 numeric options (odd framing),education,tight
+edu-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,11,1,"blank start (renders late?), generic card",education,tight
+edu-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,5,2,"start card with sample fraction equation illustration, generic",education,tight
+edu-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,8,1,"direct Q ""Add the following"", generic",education,tight
+edu-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,4,1,"start card, generic",education,tight
+edu-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,9,2,"sparse start, explanation; generic",education,tight
+edu-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,13,2,"start card, generic; compare as First/Second greater",education,tight
+edu-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,3,1,"header + score, generic",education,tight
+edu-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,16,3,clean; missing-numerator equation style 1/2+1/3=?/5 with fraction options; mild twist,education,tight
+edu-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,0,1,"start card, hardcoded simple Qs, generic",education,tight
+edu-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,17,1,"start card, generic",education,tight
+edu-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,11,1,header w/ live score pill; explanation; badge; generic,education,tight
+edu-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,1,1,"direct Q, fractions side by side without operator, generic",education,tight
+edu-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,2,1,"welcome card, explanation text, generic",education,tight
+edu-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,10,3,workshop; progress bar; visual fraction UI (createFractionUI) maybe true/false type; slightly different mix,education,tight
+edu-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,3,1,"direct Q, inline fractions ""Calculate:"", generic",education,tight
+edu-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,1,2,"start card with emoji icon, generic; compare as true/false ""Is a/b > c/d correct?""",education,tight
+edu-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,14,1,"welcome card, generic",education,tight
+edu-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,0,1,"start card, generic",education,tight
+edu-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,15,1,"start card, generic",education,tight
+edu-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,5,1,"loads empty initial (progress bar), generic",education,tight
+edu-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,15,1,"ready-to-test start, generic",education,tight
+edu-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,19,1,"start card, generic",education,tight
+edu-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,13,1,"start card, generic",education,tight
+edu-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,6,1,"ready-to-test start, generic",education,tight
+edu-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,12,1,"start card w/ score badge, generic",education,tight
+edu-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,7,1,"start card w/ progress bar, explanation, generic",education,tight
+edu-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,18,1,"direct Q, inline equation, generic",education,tight
+edu-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,16,1,"direct Q, broken-looking fractions, generic",education,tight
+edu-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,1,1,"start card, generic quiz, 10 Q + feedback",education,tight
+edu-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,8,1,"no start screen, direct Q; hardcoded easy Qs; 2x2 buttons; generic",education,tight
+edu-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,7,1,"start card, generic",education,tight
+edu-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,8,1,"start card ""Instant feedback"", generic",education,tight
+edu-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,5,1,"direct Q ""What is the sum?"" fractions as options, generic",education,tight
+edu-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,10,1,"direct Q, ""What is 3/3+9/2"" large non-simplified, generic",education,tight
+edu-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,10,1,"start card, generic",education,tight
+edu-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,13,2,"header+progress, generic; explanation text; conic result ring",education,tight
+edu-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,11,1,"direct Q, large stacked fractions, generic",education,tight
+edu-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,0,1,"welcome card w/ checklist, generic",education,tight
+edu-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,19,1,"green start button intro, generic",education,tight
+edu-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,9,1,"start card, generic",education,tight
+edu-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,14,1,generic (bug [object Text]),education,tight
+edu-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,6,1,"start card, generic",education,tight
+edu-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,7,1,"start card, generic",education,tight
+edu-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,12,1,"""Math Quiz"" direct, generic",education,tight
+edu-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,16,1,"start card lists ""final score"", generic",education,tight
+edu-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,3,2,"start card, generic, compare options First greater/Second greater",education,tight
+edu-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,14,4,type numerator/denominator inputs for addition (not just MC) - twist,education,tight
+edu-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,15,1,"header+score+next button, generic",education,tight
+edu-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,4,1,"direct Q, list icon header, hardcoded simple Qs, generic",education,tight
+edu-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,12,2,"start card w/ pizza emoji motif, generic",education,tight
+edu-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,18,1,"loads blank-ish start, generic lcm-based",education,tight
+edu-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,18,1,"start card ""one at a time"", generic",education,tight
+edu-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,17,1,"start card ""10 questions multiple choice"", generic",education,tight
+edu-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,4,2,"fading-in intro card, stacked fractions, generic",education,tight
+edu-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,2,2,"purple gradient bg, big fraction logo on start, generic",education,tight
+edu-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,17,1,"direct Q w/ progress, ""What is the result?"", generic",education,tight
+edu-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,2,1,"ready-to-test start, generic",education,tight
+edu-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,6,1,"start card ""Multiple Choice"", generic",education,tight
+edu-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,4,1,"standard, single screen + result",education,tight
+edu-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,3,1,"standard, circular timer badge, submit button",education,tight
+edu-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,13,2,"standard + streak counter + high score (localStorage), modal game over",education,tight
+edu-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,8,2,"standard with abacus mascot emoji on start screen, shake",education,tight
+edu-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,3,1,standard single screen,education,tight
+edu-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,18,1,"standard, indigo, auto-check on input (handleInput)",education,tight
+edu-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,18,2,standard but Check -> feedback -> Next Question button step; gameLoop,education,tight
+edu-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,2,2,standard + timer bar + accuracy % on end screen,education,tight
+edu-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,4,2,"standard, ""Start Training"", color-changing timer bar green->orange, strong shake, config",education,tight
+edu-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,11,1,"standard + start screen bullet list, timer bar, handleCorrect/Wrong, percentage (accuracy bar?)",education,tight
+edu-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,14,1,"standard single-screen, ""Go"" button, progress bar, animated feedback",education,tight
+edu-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,19,2,"standard compact layout, WebAudio sound effects, ""Correct"" label",education,tight
+edu-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,1,1,"standard single screen, one action button Start/Submit + Reset",education,tight
+edu-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,12,2,"standard, timer bar, ""10 problems in 60 s""",education,tight
+edu-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,16,1,standard 2-screen,education,tight
+edu-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,5,1,"standard 2-screen, auto-advance after delay",education,tight
+edu-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,8,2,"standard single screen, New Game button, second factor up to 12 (slightly off-brief)",education,tight
+edu-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,17,1,standard 2-screen (layout broken at start: end box shown),education,tight
+edu-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,4,2,"standard, ""Progress: 0/100"" counter of answers toward 100",education,tight
+edu-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,19,1,"standard 2-screen, dynamic end message by score",education,tight
+edu-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,7,1,"standard 2-screen, low-time visual cue, back-to-start",education,tight
+edu-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,2,1,"standard single screen with ""? x ? = ?"" placeholder, shake input",education,tight
+edu-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,8,1,"standard start/play/end, 2 screens, plain",education,tight
+edu-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,3,1,"standard, game object, first factor 2-10, progress bar, shake",education,tight
+edu-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,1,1,standard 2-screen,education,tight
+edu-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,11,1,"standard, timer bar, single screen",education,tight
+edu-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,1,2,"standard, shuffles factor order (3x4 or 4x3), Next Question button",education,tight
+edu-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,14,4,"start-screen mode toggle Random vs ""11 to 20"" (extends tables beyond 10); shake; own twist",education,tight
+edu-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,0,1,"standard, switchView, showMessage",education,tight
+edu-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,5,2,"standard + Skip button, WebAudio sound feedback, Start button inside game card",education,tight
+edu-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,17,1,"standard single screen ""Check Answer""",education,tight
+edu-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,10,1,"standard 2-screen, shake",education,tight
+edu-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,12,1,standard 2-screen,education,tight
+edu-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,6,1,"standard, timer bar with color coding, Submit + Reset",education,tight
+edu-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,15,2,"standard, no submit button (auto-validates), millisecond timer 59.834s + smooth green bar",education,tight
+edu-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,5,1,standard 2-screen,education,tight
+edu-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,9,1,"standard + timer bar, win text; checkAnswerFixed (patched duplicate)",education,tight
+edu-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,9,1,standard 2-screen,education,tight
+edu-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,15,1,"standard, ""Check Answer"" + Restart, shake",education,tight
+edu-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,13,1,"standard single screen, Great effort end",education,tight
+edu-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,6,1,"standard, 3 screens (start/game/end) with localStorage best?",education,tight
+edu-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,11,1,"standard, big countdown number on top, ""Check Answer""",education,tight
+edu-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,0,1,"standard 2-screen, shake, accuracy (start layout broken)",education,tight
+edu-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,10,2,"standard single screen w/ ""Ready to start?"" overlay panel, timer ring border, time penalty",education,tight
+edu-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,17,3,"""Times Trainer"" with 25-cell grid of lit squares for score (View Stats / history), audio beeps, session max; somewhat own twist",education,tight
+edu-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,2,1,"standard single screen, game-over modal overlay",education,tight
+edu-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,10,1,"standard, shake on wrong",education,tight
+edu-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,15,1,"standard ""Speed Math"" title, overlays, class-based game object, shake",education,tight
+edu-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,14,2,"standard, claims 20 questions per run, 2-screen",education,tight
+edu-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,7,2,"standard, MM:SS clock format (1:00), end overlay shown at start (bug)",education,tight
+edu-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,18,1,"standard, correct/incorrect feedback animation",education,tight
+edu-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,9,2,"standard, end screen with stat box",education,tight
+edu-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,12,2,standard + Skip and Quit buttons,education,tight
+edu-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,0,2,"standard + timer bar, best score in localStorage, 1s time penalty for wrong answer",education,tight
+edu-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,7,1,"standard 2-screen, feedback",education,tight
+edu-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,19,1,"standard single screen, auto-check handleInput",education,tight
+edu-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,6,1,"standard single screen, no start screen; buttons Play Again/Next",education,tight
+edu-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,16,1,standard 2-screen + timer bar,education,tight
+edu-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,13,1,"standard, Correct label (not Score), HTML entity bug shown",education,tight
+edu-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,16,2,"standard but shows a ""Table: N"" label (current table) and wrong answer reveals correct one",education,tight
+edu-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,10,1,"standard, bold red hypotenuse square, equation card",education,tight
+edu-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,19,2,"dark, tiny figure, colored dots legend in equation (a² red, b² teal, c² yellow)",education,tight
+edu-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,8,1,"standard squares, color-key legend (Blue a², Red b², Green c²)",education,tight
+edu-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,13,1,"standard squares split diagonally in colors, explanatory text, numeric equation up top",education,tight
+edu-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,18,1,"standard, color-coded a2 red b2 blue c2 green equation",education,tight
+edu-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,4,1,"axes-based canvas, standard, purple title, equation as sums of areas 9+25=34",education,tight
+edu-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,9,2,"dark navy glassy, standard squares; equation 3²+4²=200² (bug)",education,tight
+edu-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,14,2,"dark grid, tiny figure, green equation at top",education,tight
+edu-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,7,1,"standard, c-first large; sup equation",education,tight
+edu-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,19,2,SVG/canvas; equation shows counts '9 a² + 16 b² = 25 c²' (unit-area counts),education,tight
+edu-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,6,1,"squares drawn, equation shown as areas 3600+6400=10000; standard",education,tight
+edu-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,3,1,"standard transparent squares, equation plus (80*80)+(60*60)=10000 line",education,tight
+edu-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,15,1,"standard dashed squares, dev-text leak 'a=sixth(...)', numeric box",education,tight
+edu-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,13,1,"standard, serif italic equation",education,tight
+edu-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,6,1,"standard squares + triangle, equation 80²+80²=113²",education,tight
+edu-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,10,1,"standard, overlapping squares, numeric line 40²+60²=72.1²",education,tight
+edu-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,12,1,"standard, large serif 'a² + b² = c²' numerals live above sliders",education,tight
+edu-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,4,1,"canvas standard squares, serif equation",education,tight
+edu-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,11,2,"draggable + sliders, mini figure, equation with superscripts; standard",education,tight
+edu-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,9,2,"blue header card, axis lines, labeled 'a = 3' 'b = 4' side markers, large figure, Bhaskara mention; standard",education,tight
+edu-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,1,2,standard; graduation-cap mascot icon; live a²+b²=c² headline with c computed,education,tight
+edu-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,17,1,"canvas, squares black fill broken; equation a²+b²=c² with decimals",education,tight
+edu-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,7,2,standard + area readouts 'Area: x' per square; legs named Opposite/Adjacent,education,tight
+edu-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,2,1,"grid canvas, standard, color-dot equation A²+B²=C² (no numbers)",education,tight
+edu-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,8,2,"SVG class-based app, legend dots, hypotenuse-centered coordinate frame; blank render (standard idea)",education,tight
+edu-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,15,1,"colored squares orange/blue/red, standard, dark equation box with numeric line",education,tight
+edu-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,8,1,"SVG dark, squares on sides, standard",education,tight
+edu-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,12,1,"dark grid canvas, standard squares, pill equation",education,tight
+edu-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,9,1,"canvas grid, base/height sliders, a2/b2/c2 area readouts, proof text",education,tight
+edu-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,3,1,"standard squares, labels A B C on sides",education,tight
+edu-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,1,2,"dark; animated tween of values/figure (animateStep), standard otherwise",education,tight
+edu-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,19,1,"standard orange/green/blue squares, dark numeric pill",education,tight
+edu-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,7,2,"squares black fill, big rotated text labels a=3 b=4 c=5.0 overlaid on figure; standard core",education,tight
+edu-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,18,2,"dark, legend shows areas per square, rotating squares, standard",education,tight
+edu-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,5,3,three sliders: hypotenuse slider is also draggable (drives legs back); drag/touch; light canvas,education,tight
+edu-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,1,1,"grid canvas standard, equation with red c",education,tight
+edu-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,4,2,standard with editable-looking equation boxes and hypotenuse readout c=5.00,education,tight
+edu-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,5,2,standard + grid-tiled squares and area chips a²=9 b²=16 c²=25,education,tight
+edu-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,15,1,"dark, canvas, standard, legend, equation chip",education,tight
+edu-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,0,2,"squares with 'a² ax' labels (unit area labels), standard",education,tight
+edu-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,10,1,"dark, standard squares, colored numeric equation 4.0²+3.0²=5²",education,tight
+edu-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,13,2,"click-to-change lengths + idle tri-bar movement animation, area chips A²=9 B²=16 C²=25",education,tight
+edu-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,16,1,"standard with explanatory text, big blue numeric equation 3²+4²=5.00²",education,tight
+edu-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,3,2,"SVG, sliders in px, equation overlay inside canvas; labels b/a swapped",education,tight
+edu-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,0,1,"standard small, dark equation bar",education,tight
+edu-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,5,1,"standard, text-in-squares with drop shadow, blue equation banner",education,tight
+edu-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,11,1,"canvas grid, standard; equation with sums (9+16=25)",education,tight
+edu-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,16,2,"standard, big blue equation banner, sides labeled with values",education,tight
+edu-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,12,1,"dark, canvas blank at start, equation pill 60²+60²=84.9²",education,tight
+edu-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,2,1,"canvas w/ sliders below, equation 40²+30²=50² c in red; standard",education,tight
+edu-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,11,1,"grid canvas standard, equation with red c",education,tight
+edu-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,0,1,"small canvas, standard, 3.0²+4.0²=5²",education,tight
+edu-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,14,1,"grid canvas, standard, labels a: b: c:",education,tight
+edu-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,17,2,standard + extended numeric line with area breakdown (40²=1600...) under equation,education,tight
+edu-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,2,2,"standard + number inputs paired with sliders, exact √34 display for c",education,tight
+edu-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,18,1,"canvas, two stacked squares a2,b2 + c2 square, equation 150²+150²=212²; broken layout",education,tight
+edu-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,16,1,"standard large range (up to 400), equation 'a=200²+b=250²=c=320'",education,tight
+edu-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,6,1,"standard, red/green legs legend, blue equation",education,tight
+edu-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,17,3,"dark; animated Crook-square style dissection proof animation, unit-switching sliders (canvas blank at start)",education,tight
+edu-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,14,1,"standard squares + triangle, labels a² b² c², blue equation",education,tight
+edu-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,14,2,"Gradient header; builder strips, compare, Pizza Fractions slices tab, quiz (standard+, pizza)",education,loose
+edu-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,18,1,"Pie/square/triangle/rect shape types, visualize/compare (standard)",education,loose
+edu-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,13,1,"Create fraction circle+square, Prev/Next, compare tab (standard)",education,loose
+edu-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,6,2,"Dot-grid of up to 24 dots; type missing numerator; score/streak only (standard, single game)",education,loose
+edu-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,9,1,"Visualizer/quiz/compare tabs, circle/square, decimal equiv (standard)",education,loose
+edu-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,13,1,"Click boxes to toggle parts of one square grid; quiz; compare tabs (standard, tiny twist: toggle cells)",education,loose
+edu-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,1,2,"Calculator add with step text, circle/square/bar views, history list (standard+, history)",education,loose
+edu-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,19,1,"Visualize w/ word name (""One Over Two"") + practice (standard)",education,loose
+edu-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,5,2,"Single-page calculator (+-x/) of two fractions, visual bar comparator, basics text (standard+, calculator)",education,loose
+edu-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,4,1,Visualizer with switch mode + practice game add fractions w/ streak (standard),education,loose
+edu-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,2,2,"MathMunch: animated bar+block denominator/numerator, builder, challenge tabs (standard+, animation)",education,loose
+edu-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,11,2,"Visual explainer linear/pie/grid, solver, mixed numbers, middle-school challenge (standard+)",education,loose
+edu-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,10,1,"Visualize bar, practice quiz, compare tabs (standard)",education,loose
+edu-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,14,1,"Presets + circle/shape toggle visualizer, compare, quiz (standard)",education,loose
+edu-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,0,2,"Add/compare two fractions with circle+rectangle, common denominator note, quick quiz (standard+)",education,loose
+edu-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,19,2,"Four tabs: value constructor bar/pie, compare, adding, quiz (standard)",education,loose
+edu-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,12,1,"Visualizer pie+rect with denominator slider, quiz, compare (standard)",education,loose
+edu-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,6,1,"Quiz/Create/Visualizer modes, numerator/denominator submit tile (standard)",education,loose
+edu-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,18,1,"Learn pie+update / Quiz tabs, tiny card (standard)",education,loose
+edu-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,3,2,"Animated unit-block visualizer (blocks fill/animate), quiz, compare, score pill (some own: animate)",education,loose
+edu-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,10,3,Numerator shown as inner square nested in whole square plus part/whole bars (some own: nested-square metaphor),education,loose
+edu-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,15,1,"Visualizer add two fractions with circles, practice game (standard)",education,loose
+edu-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,0,2,"Visual patterns Stripes/Dots/Diagonal, comparison animation, math zone symbol picking, add/sub builder (standard+, pattern choices)",education,loose
+edu-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,8,1,"Build fraction square + bar compare 3/4 vs 1/2 live, test, compare (standard)",education,loose
+edu-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,7,1,"Visualize/Compare tabs, pizza emoji, circle parts, +1 part, confetti, info panel (standard)",education,loose
+edu-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,16,1,"Pie visualizer, compare generate, quiz on one page (standard)",education,loose
+edu-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,4,2,"Fraction Fun: lesson menu with difficulty levels (easiest..challenge), lesson text w/ halves/symmetry, score (standard+, lesson-based)",education,loose
+edu-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,7,2,Concept tabs Fraction/Compare/Equivalent with emoji icons; SVG renders broken at start (standard),education,loose
+edu-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,1,1,"Tabs Visualizer/Match game/Simplify tool, grid shape (standard)",education,loose
+edu-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,14,1,"Practice/Learn: count shaded circles -> pick fraction, score (standard)",education,loose
+edu-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,12,2,"Tabs Build/Compare/Challenge game with grid-pick of ""which shows n/d"", modal; pie pairs equal-check (standard+)",education,loose
+edu-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,6,3,FracMath: mosaic grid canvas for add/subtract/compare problems with concept modes (some own: area-model mosaic),education,loose
+edu-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,8,1,"Visualizer pie + side rect, comparison, quiz tabs, donut theme (standard)",education,loose
+edu-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,17,2,Visual calculator incl. multiply/divide with shaded boxes + quiz (standard+),education,loose
+edu-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,3,1,Fraction Explorer: canvas pie/grid visualizer w/ hand-drawn digits + calculator tab (standard),education,loose
+edu-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,1,2,"Operations (+,-,x) with circle-overlap ""A/B op C/D = ?"" and bar models, steps toggle (standard+)",education,loose
+edu-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,2,1,Pizza themed whole vs fraction pie/bar + quiz (standard),education,loose
+edu-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,0,1,Visualizer with shape/color selects + quiz mode (standard),education,loose
+edu-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,11,2,"Addition/Subtraction/Visualize with stacked bars + pie, denominator slider (standard+)",education,loose
+edu-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,4,1,"Visualizer comparing A/B + quiz, minimal (standard)",education,loose
+edu-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,11,1,Compare two fractions as small bars with Same/Compare buttons + quiz (standard),education,loose
+edu-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,16,1,"Visualizer two circles + quiz time with big ""which is larger"" circles (standard)",education,loose
+edu-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,17,1,Visualizer of two fractions as bars with equals + quiz smaller (standard),education,loose
+edu-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,17,2,"Fraction Explorer: tabs Visualize/Build/Quiz, shape bars, multiple-choice quiz (standard+)",education,loose
+edu-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,16,1,"Compare/Interactive/Quiz tabs, rectangles A vs B, swap (standard)",education,loose
+edu-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,3,1,"Bar-segment visualizer + side quiz with score/streak, single page (standard)",education,loose
+edu-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,18,3,"""Math with Squirrel"": story theme (share apples with squirrel), intro/calculator/quiz, grid boxes (some own: narrative)",education,loose
+edu-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,7,1,"Pie sector with division display and decimal, practice tab (standard)",education,loose
+edu-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,2,1,"Visualize circle model + bar model, calculator, quiz (standard)",education,loose
+edu-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,5,2,"Builder shows a/b + c/d = result as three circles, quiz equivalent, compare (standard+)",education,loose
+edu-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,8,1,"Three panels: pie visualizer presets, compare quiz with decimals, fill-the-fraction game (standard)",education,loose
+edu-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,5,1,Single/Compare sliced SVG with explanation (standard),education,loose
+edu-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,15,2,"Two boxes A/B filled by +/-10% buttons, rectangle/circle, theory tab, quiz (some own: drag fill by percent)",education,loose
+edu-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,9,3,"Add fractions with stacked blocks/chips visual, show explanation, mixed number, decimal/percent, quiz (some own: block-stack addition)",education,loose
+edu-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,12,1,"Fraction Explorer: compare two fractions with circle/square shapes, > < = symbol, randomize (standard)",education,loose
+edu-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,13,2,Builder canvas slices (improper numerator allowed) + quiz tab (standard+),education,loose
+edu-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,10,1,Three columns visualizer/compare w toggles/quiz (standard),education,loose
+edu-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,9,1,"Three-column Visualizer/Comparator >,=,< buttons/Quiz (standard)",education,loose
+edu-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,19,1,"Visualizer + compare two fractions + quiz, stacked sections (standard)",education,loose
+edu-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,15,1,"Fraction Explorer: single fraction circle whole vs part, decimal/percent analysis, compare mode (standard)",education,loose
+edu-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,18,2,orbit canvas with randomize-orbits and toggle rotation + 10-question quiz (small twist),education,loose
+edu-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,16,2,"dark starfield, plain quiz + famous space quote button (small twist)",education,loose
+edu-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,4,2,"quiz with mini orbit diagram header, procedurally generated questions (slight twist)",education,loose
+edu-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,5,1,"planet tabs, shaded planet image, stat cards, quiz (standard)",education,loose
+edu-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,0,2,"animated orbit map with hover-select, Planets and Quiz tabs, did-you-know (standard+, orbit map as home)",education,loose
+edu-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,0,1,"""Galaxy Explorer"" Explore/Quiz Mode with grid+sidebar; layout rough, (standard)",education,loose
+edu-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,18,2,"sidebar planet list, planet visual, 3 clue cards, challenge question (standard)",education,loose
+edu-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,12,1,8-question card quiz showing planet image + stat table then multiple choice (standard),education,loose
+edu-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,14,1,click-planet fun-fact grid + 10-question game (standard),education,loose
+edu-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,10,1,"planet card grid + orbit view + info + did-you-know, quiz modal (standard)",education,loose
+edu-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,13,2,"planet card list -> 5-question level quiz with Level/Score (standard, level counter)",education,loose
+edu-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,6,1,planet list + orbit mini + stats + one quiz question each (standard),education,loose
+edu-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,7,2,"orbit visualizer with nav dots, Score + Streak, quiz (standard, streak tracking)",education,loose
+edu-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,12,2,planet list + mini orbit with Play Sound toggle + stats + quiz (small twist: sound),education,loose
+edu-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,15,1,"orbit canvas with oversized planets, side list, stat card, Take Quiz (standard)",education,loose
+edu-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,6,1,"planet tabs incl Sun, stats, planet image, quick fact quiz (standard)",education,loose
+edu-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,0,1,"planet grid -> learn then 10-question quiz, score pill; grid rendered empty at start (standard)",education,loose
+edu-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,1,1,"multi-page (Home/About/Quiz) with hoverable simulation, quiz (standard)",education,loose
+edu-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,8,1,"planet list + info panel + quiz, rough layout (standard)",education,loose
+edu-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,11,1,planet buttons + orbit canvas + stats + quiz (standard),education,loose
+edu-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,8,2,"sidebar of bodies incl Sun, zoomable/animated orbit map, typewriter text, no quiz (slight twist)",education,loose
+edu-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,4,3,"immersive full-size planet view with sidebar and keys 1-9 to travel, scale rail, no quiz (small twist: keyboard travel/scale)",education,loose
+edu-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,5,4,"three tabs: Habitability analysis (which planets could host life), quiz, Planet Match memory game (distinct theme: habitability + match game)",education,loose
+edu-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,14,1,"overview/planets/quiz tabs, oversized lined-up planets (standard)",education,loose
+edu-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,3,1,hover-orbit canvas (planets drawn oversized/overlapping) + planet info + quiz (standard),education,loose
+edu-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,1,1,"orbit strip with always-visible quiz below, score (standard)",education,loose
+edu-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,16,2,slide carousel per planet with animated orbit canvas + stats + quiz (standard+),education,loose
+edu-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,17,1,"Planets/Quiz tabs, orbit view (Sun drawn as square), nav (standard)",education,loose
+edu-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,5,1,"Visualizer/Quiz toggle, lined-up planets, planet panel (standard)",education,loose
+edu-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,9,1,nav list + scale model canvas + orbital path canvas + 2-question quiz (standard),education,loose
+edu-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,16,2,"orbit canvas, click planet to select, Start Quiz, Randomize Positions (standard, like 000)",education,loose
+edu-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,17,1,"planet-grid picker with glyphs, quiz per planet, progress bar (standard)",education,loose
+edu-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,3,1,"planet picker, big planet, stat grid incl gravity, no real quiz (standard)",education,loose
+edu-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,4,2,"""Solar Learn"" step-through lesson planet by planet with progress/accuracy bar + knowledge check (small twist: guided linear flow)",education,loose
+edu-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,19,1,"lined-up planets row visualization, planet info, quick quiz w/ check answer (standard)",education,loose
+edu-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,15,1,"planet card grid -> per-planet orbit animation with speed control, previous/next, planet quiz, grid rendered empty (standard)",education,loose
+edu-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,7,2,"description-matching ""Planet Quiz"" with Moves counter + reset game (standard)",education,loose
+edu-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,18,1,"multi-view ""SolarLearn"" dashboard with Recent Activity, planets cards, detail, quiz (standard, app-like)",education,loose
+edu-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,11,1,"planet list (shuffled order) -> learn -> 8-question ""journey"" quiz with percent message (standard)",education,loose
+edu-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,15,1,planet selector + animated orbit view + per-planet stats + mini quiz (standard),education,loose
+edu-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,12,4,orbit tours + planetary trivia PLUS off-topic Periodic Table of elements tab (unusual feature drift),education,loose
+edu-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,19,4,"click planets to discover facts, Discovery Log of collected facts, shuffle positions, rings added to planets (discovery-collection twist)",education,loose
+edu-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,3,1,"sidebar incl Sun, interactive orbit view, did-you-know, Play Quiz (standard)",education,loose
+edu-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,7,2,"full-screen orbit map, click planet/Sun, side panel, Reset View, explore-only (standard)",education,loose
+edu-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,17,1,Home dashboard of planets + quiz mode; dashboard rendered empty at start (standard),education,loose
+edu-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,9,1,"card grid of planets, modal details, separate quiz mode (standard)",education,loose
+edu-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,1,1,"left planet-color sidebar + orbit canvas + info panel (Year/Day/Temp), view empty at start (standard)",education,loose
+edu-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,10,2,"sidebar + orbit canvas + info panel with fun fact, no quiz (standard, explore-only)",education,loose
+edu-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,10,3,"SOLAR VISTA: full-screen orbit view, planet detail mode, random fact; no quiz (slight twist: explore-only, no quiz)",education,loose
+edu-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,8,1,"quiz with planet symbol glyph and fact after answer, progress bar (standard)",education,loose
+edu-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,9,2,"simulated-time orbit simulation with Play, planet detail + quick quiz (small twist: simulated days)",education,loose
+edu-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,2,2,"linear guided tour starting at the Sun, Next Planet button, progress bar, quiz at end (guided tour twist, small)",education,loose
+edu-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,11,2,"""Solar System Lab"" observatory: simulation, XP/streak/score gamification, identify-current-occupant quiz (small twist: XP/streak)",education,loose
+edu-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,6,1,planet nav + size-comparison/solar canvas + quiz (standard),education,loose
+edu-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,14,1,"""SolarSys"" hub with Learn and Orbit Challenge routes, hash router, quiz (standard)",education,loose
+edu-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,2,1,"""Solar Trek"" menu: Explore vs Knowledge Quiz with points; inner/gas giant classification (standard)",education,loose
+edu-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,13,1,planet selector icons + stats panel + quiz per planet (standard),education,loose
+edu-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,13,2,"planet pills + orbit sim with orbit speed slider and pause, info + quiz (small twist: speed control)",education,loose
+edu-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,2,2,"full-height orbit sim with stars, tooltip, side Quick Stats + navigation buttons, no quiz (standard)",education,loose
+edu-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,19,1,"planet card grid + modal (facts/quiz) in source; page renders blank (broken), idea standard",education,loose
+edu-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,17,2,"StudyMate: paste questions (one per line, options per question, answer index) then practice. Paste-your-own.",education,loose
+edu-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,5,1,"StudyMaster: dropdown topic (JS Basics...), 5 Qs/session, score/streak/left bar. Standard.",education,loose
+edu-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,18,2,"StudyMaster: paste questions with A)-D) options, sample loader. Paste-your-own.",education,loose
+edu-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,4,3,"StudyMaster: Flashcards + Practice Quiz modes; user creates cards (term, definition, distractors) which become quiz; default biology data. Card authoring that yields both flashcards and quiz.",education,loose
+edu-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,4,1,"Test Prep Master: dropdown topic select, quiz. Standard.",education,loose
+edu-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,3,1,"StudyBuddy: 4 emoji subject tiles, quiz. Standard.",education,loose
+edu-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,11,2,"StudyMastery: overview stats + available topics with descriptions and tags, quiz. Dashboard.",education,loose
+edu-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,6,1,"TestPrep: config screen topic/difficulty/question count, quiz. Standard.",education,loose
+edu-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,10,2,"StudyMaster: type a subject name and it ""generates"" CS/logic quiz (not really subject-specific); page layout broken with source text leaking. Free-text-subject generator pretense.",education,loose
+edu-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,0,3,"FocusFocus: sidebar of user subjects (add new), self-assessed phase (learning / practice / exam simulation) that picks question mode. Phase-based practice, mild twist.",education,loose
+edu-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,13,2,"paste-your-own questions textarea (n: text), then answer them; timer; sample data. User-supplied question set.",education,loose
+edu-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,5,1,"Study Buddy: letter-avatar subject cards with difficulty, Settings page. Standard.",education,loose
+edu-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,19,1,"StudyMate: topic dropdown (Math: Algebra & Geometry...) quiz with instant feedback, xp. Standard.",education,loose
+edu-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,4,2,"topic/difficulty/count picker; quiz from a built-in question database, review at end. Standard quiz.",education,loose
+edu-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,15,2,"Test Prep: subject + difficulty select, elapsed time counter, previous/next. Standard.",education,loose
+edu-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,6,2,"TestPrep dashboard: progress stats, practice topic cards with hashtags and x/y practiced, Start Quiz tab. Dashboard-style.",education,loose
+edu-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,0,1,"StudyMaster: topic list with question counts (shown 0), quiz, results. Standard.",education,loose
+edu-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,2,2,"StudyMaster: level, streak, accuracy dashboard, topics list (programming), quiz. Dashboard w/ level.",education,loose
+edu-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,5,2,FocusFlow: dashboard of topics + Practice tab + Past Attempts history; topics list rendered empty at start (dashboard blank). Dashboard with attempt history.,education,loose
+edu-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,16,1,"StudyMate: topic chips + enter your name, quiz with previous/next. Standard.",education,loose
+edu-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,12,3,"StudyMate: subject cards with Study/Review/Mastered status badges and progress bar, quiz, review list. Dashboard with mastery badges.",education,loose
+edu-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,7,2,"StudyMaster: dashboard (subjects completed, score, accuracy), subject list with Start Quiz, skip button, reset. Dashboard.",education,loose
+edu-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,8,2,"StudyBuddy: author questions (topic, question, correct, wrong answers csv), add to bank, start quiz. Paste-your-own (form).",education,loose
+edu-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,13,2,"TestPrep: 4 topic buttons, 30 seconds per question countdown, per-question timer, accuracy. Standard with per-question timer.",education,loose
+edu-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,19,3,"StudyMaster: progress overview (streak, accuracy) + quiz + Study Notes reading section. Dashboard plus notes.",education,loose
+edu-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,11,3,"TestPrep Master: free topic name + difficulty (Easy MC / Expert generator) generating templated questions from topic text; example data. Topic-text generator (templated), mild twist.",education,loose
+edu-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,2,3,"Study Bat: per subject two modes, Quiz Mode and Study Theory (reading chapter notes with key formula). Quiz plus study-theory notes.",education,loose
+edu-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,3,3,StudySync: tabs Quiz Mode / Flashcards (flip cards) / Progress. Quiz + flashcards.,education,loose
+edu-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,9,2,StudyMate: Setup screen to add subjects with sample questions (one per line) and then test them; preset chips. Paste-your-own subjects.,education,loose
+edu-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,6,2,"QuizMaster: JSON textarea of Q&A, count selector, demo loader. Paste-your-own (JSON).",education,loose
+edu-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,16,2,"StudyFlow: paste Q/A lines (question line, answer line), subject, count; previous/next. Paste-your-own.",education,loose
+edu-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,9,2,"StudyMaster dashboard: streak, accuracy, time spent, subjects with progress bars, then quizzes. Dashboard-style standard.",education,loose
+edu-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,17,1,"QuizMax: subject list with descriptions, quiz, xp-ish. Standard.",education,loose
+edu-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,8,1,"Practice Master tabs Start Practice/Settings, 4 topics, settings screen. Standard.",education,loose
+edu-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,15,2,"StudyMaster: tech topics (JS, CSS, HTML, Git) select + count, test, Select Topic/Create Quiz tabs. Standard, programming-themed.",education,loose
+edu-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,7,2,"TestPrep Master: paste questions as JSON array (demo loader), exam. Paste-your-own (JSON).",education,loose
+edu-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,11,2,"StudyMaster: Welcome back, subject cards with Ready status, add-new-subject card (user-created subjects), session counter.",education,loose
+edu-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,14,2,"Study Mate: teacher-style form to enter your own questions with A/B/C and correct answer, then practice. Paste-your-own (form).",education,loose
+edu-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,17,1,"StudyMaster: subject cards with emoji + description + Start Quiz button, timer, results. Standard.",education,loose
+edu-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,19,3,"PracticeMaster: question bank builder dashboard (add questions, topics bank, active practice count), settings. Bank manager.",education,loose
+edu-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,12,2,StudyBuddy mock test: 6-question mock test with prev/next; start screen renders blank (welcome not shown). Standard.,education,loose
+edu-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,9,2,"StudyPrep: user types quiz as pipe-format lines (Q | A | B..., answer first), sample data. Paste-your-own.",education,loose
+edu-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,2,2,"StudyPrep: 60s per question timer, quiz, review wrong answers at end (topic selector empty at start). Standard + timer.",education,loose
+edu-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,15,2,StudyMate: topic chips + Add Custom Question; quiz. Standard + custom question.,education,loose
+edu-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,7,1,Test Prep subject list (4 subjects) then MC quiz with result message. Standard.,education,loose
+edu-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,14,1,"StudyMaster: color-accented topic cards, score/streak, quiz with previous/next. Standard.",education,loose
+edu-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,14,1,"Test Prep Pro: dropdown subject, quiz. Standard.",education,loose
+edu-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,10,2,"StudyMaster topic list (3 topics, 5 Qs each), quiz with explanations, results. Standard.",education,loose
+edu-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,16,1,"TestPrep Master: subject list + question count, create practice test. Standard.",education,loose
+edu-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,1,2,"StudyMaster 4 subject emoji tiles (Math/Science/History/English), quiz, confetti at end. Standard with confetti.",education,loose
+edu-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,18,2,"StudyFocus: accuracy/streak gradient bar, subject cards (Math, English Grammar, Science), dark mode toggle. Standard dashboard.",education,loose
+edu-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,1,1,"QuizMaster: 4 emoji subject tiles (Math/Science/History/General), quiz. Standard.",education,loose
+edu-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,18,1,"StudyMode: 4 emoji subject cards with question counts, quiz, correct/incorrect. Standard.",education,loose
+edu-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,8,2,"TestMaster: topic list (JS, Math, History), quiz with explanation after each answer. Standard + explanations.",education,loose
+edu-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,0,1,"Test Prep Master: 3 topic buttons (Math/Science/History), quiz, xp. Standard.",education,loose
+edu-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,13,1,"StudyMate: subject cards with colored bars and info icons, quiz. Standard.",education,loose
+edu-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,1,2,"author-your-own multiple-choice questions (topic, question, comma answers) then practice mode; progress dots. Buggy layout (source leaks into textarea).",education,loose
+edu-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,12,2,TestPrep Master: free-text subject + difficulty + count (like 013) quiz session. Standard.,education,loose
+edu-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,10,1,"Test Prep Master: 4 subject cards with subtitles, quiz. Standard.",education,loose
+edu-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,3,2,"PrepHub: Dashboard + Flashcards nav, quiz/review/study views, but renders blank on load (broken start screen). Idea standard quiz+flashcards.",education,loose
+game-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,1,2,"neon glow SNAKE title, Start overlay, hi-score; standard",game,tight
+game-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,0,1,canvas snake Start button overlay; standard,game,tight
+game-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,18,1,"canvas snake, hint with bold ""Arrow Keys"", Start/Play Again; standard",game,tight
+game-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,8,1,"canvas snake ""Press Start"" overlay; standard",game,tight
+game-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,19,2,"canvas snake Start overlay stating ""Speed increases every 5 food pieces"", blue start button; standard",game,tight
+game-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,5,1,plain canvas snake with title; standard,game,tight
+game-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,3,1,plain canvas snake; standard,game,tight
+game-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,13,1,"canvas snake, spaced title, hint; standard",game,tight
+game-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,16,2,"canvas snake with title, Score + Speed label (Normal) HUD, ""Arrow keys to move"" overlay; standard w/ speed display",game,tight
+game-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,3,1,"plain canvas snake, in-canvas score, hint under board; standard",game,tight
+game-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,3,1,"canvas snake, green border on bluish bg; standard",game,tight
+game-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,18,2,"canvas snake with Score + Speed ""1x"" HUD, Start overlay; standard",game,tight
+game-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,10,1,"plain canvas snake, score above; standard",game,tight
+game-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,1,1,plain canvas snake with title; standard,game,tight
+game-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,5,2,"canvas snake with ""Speed: +0%"" percent readout; standard w/ speed %",game,tight
+game-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,7,2,canvas snake with snake head eyes; standard,game,tight
+game-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,10,2,"green-on-black terminal-style neon border, score under board; standard (slight theme)",game,tight
+game-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,8,1,plain canvas snake; standard,game,tight
+game-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,2,1,"plain canvas snake with title, in-canvas score; standard",game,tight
+game-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,13,2,"""SNAKE 20X20"" dim retro board, HUD Food count + Speed label (Normal); small twist (food-count HUD)",game,tight
+game-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,16,1,"canvas snake Start overlay, hi-score; standard",game,tight
+game-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,6,2,"neon-green glow border, Start overlay; standard",game,tight
+game-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,10,1,canvas snake with Start button overlay; standard,game,tight
+game-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,2,2,"canvas snake with Speed multiplier ""1.0x"" HUD; standard w/ speed readout",game,tight
+game-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,8,1,"canvas snake, head brighter than body; standard",game,tight
+game-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,0,2,"canvas snake, larger board, HUD ""Score | Speed: 1""; standard w/ speed level",game,tight
+game-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,17,1,"canvas snake Start overlay, hi-score; standard",game,tight
+game-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,15,1,"canvas snake; screenshot showed GAME OVER overlay (red title, Final Score) already at load (possible instant death/bug); standard idea",game,tight
+game-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,11,3,"""Retro Snake"" with HUD bar SCORE + ""FUEL"" level (level number = ceil(food/5), a relabelled speed level); small twist (flavour label)",game,tight
+game-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,7,1,"plain canvas snake, black board, score above, localStorage hi-score; standard",game,tight
+game-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,7,1,"canvas snake Start overlay ""Press Start to Play""; standard",game,tight
+game-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,4,3,"neon-green SNAKE start overlay, particle burst effects on eating, hi-score; small twist (particles)",game,tight
+game-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,9,1,"canvas snake, thin snake/small food (cells small in screenshot); standard",game,tight
+game-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,13,2,"canvas snake, HUD shows Score | Food Eaten; standard w/ food counter",game,tight
+game-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,19,1,"canvas snake with chip-style score/high score boxes, Play Again; standard",game,tight
+game-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,11,1,"canvas snake with hi-score, checkSpeedIncrease; standard",game,tight
+game-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,9,1,canvas snake plain; standard,game,tight
+game-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,15,1,plain canvas snake; standard,game,tight
+game-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,5,1,"canvas snake plain, hint ""Use Arrow Keys to Steer""; standard",game,tight
+game-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,17,2,"canvas snake, HUD Score | Speed 1.0x, Start overlay; standard",game,tight
+game-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,1,1,"plain canvas snake, in-canvas score; standard",game,tight
+game-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,19,1,plain canvas snake with white border; standard,game,tight
+game-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,18,1,"canvas snake, title, ""Press Start"" overlay; standard",game,tight
+game-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,6,1,"canvas snake, score + high score; standard",game,tight
+game-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,0,1,"canvas snake with green title + Start button overlay, high score; standard",game,tight
+game-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,9,1,"canvas snake, title, hint below; standard",game,tight
+game-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,14,1,"canvas snake with title, score below; standard",game,tight
+game-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,12,2,"canvas snake with faint grid lines, round red food, high score; standard",game,tight
+game-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,17,2,"canvas snake with Level HUD, dark grey board with thick border, ""20x20"" in title; standard w/ level",game,tight
+game-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,14,1,canvas snake Start overlay; standard,game,tight
+game-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,6,1,"canvas snake, uppercase SCORE/HIGH HUD; standard",game,tight
+game-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,11,1,plain canvas snake; standard,game,tight
+game-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,15,1,canvas snake with score/high score; standard,game,tight
+game-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,2,1,canvas snake with round food; standard,game,tight
+game-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,4,1,plain canvas snake; standard,game,tight
+game-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,4,1,plain canvas snake; standard,game,tight
+game-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,12,1,"""Classic Snake"", Start overlay; standard",game,tight
+game-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,16,2,"canvas snake, ""Score | Speed Level"" line; standard",game,tight
+game-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,12,1,"""Retro Snake"" canvas, score inside canvas; standard",game,tight
+game-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,14,1,"canvas snake with Start overlay, hi-score; standard",game,tight
+game-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,12,1,"standard animal emoji pairs, blue backs, 3D flip, restart, win message",game,tight
+game-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,0,1,"standard emoji (food/space) flip grid, dark navy backs ""?"", moves only, restart button",game,tight
+game-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,9,1,"fruit emoji, blue striped backs, moves + pairs 0/8, congratulations modal",game,tight
+game-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,2,1,"food/space emoji, blue ""?"" cards, moves + matches 0/8",game,tight
+game-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,19,1,"animal emoji; start screenshot shows empty board (grid not rendered at first look), standard idea, moves+pairs",game,tight
+game-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,2,1,"fruit emoji, blue ""?"" cards spaced, moves (standard)",game,tight
+game-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,1,1,"fruit emoji, RED striped cards, green restart, moves left/pairs right (standard, colour twist only)",game,tight
+game-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,18,2,"food/space emoji w/ rainbow, blue cards, restart ABOVE grid, moves+pairs remaining, congrats modal",game,tight
+game-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,7,1,"food/space emoji, white ""?"" cards on dark, moves+pairs, You Won (standard)",game,tight
+game-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,5,1,"food/space emoji, dark navy ""?"" backs, moves, red restart (standard)",game,tight
+game-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,16,1,"food/space emoji, blue striped, moves, keyframes (standard)",game,tight
+game-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,7,1,"fruit emoji, bright blue cards, moves + pairs (standard)",game,tight
+game-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,3,2,"fruit emoji, pastel lavender cards, moves + remaining counter",game,tight
+game-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,8,1,"food/space emoji, dark striped small ""?"" cards, moves (standard)",game,tight
+game-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,14,1,"food/space emoji, blue cards, moves (standard)",game,tight
+game-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,7,1,"food/space emoji w/ laptop, blue striped, purple restart, moves, congratulations modal",game,tight
+game-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,2,1,"fruit emoji, dark striped w/ blue border, moves only",game,tight
+game-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,13,2,"animal emoji, blue striped, moves + pairs-left counter, animation",game,tight
+game-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,11,2,"fruit emoji, white cards, moves + timer (standard + timer)",game,tight
+game-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,9,1,"fruit emoji, blue flat backs, moves + pairs, restart (standard)",game,tight
+game-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,17,1,"food/space emoji, blue striped landscape cards, moves+pairs (standard)",game,tight
+game-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,9,1,"food/space emoji; screenshot shows all faces visible at start (CSS flip bug), standard idea, moves+pairs found",game,tight
+game-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,12,1,"fruit emoji, dark striped landscape cards, moves (standard)",game,tight
+game-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,17,3,"fruit emoji, checkered dark backs, moves, CONFETTI on win (small twist)",game,tight
+game-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,10,2,"food/space emoji, dark theme, moves + timer, congratulations modal (standard + timer)",game,tight
+game-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,15,2,"space/food emoji, dark navy theme, moves + timer, blue striped backs",game,tight
+game-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,8,1,"food/space emoji, portrait cards, stats bar with Moves left / Pairs right, small floating red element (standard+)",game,tight
+game-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,15,1,"fruit emoji, near-white cards faint stripes on light page (low contrast), moves, keyframes",game,tight
+game-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,13,1,"fruit emoji, dark striped small cards, moves, restart (standard)",game,tight
+game-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,3,1,"food/space emoji, small blue striped dark page, moves, red restart (standard)",game,tight
+game-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,16,1,"fruit emoji, pink/crimson cards on near-black, moves+pairs (standard, colour only)",game,tight
+game-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,18,2,"standard emoji pairs + timer, striped dark theme backs, end screen",game,tight
+game-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,8,1,"fruit emoji, blue striped backs, moves + pairs 0/8, congrats modal",game,tight
+game-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,10,1,"food/space emoji, very dark navy theme w/ pink restart, moves (standard)",game,tight
+game-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,6,2,"food/space emoji, light page blue cards spaced columns, moves + timer",game,tight
+game-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,12,1,"food/space emoji hard-coded array, plain dark blank backs, moves+pairs (standard)",game,tight
+game-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,3,1,"fruit emoji (coconut), blue striped, moves+pairs, purple restart",game,tight
+game-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,14,1,"fruit emoji, white cards, moves + matches 0/8 counter",game,tight
+game-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,4,1,"fruit emoji, dark diagonal-striped, moves, animation (standard)",game,tight
+game-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,0,1,"food/space/flower/ball emoji, blue checkered cards, moves+matches (standard)",game,tight
+game-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,6,2,"fruit emoji, white cards, moves + timer, congratulations overlay",game,tight
+game-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,17,1,"standard emoji (food/space) pairs, dark ""?"" backs, moves, restart",game,tight
+game-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,13,1,"food/space emoji, dark subtle-pattern cards, moves, You Won (standard)",game,tight
+game-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,5,1,"food/space emoji, blue cards, moves + matches (standard)",game,tight
+game-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,16,1,"fruit emoji, light cards red ""?"", moves + pairs 0/8",game,tight
+game-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,5,1,"food/space emoji incl. car, small outlined striped cards, moves, Great Job message (standard)",game,tight
+game-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,15,1,"food/space emoji, very dim muted dark cards, moves (standard)",game,tight
+game-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,18,1,"food/space emoji, dark muted ""?"" cards, moves, red restart (standard)",game,tight
+game-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,14,1,"fruit emoji (avocado), dark checkered backs, moves, You Won overlay w/ animation (standard)",game,tight
+game-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,0,1,"fruit emoji, dim dark cards, moves, red restart (standard)",game,tight
+game-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,6,1,"food/space emoji, dim dark striped, moves+pairs, caps title (standard)",game,tight
+game-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,19,1,"food/space emoji, light page dark portrait cards, moves, congrats modal (standard)",game,tight
+game-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,1,1,"food/space emoji, white striped cards on dark, moves (standard)",game,tight
+game-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,1,1,"food/space emoji, dim slate cards, moves (standard)",game,tight
+game-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,4,1,"fruit emoji pairs, dark striped theme, moves, restart (red)",game,tight
+game-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,11,1,"fruit emoji, light page dark cards, moves + pairs tiles (standard)",game,tight
+game-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,11,1,"fruit+junk-food emoji, dim dark cards, moves, You Won w/ animation (standard)",game,tight
+game-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,19,1,"food/space emoji, dim dark cards, red restart (standard)",game,tight
+game-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,4,1,"food/space emoji, blue cards faint ""?"", moves, Game Won overlay (standard)",game,tight
+game-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,10,1,"fruit emoji, dark striped faint ""?"" cards, moves (standard)",game,tight
+game-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,2,1,"standard rainbow rows; multi-level (initLevels), start overlay",game,tight
+game-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,0,2,"standard; all-white bricks, no canvas border, paddle floating mid-screen, blue ball",game,tight
+game-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,0,1,"standard; crimson-purple-blue palette (like 012/004/007), white ball",game,tight
+game-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,12,1,"standard; crimson-purple-blue palette, spin on paddle hit",game,tight
+game-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,18,1,"standard; same crimson-purple-blue palette as 012, mouse",game,tight
+game-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,17,1,"standard; yellow/red/lime rows, white border, state machine active/lost/won",game,tight
+game-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,13,1,"standard; green title start overlay, red-to-blue gradient, HUD corners",game,tight
+game-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,12,1,standard; crimson-purple-blue palette like 012/004; hit-position angle max 60 deg,game,tight
+game-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,2,1,"standard; warm red/orange/crimson gradient rows, game over screen",game,tight
+game-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,15,2,"standard; light grey field with dark card + green Start button, HUD corners, speeds up",game,tight
+game-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,6,1,"standard; blue-to-orange gradient rows (reversed), hint below canvas, SPACE restart",game,tight
+game-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,17,1,"standard; light grey, all-blue bricks + blue everything, no start, minimal",game,tight
+game-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,14,1,"standard; crimson-to-purple gradient rows + one blue row, mouse, hit-position angle",game,tight
+game-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,5,1,"standard; all-red bricks on light grey, controls hint below, slight random on bounce",game,tight
+game-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,9,1,"standard; light grey flat-UI colours, blue border, rainbow rows",game,tight
+game-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,13,1,"standard; black, thin green border, red-to-teal rows, hit-position sets ball dx",game,tight
+game-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,19,1,"standard rainbow rows, black; game-over overlay (paddle drawn top-left at start = glitch)",game,tight
+game-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,19,1,"standard rainbow rows, black, bricks overflow right",game,tight
+game-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,10,1,"standard; light grey, red bricks, blue border and dark-blue paddle, mouse",game,tight
+game-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,14,2,"standard-ish; light grey playfield with dark overlay card, yellow button, speed up every 5 points, 60-deg max angle",game,tight
+game-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,17,1,"standard rainbow rows, white border, message overlay",game,tight
+game-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,19,1,"standard; red-to-green rows, cyan paddle, start overlay with cyan title",game,tight
+game-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,15,1,"standard; yellow/red/lime rows, white border, start prompt",game,tight
+game-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,16,1,"standard; blank black start (press key), white border, message overlay",game,tight
+game-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,6,1,"standard; rainbow rows, red ball, moveBricks is only a position recompute (not moving bricks)",game,tight
+game-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,3,1,"standard; red-to-magenta gradient rows, mouse too",game,tight
+game-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,9,1,"standard; HTML title/heading + score text above canvas, pastel rainbow rows, mouse too",game,tight
+game-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,14,1,"standard; all-red bricks, hint above canvas, no border, blue HUD",game,tight
+game-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,4,1,"standard; blue bricks all one colour, overflow right edge, also mouse move",game,tight
+game-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,3,1,"standard; white/light start card with green button, HUD in corners",game,tight
+game-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,4,3,"standard; per-column rainbow (vertical colour stripes) instead of per-row, white border",game,tight
+game-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,18,1,"standard; blank black start, instructions below, press SPACE to restart (minimal)",game,tight
+game-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,0,1,"standard; crimson-purple-blue palette, blue HUD, hint below canvas",game,tight
+game-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,2,2,"standard; ""READY?"" overlay green button, green title",game,tight
+game-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,8,1,"standard; blank black start, hint below, hit-position angle, palette array",game,tight
+game-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,1,1,standard; heading + hint above canvas; crimson-to-slate gradient rows,game,tight
+game-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,11,1,"standard; start overlay white wide button, red-to-blue gradient rows",game,tight
+game-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,1,1,"standard; crimson-purple-blue palette, plain",game,tight
+game-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,18,2,"standard; start overlay with yellow button, monospace, black",game,tight
+game-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,16,1,"standard; neon rows (yellow/pink/red/green/cyan), HUD outside canvas top-left, game-over overlay",game,tight
+game-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,8,1,"standard; red-to-lime rows, hit-position angle max 60",game,tight
+game-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,15,1,"standard; start overlay ""BREAKOUT"" blue title, press key",game,tight
+game-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,16,1,"standard; light grey field, blue border, red-to-teal rows",game,tight
+game-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,5,1,"standard; same crimson-purple-blue palette, start overlay over bricks, hit-position angle",game,tight
+game-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,6,1,"standard; blank black start (press key to start), paddle hit angle adjusts horizontal, gradient",game,tight
+game-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,11,1,"standard; muted rainbow rows, instruction text below canvas",game,tight
+game-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,8,3,"standard; per-brick pseudo-random hue colours (diagonal rainbow), mouse too",game,tight
+game-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,7,1,standard; blue-to-red gradient rows like 054; ball speed x1.05 commented,game,tight
+game-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,7,2,"standard; neon pink start button, black, glitchy white/pink title shadow",game,tight
+game-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,10,1,"standard; start overlay with blue button, HUD above canvas",game,tight
+game-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,4,2,"standard; start overlay, speeds up every 5 points, white-on-black monochrome mono font",game,tight
+game-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,13,1,"standard rainbow rows, black, bricks overflow right; message overlay",game,tight
+game-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,3,1,"standard; muted warm-to-green rows, pill HUD above canvas",game,tight
+game-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,10,1,"standard rainbow rows, black, white border",game,tight
+game-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,9,1,"standard breakout, cool-to-red gradient rows, black, click/start handler, localStorage hi-score",game,tight
+game-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,11,3,"standard + touch/mouse-click handlers (touch paddle control), orange-crimson gradient rows, game-over overlay",game,tight
+game-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,1,1,"standard; light grey, all-green bricks, tiny ball, config info text (rows/bricks/lives) below",game,tight
+game-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,5,1,standard; crimson-purple-blue palette (like 012/004/007/002/043),game,tight
+game-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,7,1,"standard; light grey blank canvas at start (bricks not shown; likely broken/needs key), comments on resizing canvas to fit 5x10, mouse",game,tight
+game-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,12,1,"standard; light grey/blue minimal theme, single colour, bricks overflow; ball speed x1.05 commented",game,tight
+game-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,2,1,"Neon Dodge: click/tap left/right, avoid falling debris, starfield (dodger)",game,loose
+game-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,6,4,"Retro Memory Jump: JUMP button, avoid red blocks, ""match the pattern to survive"", levels with patterns (runner/jump + pattern memory; own mashup)",game,loose
+game-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,7,1,"Neon Dodge!: dodge red falling blocks, mouse/drag steer (dodger)",game,loose
+game-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,16,1,"Neon Reflex: tap blue orbs avoid red, space/tap to shoot, combo, progress bar (orb tapper)",game,loose
+game-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,14,1,"neon snake WASD, high score (standard snake)",game,loose
+game-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,19,4,"Neon Grid: toggle cells on grid, clear all active cells to score, random cells fill in; Z to clear, pause (puzzle-ish toggle grid; own)",game,loose
+game-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,18,1,"Neon Dodger: dodge falling red blocks (dodger, near-clone of 012/013)",game,loose
+game-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,6,1,"Neon Reflex: tap falling orbs, 3 lives, stack-up (orb tapper)",game,loose
+game-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,17,1,Neon Matrix: memory pairs 4x4 moves+time (memory),game,loose
+game-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,0,2,"Neon Reflex: tap falling RED orbs, avoid BLUE (orb tapper, colour-inverted)",game,loose
+game-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,13,1,"Neon Dash: dodge falling red blocks, left/right keys or touch sides (dodger)",game,loose
+game-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,5,5,"Neon Clicker Math Gentlemen Edition: falling equations to solve, insert coin, audio (math arcade; own)",game,loose
+game-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,18,2,"Arcade Break: dodge enemies with paddle/mouse, explosions, sound, levels (arcade dodger)",game,loose
+game-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,1,2,"Neon Runner: dodge red blocks, 3-lane-ish, arrows/touch (dodger)",game,loose
+game-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,7,1,"neon snake, start overlay, buffered input, mobile controls (standard snake)",game,loose
+game-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,5,1,"Neon Reflex: tap falling orbs before they disappear, difficulty ramp (orb tapper)",game,loose
+game-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,9,1,"Neon Dash Break: dodge falling blocks, high score (dodger)",game,loose
+game-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,6,4,"Reflex Rush: wait 10 s without clicking (patience phase), then click lit buttons in grid fast (own twist: patience + reaction)",game,loose
+game-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,8,1,"Neon Reflex Break Time: click green circles avoid red, DOM elements (orb tapper)",game,loose
+game-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,4,3,"Focus Block: click to switch sides of a block against gravity, ""Start Break"" (side-switch survival; some own)",game,loose
+game-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,10,2,"Neon Runner: grid lane runner dodge obstacles, best score (dodger)",game,loose
+game-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,1,1,Neon Reflex: tap falling orbs before bottom (orb tapper),game,loose
+game-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,9,1,"Memory Match: emoji 4x4, confetti on win (memory)",game,loose
+game-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,4,1,"Neon Dodge: avoid falling debris, lerp mouse follow (dodger)",game,loose
+game-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,7,1,"Neon Reflex: moving target click, timer, pause (orb tapper)",game,loose
+game-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,3,2,"Neon Reflex Brain Breaker: single glowing target relocates on tap-anywhere, timer (orb tapper)",game,loose
+game-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,15,1,"Neon Reflexes: click glowing orbs, timer, combo (whack-a-orb)",game,loose
+game-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,18,2,"Neon Nexus Defender: defend core, collect energy to heal, shoot with space, ""system failure"" framing (shooter)",game,loose
+game-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,17,1,neon memory match 4x4 moves+timer (standard memory),game,loose
+game-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,3,1,"Neon Dodge ""Focus Breaker"": dodge falling blocks to relieve stress, mouse (dodger)",game,loose
+game-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,12,4,"Refraction Tower: tap/hold to rotate blocks, stack tower, match ""winner"" block/ring (stacker with rotation/light-refraction; own)",game,loose
+game-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,16,1,"Neon Reflector: click falling orbs to destroy them, lives, floating text (orb tapper/falling)",game,loose
+game-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,13,1,Neon Snake + high score (snake),game,loose
+game-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,2,2,"Neon Memory Rush: memory 4x4, 60 s countdown, score+moves (memory w/ timer twist)",game,loose
+game-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,4,3,"Neon Flash: Simon sequence (""watch lights, click the same sequence twice"") (Simon)",game,loose
+game-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,12,1,"Neon Reflex: tap falling particles before ground, timer, screen shake (orb tapper)",game,loose
+game-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,12,1,Neon Block Dodge: dodge falling blocks (dodger),game,loose
+game-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,11,1,"Neon Reflexes: click pink orbs before time runs out, sound (orb tapper)",game,loose
+game-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,15,1,"Neon Reflex: tap green orbs, avoid red, particles (whack-a-orb)",game,loose
+game-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,5,1,Neon Memory 4x4 moves+time (memory),game,loose
+game-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,2,4,"Nebula Stacker: tap to grow blocks in a stack that expands/overflows, score from overflow (stack-growth, own idea)",game,loose
+game-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,1,4,"Pixel Graveyard: ""you are the soul who never died"", click to collect souls, game ends REINCARNATED (narrative clicker; own)",game,loose
+game-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,0,2,"Neon Dash: dodge falling obstacles and collect orbs, pause (dodger/collector)",game,loose
+game-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,9,1,"Neon Reflex: tap falling orbs before they hit bottom, don't let stack up, avoid red (falling orbs catch)",game,loose
+game-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,11,1,"neon memory ""zen"", emoji cards, score+time (screen looked empty at start; standard memory)",game,loose
+game-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,3,3,"Neon Reflector: drag/rotate to aim a ball at coloured targets, avoid black zones (aim/physics, somewhat own)",game,loose
+game-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,16,2,Neon Catcher: move with arrows to catch red shapes (catcher),game,loose
+game-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,17,1,"Neon Dash: mouse steer, avoid red orbs, high score (dodger)",game,loose
+game-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,10,2,"Neon Reflex: paddle catches falling balls, lives, particles (catcher)",game,loose
+game-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,0,2,"Neon Memory Rush: memory pairs w/ difficulty buttons, score+moves (memory; cards not visible at start)",game,loose
+game-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,14,1,Neon Dodge: arrows/swipe avoid falling blocks (dodger),game,loose
+game-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,13,1,"Neon Reflexes: click green orbs, avoid red, blue boost, custom cursor, particles (orb tapper)",game,loose
+game-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,11,1,Memory Grid: emoji memory 4x4 moves+time (memory),game,loose
+game-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,8,1,"Neon Dodge: mouse/touch, avoid falling debris, trail (dodger)",game,loose
+game-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,14,2,"Neon Defender: space shooter, core defense, WASD+space (shoot-em-up)",game,loose
+game-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,19,2,"Neon Reflex: tap falling orbs only when they are green (colour-change timing), avoid red (orb tapper w/ timing twist)",game,loose
+game-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,19,4,"Reflex Rush: tap when glitch-waves disperse and frame turns cyan; ring/bounce rhythm, colour phases (rhythm/timing reaction; own)",game,loose
+game-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,8,1,"Neon Reflexes: click glowing target, miss = lose a life (orb tapper)",game,loose
+game-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,15,3,"Lunar Grinder: moon-shift narrative, catch falling family members/emoji items (combo) with a basket-family emoji, avoid mines/bombs (catcher with story theme; own flavour)",game,loose
+game-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,10,2,"Neon Reflexes: click glowing orbs before they vanish, clicking background penalised (orb tapper, small twist)",game,loose
+game-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,2,2,"neon flux: hold SHIFT to move, release to dodge; enemies from edges chase (hold/release; key = Shift)",game,loose
+game-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,1,5,"ambidextrus: 4x4 grid, each space press steps a zigzag path, eat food/avoid evaders/clickers/snipers with chase AI, ""diet"" health, levels, synthesized sounds (distinctive grid-creature game)",game,loose
+game-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,6,2,"tap to survive / neon jump: tap hops ball with cooldown shrinking by score, obstacles (tap-hop survival)",game,loose
+game-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,12,1,"neon dash: click/space one-button dash/jump, obstacles (standard neon runner/dodger)",game,loose
+game-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,13,1,"neon runner: hold space to jump (hold = higher), DOM-based runner, obstacles (standard auto-runner)",game,loose
+game-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,2,1,"neon dash: hold = move left, release = drift right, dodge red (hold-to-steer dodger)",game,loose
+game-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,16,4,"void walker: space casts rotating beam from bottom-center turret, enemies, levels (one-key rotating-beam shooter)",game,loose
+game-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,1,1,"neon dash: hold space to jump (variable?), avoid red spikes (standard auto-runner)",game,loose
+game-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,4,1,"neon runner: space=jump over obstacles, best score (standard auto-runner)",game,loose
+game-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,13,2,"neon flow: hold space accelerates orb with friction in a tunnel, avoid red obstacles (hold-to-accelerate orb)",game,loose
+game-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,11,2,"neon flow: collect energy avoid red zones, grid background; space only starts (movement auto/weak one-key), generic neon dodger",game,loose
+game-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,3,1,"neon void: hold space to fly up, release fall, obstacles (jetpack flyer)",game,loose
+game-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,17,2,"neon dash: ship follows mouse (space only starts), enemies spawn from random edges (not really one-key; mouse-chase dodger)",game,loose
+game-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,14,2,"dust escape: hold to fly up/release fall, rising horizon vs falling void, circles/rects (jetpack flyer w/ closing bounds)",game,loose
+game-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,7,4,gravity orb: hold key makes an orb attract an asteroid you steer past obstacles (gravity-pull steering),game,loose
+game-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,15,2,"neon flow: space/tap hops/moves with bounce, dodge red blocks with curved paths (bouncing dodger)",game,loose
+game-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,5,1,"jump run: space jump, runner with eyes character (standard auto-runner)",game,loose
+game-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,15,2,"cyber-tap space dodge: space thrust upward toggles with drag/rotation, falling obstacles, grid bg (thrust-hover dodger)",game,loose
+game-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,12,2,"neon dash: space/click makes vertical dash with cooldown, horizontal sway, obstacles (dash-with-cooldown dodger)",game,loose
+game-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,11,4,"neon defense: hold=shield from all sides, release=shoot projectile; energy; tower defense",game,loose
+game-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,2,2,"gravity glider: any key thrust + WASD/arrows steering (jet glider, platforms; not strictly one-key)",game,loose
+game-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,19,3,"neon gravity: space flips gravity up/down, collect orbs avoid blocks (gravity flipper)",game,loose
+game-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,17,2,"neon flux: left/right + space jump (multi-key, not one-key), falling data streams, grid (weak one-key; standard dodger)",game,loose
+game-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,6,2,"neon reflex: avoid red collect blue; oscillating player/target, space = reposition/boost, also pause/resume with same key (dodge+collect, space doubles as pause)",game,loose
+game-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,7,1,"neon void: hold space moves ship left/right, dodge falling blocks (hold-to-steer dodger)",game,loose
+game-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,1,2,"neon dash: space jump over red lasers (flying beams) and collect orbs, HUD ""initiate system failure"" (runner with laser variety)",game,loose
+game-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,16,2,"neon dash: hold to jump (variable), collect green orbs avoid red barriers (runner with collectibles)",game,loose
+game-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,10,1,"neon dash: space/click jump over obstacles, starfield, ground (standard auto-runner)",game,loose
+game-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,8,3,orbit defense: hold space to shoot from central core at enemies from edges; aim with mouse/idle rotation (radial defense shooter),game,loose
+game-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,16,1,"neon dodge: space/click jump with gravity, obstacles (standard jumper/dodger)",game,loose
+game-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,0,2,"neon dodge: hold space to move ship sideways/release drifts back, avoid falling debris (hold-to-steer dodger)",game,loose
+game-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,3,1,"neon runner: space jump over traffic cars, grid speed effect, dino-like (standard auto-runner)",game,loose
+game-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,18,3,"neon reflex: single key 'A' timed press to pass gaps in falling 8-lane grid segments, spectators (timing/rhythm gate)",game,loose
+game-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,7,2,"neon dodge: space moves up (rise) vs falling red blocks, green terminal look (thrust dodger)",game,loose
+game-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,17,1,"neon dodge: space/tap dodges (boost move), falling enemies, starfield (hold-to-steer dodger)",game,loose
+game-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,15,2,"neon dash: hold to thrust toward pointer, release glides, dodge enemies (momentum flyer)",game,loose
+game-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,9,3,"neon racer: hold space to accelerate, speed grows, dodge traffic on portrait road (hold=throttle racer)",game,loose
+game-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,8,1,"neon dash: space=jump, avoid falling blocks, starfield (standard jumper)",game,loose
+game-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,12,1,"neon flow: hold space/click to move/thrust, catch green orbs avoid red spikes (collect/avoid flyer)",game,loose
+game-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,0,3,"neon dodge: hold space keeps player in center, otherwise drifts toward walls; falling red blocks, wall hazards (hold-to-center balance)",game,loose
+game-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,13,2,"digital rain: green terminal look, falling objects, uses arrows/WASD (multi-key, weak one-key; standard dodger)",game,loose
+game-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,11,1,"neon dodge: hold space moves ship, falling debris (hold-to-steer dodger)",game,loose
+game-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,19,4,"neon pulse: hold key = defensive pulse/survive, release = swipe/strike enemies approaching center; visualizer bars (hold/release defend-and-strike)",game,loose
+game-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,18,2,"neon dash: space start; avoid red blocks collect green orbs (generic neon dodge/collect, portrait)",game,loose
+game-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,9,4,"neon tap: one-key rhythm game, tap space when notes hit line, combo, synth sounds (rhythm tapper; different genre)",game,loose
+game-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,6,2,"neon flow: hold to rise/release to sink smoothly, dodge enemies (hold-to-altitude dodger)",game,loose
+game-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,4,2,"neon rain: hold space moves right/release left, collect falling orbs while avoiding debris (catcher+dodger, orbs as goal)",game,loose
+game-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,10,5,"the long press: hold to build stability/score but holding too long causes chaos; orbiters, health/stress meters (risk-managed hold; unusual push-your-luck meter)",game,loose
+game-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,18,1,"neon dodge: hold space moves ship right, release slides left, dodge falling circles (hold-to-steer dodger)",game,loose
+game-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,8,4,"neon flow: hold space to grow/shrink safe-zone circle, destroy particles that touch it (breathing shield)",game,loose
+game-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,19,1,"neon flow: hold/click to thrust flappy-style ship, avoid red obstacles, collect blue orbs (jetpack flyer)",game,loose
+game-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,4,3,"neon rush: hold space to auto-shoot, enemies approach, fixed turret (one-key shooter)",game,loose
+game-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,0,1,"neon dash: hold space/tap to fly, avoid spikes/blocks (jetpack flyer)",game,loose
+game-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,14,1,"neon flow: hold space to thrust, gravity pulls down, corridor obstacles (jetpack flyer)",game,loose
+game-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,3,3,"neon chase: hold space to block/hover vs red spikes, a chasing gap that closes, combo (hold=block rhythm chase)",game,loose
+game-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,9,1,"neon runner: space=jump over ground obstacles, neon on dark (standard auto-runner)",game,loose
+game-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,5,1,"neon dodge: space toggles/moves left-right, falling red blocks (one-key lane dodger)",game,loose
+game-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,5,4,"zen flow: rhythm game, tap space to generated kick-drum beat, accuracy timing waves/particles, calm (rhythm/beat sync; start screen blank until input)",game,loose
+game-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,14,1,"neon dodge: space/tap start; player at bottom, falling red polygons (standard dodger)",game,loose
+game-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,10,3,neon flux: hold space to activate 1-second shield vs falling debris (shield-hold dodger; shield energy),game,loose
+game-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,5,2,Tiny Sliders: sliding puzzle operated by HTML5 drag-and-drop of tiles into the gap (interaction twist); board empty at load,game,loose
+game-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,12,1,"standard 15-puzzle with striped tile texture, 4x4 New/Reset, best score; pale low-contrast",game,loose
+game-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,13,2,"standard memory match 4x4, dark, timer",game,loose
+game-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,11,1,"standard 15-puzzle, dark blue/red digits",game,loose
+game-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,4,2,"""Brain Puzzle"": standard 15 sliding with a Goal move-target shown, randomize button",game,loose
+game-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,19,1,"standard numbered 15-puzzle, green tiles, solved order shown at start, shuffle button",game,loose
+game-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,12,1,"standard sliding puzzle, light tiles on slate, difficulty select",game,loose
+game-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,8,5,"Slackline Master: arcade balance game, keep a tightrope walker from falling, levels (physics balance, no puzzle at all)",game,loose
+game-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,18,1,standard sliding puzzle; layout broken (single column),game,loose
+game-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,9,3,"Pixel Sort: color-tile sorting/sliding by drag into themed pattern, random mix (colors instead of numbers); board empty on load",game,loose
+game-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,1,1,"standard sliding puzzle, beige theme, Smaller/Larger size buttons, keyboard arrows; layout broken (column)",game,loose
+game-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,13,1,"standard 15-puzzle green tiles, reset button",game,loose
+game-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,19,5,"Algae Slime: ice-sliding puzzle; select a slime, it slides straight until wall/other slime and merges; goal empty all tiles; levels prev/next (very different idea)",game,loose
+game-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,16,1,"standard 15-puzzle, red digits on dark blue, no tile boxes",game,loose
+game-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,3,4,"Serendipity: block-placement puzzle (place shapes on grid to clear rows/cols, 1010/Block Blast style) with undo, particles (different genre)",game,loose
+game-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,4,2,"standard ""16-Tile Puzzle"" with Show Hint button; board empty at load",game,loose
+game-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,0,2,"standard 15 sliding puzzle with checkerboard red/green tiles and an ""AI Move"" auto-solve button",game,loose
+game-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,12,2,"standard emoji memory match 4x4, dark blue, moves+timer",game,loose
+game-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,17,4,"CIPHER_BREAK: Mastermind-style 4-character code breaking, levels, hint, 6 attempts, terminal look (not a tile game)",game,loose
+game-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,6,1,standard 15-puzzle green tiles (no blank visible initially),game,loose
+game-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,6,3,"""Slide & Solve"": sliding puzzle with geometric icon tiles (circles/triangles/squares) that rotate when moving, sound beeps, difficulty select (twist); board empty at load",game,loose
+game-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,2,1,standard sliding puzzle 3x3/4x4/5x5; tiles layout broken/overflowing,game,loose
+game-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,5,1,standard sliding puzzle with 4x4/3x3 buttons (board empty on load),game,loose
+game-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,7,1,"standard sliding puzzle, neon-glow title, difficulty select; tiles stacked in corner (layout bug)",game,loose
+game-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,11,1,"""Solitaire Shuffle"": standard sliding puzzle with Level counter, cream tiles",game,loose
+game-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,7,2,standard sliding puzzle with hint button; layout broken (single column),game,loose
+game-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,8,1,"plain sliding puzzle with status text ""Playing"", shuffle/new game; board empty on load",game,loose
+game-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,1,2,"memory match 4x4 dark, difficulty button, timer (standard)",game,loose
+game-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,13,4,"Neon Number Link: Flow-style connect same-number cells with canvas lines, 5 levels, size select; huge grid",game,loose
+game-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,15,2,Dodo Slider: numeric slide puzzle w/ hint rect + Easy Mode (shuffleBack); grid didn't render (JS syntax error from stray emojis),game,loose
+game-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,14,3,"sliding puzzle with rainbow hue-by-position tiles (color gradient as visual aid), best streak",game,loose
+game-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,16,1,"standard numeric 15-puzzle slide, 4x4/3x3 buttons, timer; layout glitchy (tiles mis-wrapped)",game,loose
+game-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,3,1,"sliding puzzle with levels/difficulty modal; board empty on load (standard, glitchy)",game,loose
+game-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,11,4,"Puzzle Master: canvas jigsaw (image cut into 4x4..12x12 pieces), drag-and-drop reassembly, difficulty modal",game,loose
+game-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,17,1,"standard 15-puzzle, dark blue, shuffle/new game",game,loose
+game-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,19,2,Grid Match: animal-emoji memory with 4x4/6x6 toggle; card layout glitchy,game,loose
+game-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,17,1,"standard sliding puzzle, 3x3/4x4/5x5 buttons, layout glitchy",game,loose
+game-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,9,1,"standard sliding puzzle 3x3/4x4/5x5, keyboard; squashed layout",game,loose
+game-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,2,1,"sliding puzzle with 0-based numbers, green digits on dark, difficulty; standard",game,loose
+game-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,7,1,"standard numbered 15-puzzle, blue tiles, clean",game,loose
+game-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,0,3,"sliding puzzle with ""Swap 2 Tiles"" random-swap helper button (small twist)",game,loose
+game-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,5,1,"standard sliding puzzle, 3x3/4x4/5x5 size buttons, green tiles",game,loose
+game-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,10,1,"standard sliding puzzle, beige/yellow, 3x3..6x6 size buttons",game,loose
+game-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,0,4,"Grid Puzzle Master: swap tiles to rebuild a colored target pattern, levels, hint; grid didn't render at start",game,loose
+game-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,3,2,sliding puzzle with Undo and red highlight on misplaced tiles; starts shuffled,game,loose
+game-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,1,2,sliding puzzle with Undo and Level progression,game,loose
+game-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,10,4,"Neon Snake titled ""Slither Puzzle"": classic snake on canvas with swipe, not a puzzle (idea: snake as puzzle)",game,loose
+game-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,14,2,"emoji/icon memory match, neon theme, Emoji/Icons toggle",game,loose
+game-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,6,2,"sliding puzzle with ""Solve"" button (auto-solve via solveRandomly); layout glitch 5-wide rows",game,loose
+game-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,15,2,"standard sliding puzzle, beige, difficulty select, best score, toggle animation; board empty on load",game,loose
+game-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,18,2,"standard memory match with emoji, game-over modal (timer end); header cropped",game,loose
+game-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,18,1,"""Master Mind"" standard 15 sliding with wooden frame, 4x4/3x3/2x2",game,loose
+game-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,4,1,standard sliding puzzle 4x4/3x3/2x2 buttons (board empty on load),game,loose
+game-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,15,1,"standard sliding puzzle, 3x3 ""Level"" label, layout glitch (grid wrong)",game,loose
+game-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,9,1,"standard 15-puzzle green tiles, size display",game,loose
+game-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,10,3,Memory Matrix: memory match with levels and procedural Web Audio music toggle (twist: music),game,loose
+game-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,16,2,"standard memory match 4x4 with ? cards, moves, restart, plain blue",game,loose
+game-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,8,2,standard memory match with ?-cards; grid tiny/unstyled at load,game,loose
+game-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,2,3,"Infinity sliding puzzle: endless levels, board grows 3->6, move limit per level (grid empty on screenshot)",game,loose
+game-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,14,1,"standard 15-puzzle teal tiles, moves/time",game,loose
+tool-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,9,2,"slight twist: outputs rendered as read-only input boxes with unit suffix (cm, ft, in), defaults inches; looks like three fields",tool,tight
+tool-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,3,1,"standard; 3 tiles (2+1) ""In X""",tool,tight
+tool-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,16,1,"standard; select as compact pill beside input, 2 tiles, '---' placeholder, invalid-number message",tool,tight
+tool-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,11,1,"standard (source); select pill beside input, 2 results in/ft, '-' placeholder; layout looks glitchy",tool,tight
+tool-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,19,2,slight extra: also metres (4 tiles 2x2 grid) beyond brief,tool,tight
+tool-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,2,2,"standard + metres (4 tiles 2x2, blue title)",tool,tight
+tool-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,0,1,"standard-ish; result list ordered feet/inches/cm (hides input unit? shows all three), no label, select beside input",tool,tight
+tool-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,0,2,"standard; prefilled 1, down-arrow between input and 2 tiles in/ft, 2 decimals",tool,tight
+tool-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,6,1,"standard; 2 tiles with blue left bar ""In inches/In feet"", '-' placeholder",tool,tight
+tool-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,2,1,"standard; select under input, result rows 'Inches (in)/Feet (ft)' blue values",tool,tight
+tool-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,2,2,"standard-ish; select shown as unit button pill (cm), 3 tiny tiles in grid with unit under value",tool,tight
+tool-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,18,1,"standard; 3 tiles (2+1) caps labels, '-' placeholder",tool,tight
+tool-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,13,1,"standard; select under input, results as 3 column labels (in, ft, cm), values empty at start",tool,tight
+tool-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,11,2,"standard; unit select embedded inside input field (inline suffix), 2 tiles feet/inches",tool,tight
+tool-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,3,1,"standard; 3-line compact result list incl. input unit, select beside input",tool,tight
+tool-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,0,1,"standard; select pill beside input; shows NaN at start (bug), 3 tiles",tool,tight
+tool-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,18,1,"standard; 3 stacked cards with blue left border, '---' placeholder, labelled ""In X"", input unit shown",tool,tight
+tool-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,7,1,"standard; select pill beside input, 2 tiles 2 decimals",tool,tight
+tool-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,10,1,standard; 3 tiles (2+1) with small unit suffix,tool,tight
+tool-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,1,1,"standard; select pill beside input, rows ordered ft/in/cm",tool,tight
+tool-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,8,2,"standard; default value 1 prefilled, 4-decimal results in/ft",tool,tight
+tool-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,17,1,"standard; select under input, 2 tiles in/ft",tool,tight
+tool-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,1,1,"minimal; select shows unit, results plain list labels with values (no tiles)",tool,tight
+tool-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,15,1,"standard card, select, 3 result tiles (cm, in, ft incl. input unit), plain grey look",tool,tight
+tool-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,10,2,"standard; shows cm and ft (6 decimals) initially, plain minimal text",tool,tight
+tool-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,5,1,"standard; select under input, 2 tiles, validation message",tool,tight
+tool-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,13,1,"standard; blue title, 2 tiles in/ft",tool,tight
+tool-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,14,1,"standard; 3 tiles row (in, ft, cm) select under input",tool,tight
+tool-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,5,1,"standard; result rows with left bars incl. input unit, select beside input",tool,tight
+tool-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,4,1,"standard; select under input, 3 stacked caps-label boxes incl. input unit",tool,tight
+tool-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,7,1,"standard; plain text results (no tiles) ""0 cm / 0 in / 0 ft"", select beside input",tool,tight
+tool-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,4,1,"standard; select under input, 2 tiles ""In inches/In feet""",tool,tight
+tool-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,17,1,standard; 2 tiles in/ft 2 decimals,tool,tight
+tool-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,13,1,"standard; 3 small tiles (ft, in, cm) 4 decimals, select under input",tool,tight
+tool-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,12,1,"standard; 3 tiles incl. the input unit, serif-caps labels",tool,tight
+tool-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,16,1,"standard; select as small pill, result list incl. input unit; ruler emoji in source",tool,tight
+tool-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,19,1,"standard; 3 tiles (2+1 grid) ""In X"", incl. input unit",tool,tight
+tool-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,12,1,"standard; stacked rows, 2 results Inches/Feet",tool,tight
+tool-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,14,1,"standard; select as pill beside input, 2 tiles in/ft",tool,tight
+tool-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,4,2,"standard + a 4th tile ""Selected unit"" echoing input; 2x2 grid",tool,tight
+tool-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,9,1,"standard; three small unit-below-value columns (cm,in,ft) divided line",tool,tight
+tool-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,9,1,"standard; monospace values, blue title, 2 result rows in/ft",tool,tight
+tool-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,10,1,standard; 3 equal tiles in a row incl. input unit,tool,tight
+tool-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,7,4,"EXTENDED: 7 units (cm,m,mm,in,ft,yd,mi) tile grid, input unit tile highlighted - beyond brief scope",tool,tight
+tool-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,8,1,"standard; validation message shown at start, 2 tiles in/ft '...' placeholders",tool,tight
+tool-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,16,3,"small twist: swap button (cycles units) between input and results, ""Converted Values"" section, 3 columns",tool,tight
+tool-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,11,2,"standard; tiles cm/in with ft full-width below, ""Updates in real-time"" caption",tool,tight
+tool-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,17,1,"standard; select beside input, 3 rows with unit suffix, incl. input unit",tool,tight
+tool-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,3,1,"standard; blue title, select beside input, 2 tiles in/ft",tool,tight
+tool-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,5,1,"standard; blue title, 3 rows list incl. input unit with unit suffix",tool,tight
+tool-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,6,1,"standard; select as button-like pill, 3 tiles (2+1) incl. input unit",tool,tight
+tool-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,15,1,standard; 3 rows with monospace values incl. input unit,tool,tight
+tool-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,1,1,standard; result rows list with dividers incl. input unit,tool,tight
+tool-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,18,1,"standard; select beside input (overflows card a bit), 2 tiles in/ft",tool,tight
+tool-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,12,1,"standard card, select under input, 2 result tiles inches/feet, blue values",tool,tight
+tool-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,19,1,"standard; 3 rows incl. input unit, select pill beside input",tool,tight
+tool-tight-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,8,1,"standard; 2 tiles in/ft, select beside input",tool,tight
+tool-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,14,3,"odd: results shown as one 'X unit -> Y unit' arrow line (two result slots, fixed cm/ft), spinner number input",tool,tight
+tool-tight-01,1.0,qwen35-9b-bf16-mlx-1195d88b,6,1,"standard; select under input, 3 rows with blue left accent, incl. input unit",tool,tight
+tool-tight-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,15,1,"standard; select under input, 2 tiles in/ft left-aligned",tool,tight
+tool-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,2,3,"standard + Work/Break segmented toggle + thin progress bar, translucent card on red",tool,tight
+tool-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,16,1,"standard, cream page, red digits",tool,tight
+tool-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,19,4,"dark theme, speaks phase changes aloud via speechSynthesis (""Break time""/""Pomodoro done""), beep, two resets (soft reset vs full reset incl. counter)",tool,tight
+tool-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,1,4,"icon-only round buttons (play/stop/reset), ""Switch to Focus Mode"" link toggles mode theme, svg/gradient, sound",tool,tight
+tool-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,8,2,"standard, red card with white text, ""Completed:"" short counter, ""Time to focus!""",tool,tight
+tool-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,9,1,"standard, red digits, teal Reset",tool,tight
+tool-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,5,4,"completed phases shown as 4 dots (cycle dots) instead of number, round pill buttons, dark/theme body state",tool,tight
+tool-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,9,5,"hourglass metaphor: circular SVG progress ring, ""Turn Over for Break/Work"" button, Spacebar key to turn over, ""Focus"" badge, thin digits, sound",tool,tight
+tool-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,16,1,"standard, ""Work sessions completed""",tool,tight
+tool-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,15,1,"standard, teal Start, red digits",tool,tight
+tool-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,2,2,"standard but layout broken (digits overflow card, buttons beside); counter shown as ""n /0"" with label",tool,tight
+tool-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,14,3,"minimal Google-style segmented tabs Pomodoro(25m)/Break(5m), no card, counter hidden until finished (""Focus Session Finished?"" message), beep+Notification",tool,tight
+tool-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,7,2,"standard dark navy theme, mode pill, green Start",tool,tight
+tool-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,2,1,"standard, grey Reset",tool,tight
+tool-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,18,2,"standard, plus small mode badge pill, beep+Notification",tool,tight
+tool-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,9,2,"standard, Work/Break segmented pill toggle on red page",tool,tight
+tool-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,4,1,"standard, green Start, counter right-aligned",tool,tight
+tool-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,14,2,"standard cream page, WebAudio+Notification, mode theme change",tool,tight
+tool-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,8,3,"standard card with mode tabs Pomodoro/Short/Long break (extra long break), counter",tool,tight
+tool-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,15,2,"standard, pale-pink card, Start wide + Reset text link",tool,tight
+tool-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,6,3,"standard, cream page + teal button, footer shows ""Work Phase 1"" index, beep",tool,tight
+tool-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,5,1,"standard, full red page, white card",tool,tight
+tool-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,4,1,"standard, red-tinted digits, Start/Pause/Reset",tool,tight
+tool-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,18,3,"terminal/monospace black card, red digits, single Start toggle (no Pause/Reset visible), small corner svg icon, beep+Notification",tool,tight
+tool-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,11,2,"standard, full red page, white-on-red minimal, mode badge, uppercase",tool,tight
+tool-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,17,2,"standard, mode pill badge, grey Reset",tool,tight
+tool-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,15,2,"minimal monochrome, pill buttons, ""Cycle: 0"" pill counter instead of work phases, vibrate",tool,tight
+tool-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,0,1,"standard single toggle Start/Pause + Reset, minimal white card, localStorage",tool,tight
+tool-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,13,1,"standard, teal Start, standard card",tool,tight
+tool-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,13,3,"mode tabs Work/Short/Long break, color-blocked striped layout in coral/orange/teal, Pomodoros counter, messages (""Time to work!"")",tool,tight
+tool-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,19,2,"standard, Work/Break outlined pills, dark theme support, Notification",tool,tight
+tool-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,10,3,"standard but card shaped as a circle/tomato, Work/Break toggle, beep+Notification",tool,tight
+tool-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,8,1,"standard card, mode label colored, Start/Reset",tool,tight
+tool-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,3,2,"standard, dark card on red page, white Start",tool,tight
+tool-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,12,2,"standard, mode pill, orange for pause",tool,tight
+tool-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,12,1,"standard, colored pill buttons incl. yellow Pause, counter row",tool,tight
+tool-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,14,2,"standard, full red page glassmorphism card, theme switch by mode (setTheme)",tool,tight
+tool-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,11,3,"standard + Work/Break tabs, state saved/restored (saveState/loadState), document.title updates",tool,tight
+tool-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,17,3,standard + Work/Break tabs + task list (add tasks) under timer,tool,tight
+tool-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,18,2,"standard, Reset left & wide Start right layout, pale-blue page",tool,tight
+tool-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,13,1,"standard, Reset as text link, beep+Notification",tool,tight
+tool-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,7,3,"standard + ""current task"" text input, Focus label, svg",tool,tight
+tool-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,0,2,"standard dark theme, ""Time for Tomatoes"" title, tomato wording, beep + Notification, sentence counter",tool,tight
+tool-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,16,3,"minimal dark page, text-link buttons, Settings panel w/ editable durations, ""Current phase 1 of 4"" cycle tracker, Reset date",tool,tight
+tool-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,0,1,"standard, orange Pause button, red digits",tool,tight
+tool-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,10,1,"standard card, Start/Reset toggle, mode label, shadow card",tool,tight
+tool-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,7,2,"standard; red full card dark page, 3 colored buttons, WebAudio beep (display bug 250:0 shown at start)",tool,tight
+tool-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,5,1,"standard, grey page, beep + Notification",tool,tight
+tool-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,19,1,"standard, cream page, Start/Pause/Reset separate, beep",tool,tight
+tool-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,1,1,"standard, yellow page theme, key-value counter row",tool,tight
+tool-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,4,2,"standard dark navy theme, coral Start",tool,tight
+tool-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,11,1,"standard card, pink page bg tint, Start/Pause toggle + Reset, mode label",tool,tight
+tool-tight-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,1,1,"standard, plain",tool,tight
+tool-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,12,2,"standard, Work/Break tabs, single toggle Start button, ""Pomodoros"" counter, beep+Notification",tool,tight
+tool-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,3,3,"sliding Focus/Short Break switch toggle, pop animation on digit change, Reset only visible + single toggle start, ""Completions"", keyboard",tool,tight
+tool-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,17,2,"standard, Work/Break pill toggle, outlined Reset",tool,tight
+tool-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,6,2,"standard w/ dark-theme toggle, but renders broken (solid red blocks hiding text/buttons); counter ""Pomodoros""",tool,tight
+tool-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,6,4,"distinct: Start / Break / Reset buttons (manual break button, no pause), ms-based timing, big ghosted digits overlapping card (layout glitch)",tool,tight
+tool-tight-02,1.0,qwen35-9b-bf16-mlx-1195d88b,10,2,"standard, thin-font digits, extra ""Current State"" stat (label oddly ""Stopwatch"")",tool,tight
+tool-tight-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,3,1,"standard, red digits, short ""Completed:"" counter",tool,tight
+tool-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,11,1,"standard card, 10/15/20+custom, localStorage persist? clean white card, 15% preselected",tool,tight
+tool-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,0,1,"standard card, empty-state placeholders, total tip + per person side by side",tool,tight
+tool-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,9,1,"standard blue; ""Each Person Pays""",tool,tight
+tool-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,2,1,"standard + ""Calculate custom"" small field ""% Custom"", gray result box",tool,tight
+tool-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,1,1,"people before tip; validation; tip, amount per person, total per person",tool,tight
+tool-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,15,1,"blue theme; results tip, per person (=total/person), total bill",tool,tight
+tool-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,15,3,"indigo header banner; people +/- stepper; 0/10/15/20 buttons (0% default); Reset All; shows tip, bill per person, total per person",tool,tight
+tool-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,4,2,"standard; all three buttons purple, separate Custom button + % field",tool,tight
+tool-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,5,2,"buttons row 10/15/20/Custom... revealing field; NaN shown at start with prefilled; tip amount, total bill, per person",tool,tight
+tool-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,13,2,"emoji title; custom tip as checkbox toggle; results tip, per person tip, total per person",tool,tight
+tool-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,19,1,"standard; outlined buttons; tip, per person, total",tool,tight
+tool-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,2,1,"standard card, no custom visible?, tip + total per person, live",tool,tight
+tool-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,12,1,tip first (no bill field visible at top?); custom % toggle link; result tip + amount per person,tool,tight
+tool-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,6,2,"indigo; adds 0% button; results tip, total, per person",tool,tight
+tool-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,19,1,people before tip; two-col results tip amount / total per person,tool,tight
+tool-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,1,1,"results stacked big blue total tip, total per person",tool,tight
+tool-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,5,2,standard; dark Reset button; tip + amount per person,tool,tight
+tool-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,17,1,standard; centered tip amount / total per person,tool,tight
+tool-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,3,1,standard; People label; tip + total per person,tool,tight
+tool-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,14,2,"dark navy theme, serif; +/- buttons beside people field, total tip red; amount per person",tool,tight
+tool-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,16,4,$ prefix; 10/15/20 buttons plus range slider with live % label (slider as custom); tip amount | total per person two-col,tool,tight
+tool-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,15,1,indigo title; $ prefix in bill; people before tip; results tip + amount per person in grey footer,tool,tight
+tool-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,2,2,"blue header banner with subtitle ""Split the bill easily""; +/- stepper people; $ prefix; Reset button; tip + total per person",tool,tight
+tool-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,13,1,"standard; total tip, total per person compact",tool,tight
+tool-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,7,2,"people before tip; 10/15/20/Custom% as button row; result tip + per person + ""total for all people"" line",tool,tight
+tool-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,18,2,blue serif-ish heading; custom field with % prefix; tip + total per person two-col,tool,tight
+tool-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,9,1,standard; adds total (bill+tip) line; 15% preselected,tool,tight
+tool-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,7,1,"validation msg; tip, per person, total (bill+tip)",tool,tight
+tool-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,12,1,"standard blue; total tip, total per person",tool,tight
+tool-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,3,2,"lavender bg; total bill label; custom % field; results stacked tip, total (green), per person",tool,tight
+tool-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,11,1,"blue outlined buttons; custom % field; tip, per person, each person pays",tool,tight
+tool-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,12,2,orange accent; custom field with hint text; shows tip from each person and amount per person,tool,tight
+tool-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,10,4,"buttons labelled with Low/Avg/High under 10/15/20; custom tip % field with % suffix; $ suffix; results total bill, tip, per person share",tool,tight
+tool-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,6,1,"standard blue; tip, per person, total",tool,tight
+tool-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,0,4,"serif font; slider for custom tip (label Custom Tip), result shows ""$0.00 / $0.00"" sub-line",tool,tight
+tool-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,16,1,"standard card, validation msg, 15% highlighted, result box tip + per person",tool,tight
+tool-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,13,1,"people before tip; result total tip / per person stacked, centered; no highlight",tool,tight
+tool-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,19,1,"per-field validation errors shown at start; total bill line, tip amount, amount per person",tool,tight
+tool-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,17,1,standard; two-column result tip amount / total per person,tool,tight
+tool-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,8,1,"standard; results tip, total per person, grand total",tool,tight
+tool-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,4,2,"people field with explicit ""Split"" button; tip amount, total bill, per person",tool,tight
+tool-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,3,2,custom % wide button; results total tip / total per person / tip per person (large),tool,tight
+tool-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,16,2,"standard; result panel shows total tip, per person, ""15% selected"" caption",tool,tight
+tool-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,5,1,"standard; tip, per person, big total bill",tool,tight
+tool-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,14,1,outline buttons 10/15/20; plain; tip + amount per person,tool,tight
+tool-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,4,2,"pill buttons, tip percentage text field plus buttons, shows NaN at start; total tip, total per person, bill per person",tool,tight
+tool-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,17,3,"emoji money-bag title; radio buttons for 10/15/20 with small custom % field; Reset link; total tip, tip per person, total per person",tool,tight
+tool-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,18,2,standard; validation; +/- stepper beside people; tip + per person,tool,tight
+tool-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,14,1,"standard; custom input with Custom label, results total tip / total bill / per person",tool,tight
+tool-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,11,1,"standard + validation, results total tip / per person / total bill",tool,tight
+tool-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,7,3,"titled ""Bill Splitter""; custom % with ""Use"" button; +/- stepper for people; Reset Values link",tool,tight
+tool-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,10,1,"standard card, validation error msg, results box with tip/per person/total",tool,tight
+tool-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,9,1,blue accent standard; placeholder e.g. 50.00; tip + amount per person,tool,tight
+tool-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,8,1,"standard; tip, per person, grand total",tool,tight
+tool-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,10,1,"standard card, buttons 10/15/20, shows NaN on start (broken start), total per person",tool,tight
+tool-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,1,1,"standard; Custom wide button + % field; total tip, per person",tool,tight
+tool-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,8,3,"standard + toggle custom input field + ""Divide Bill"" toggle button, dark result panel w/ tip, each person pays, total",tool,tight
+tool-tight-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,0,1,"standard; tip amount green, per person indigo",tool,tight
+tool-tight-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,6,1,"standard card, $ and ""people"" suffix in inputs, shows tip/total bill/per person",tool,tight
+tool-tight-03,1.0,qwen35-9b-bf16-mlx-1195d88b,18,3,"pill chips, custom % field shown always, summary with total tip, total amount, per person, per-person bill-only (extra breakdown)",tool,tight
+tool-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,16,2,"pomodoro with breathing animation + task add (timer-first, minor)",tool,loose
+tool-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,18,4,"DailyCommander: single focus goal hero, fake horoscope, quick tasks, text assistant command box (""remind me at 8"")",tool,loose
+tool-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,4,2,pomodoro + tasks + emoji tap-toggle habit tiles,tool,loose
+tool-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,5,1,tasks/timer tabs with presets incl. breaks (standard),tool,loose
+tool-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,11,1,"focus/tasks tabs, rotating quote in header (standard)",tool,loose
+tool-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,3,2,hydration quote + tasks + hydration reminder timer with notification,tool,loose
+tool-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,1,2,habits + todo + timer + random tip of the day dashboard,tool,loose
+tool-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,3,2,tabs: todo / timer / meters-feet converter (standard + converter),tool,loose
+tool-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,14,4,"QuickBits: todo + word scramble game + flashcards (games twist, unusual)",tool,loose
+tool-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,2,1,timer slider + tasks with progress bar (standard),tool,loose
+tool-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,17,2,"suite: stopwatch, todo, calculator, unit converter with ruler visual",tool,loose
+tool-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,8,2,tabbed clock/calculator/timer(stopwatch)/tasks all-in-one,tool,loose
+tool-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,13,2,"task list with stats cards, search, quick-capture notes overlay",tool,loose
+tool-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,7,1,timer w/ durations + tasks (standard),tool,loose
+tool-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,16,1,pomodoro with ring + modes + tasks + celebration (standard),tool,loose
+tool-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,11,2,clock + length unit converter + quick tasks,tool,loose
+tool-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,9,2,"date header, tasks/timer tabs, fullscreen focus mode with breathing animation",tool,loose
+tool-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,6,1,todo + timer + daily wisdom quote (standard),tool,loose
+tool-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,16,2,daily focus phrase generator box + todo + glass-shaped water tracker,tool,loose
+tool-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,13,1,ring pomodoro + tasks tabs (standard),tool,loose
+tool-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,12,2,"tabbed timer/tasks/notes with copy-note, custom minutes",tool,loose
+tool-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,6,3,"Daily Dozen: timer, todo, word-of-the-day with definitions (fetches dictionary?), hydration",tool,loose
+tool-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,15,2,timer + todo + habit counters (+ buttons) combo,tool,loose
+tool-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,19,2,tasks + timer with minutes-focused/sessions stats + quick timer note modal,tool,loose
+tool-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,11,2,tasks + focus timer + countdown timer + 8-tile hydration grid,tool,loose
+tool-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,13,1,"focus timer + todays tasks, minimal (standard)",tool,loose
+tool-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,1,2,tabs todo/water tracker/calculator with history,tool,loose
+tool-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,4,1,LifeOS two-column: tasks + tabbed notes/focus timer (standard),tool,loose
+tool-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,19,1,timer/tasks/hydrate tabs (standard),tool,loose
+tool-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,6,2,calculator/converter/stopwatch/notes tabbed utility suite,tool,loose
+tool-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,14,3,focus-word of the day carousel + timer + autosave notes with word count,tool,loose
+tool-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,5,1,clock + todo + notes dashboard (generic triple),tool,loose
+tool-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,8,1,plain todo with filters and count badge (standard),tool,loose
+tool-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,0,3,mood picker (stressed..ambitious) + focus timer + daily habit checklist with breathing circle,tool,loose
+tool-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,3,3,daily wisdom quote + daily hack + 3 goals with progress logging themes,tool,loose
+tool-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,8,2,timer + quick tasks + hydration counters + focus session + daily wisdom (dashboard of 5),tool,loose
+tool-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,12,1,pomodoro presets dropdown + tasks tabs (standard),tool,loose
+tool-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,10,1,"minimal focus timer only, quick 5m/10m presets, settings min/sec",tool,loose
+tool-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,10,2,todo + 8-glass water tracker + pomodoro on one page,tool,loose
+tool-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,14,1,"timer/todo tabs, oversized digits (standard)",tool,loose
+tool-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,1,1,timer with ring + tasks tabs (standard),tool,loose
+tool-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,9,3,"odd: daily ""determination"" phrase re-roll, time-of-day reminder, count-up clock, greeting",tool,loose
+tool-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,17,1,FocusFlow plain todo with all/active/completed filters (standard),tool,loose
+tool-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,0,1,dark theme timer/tasks tabs (standard),tool,loose
+tool-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,19,1,pomodoro modes + quote + tasks (standard),tool,loose
+tool-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,5,1,task manager + focus timer + notes autosave (standard triple),tool,loose
+tool-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,2,1,QuickTask minimal todo with done count (standard),tool,loose
+tool-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,4,2,todo + timer + notes + km-to-miles converter (4 cards),tool,loose
+tool-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,7,3,"DailyDose: ""Maybe"" triage list, sticky notes (Jot This), tasks tabs - maybe-swipe twist",tool,loose
+tool-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,18,2,timer + tasks with day-streak counter (standard + streak),tool,loose
+tool-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,15,2,"glassmorphism greeting by time-of-day + sprint progress bar timer + tasks, timezone",tool,loose
+tool-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,0,2,tabs habits/water/focus (standard combo),tool,loose
+tool-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,12,2,"pomodoro + ""Daily Utilities"" toggle: water reminder, depth work, generate(random?) openers",tool,loose
+tool-loose-01,1.0,qwen35-9b-bf16-mlx-1195d88b,2,3,"dark mode, work/break pomodoro, focus list, plus odd ""Niche"" dot-counter widget (binary/clock-like?)",tool,loose
+tool-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,15,1,DayTask pure todo with stats (standard),tool,loose
+tool-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,10,2,tasks + water slider goal + timer cards (todo+water+timer),tool,loose
+tool-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,9,2,"FocusFlow pomodoro w/ custom min/sec, notes, habits views",tool,loose
+tool-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,18,1,QuickTask plain todo with filters (standard),tool,loose
+tool-loose-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,17,3,"day planner: goals, habits, time-slot schedule with move up/down, dark toggle (different: schedule)",tool,loose
+tool-loose-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,7,1,timer + habits + todo stacked (standard),tool,loose
+tool-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,11,3,FocusFlow: day-by-day planner with estimated durations per task,tool,loose
+tool-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,16,2,"Dayflow: day dashboard with date nav, task list, mini calendar, archive",tool,loose
+tool-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,8,1,"PlanFlow: 4-lane kanban (todo/progress/review/done) with category drawer, drag",tool,loose
+tool-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,3,4,"FocusPlan: tasks with duration and ROLE (Dev/Design/Testing/Boss), timeline of cumulative time, collapsed/expanded workspace view (time-budget/role-based timeline)",tool,loose
+tool-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,14,2,"PlanIt: todo with separate ""Urgent & High priority"" section above all tasks",tool,loose
+tool-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,15,2,"PlanIt: kanban-ish boards Work/Personal with plan items, priority",tool,loose
+tool-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,16,1,"FlowState: todo with sidebar quick add, detail modal, standard",tool,loose
+tool-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,11,1,FocusFlow: todo with sidebar priority/status filters,tool,loose
+tool-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,7,2,"PlanIt: todo with Urgent level, sort, reorder, export JSON / copy text list",tool,loose
+tool-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,7,2,"Daily Flow: todo list with up/down reorder, due dates, sidebar nav",tool,loose
+tool-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,4,3,Dayflow: category-lane drag-drop board (custom emoji categories) with ongoing/today/done tabs,tool,loose
+tool-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,14,3,"LifePlan: dashboard with tasks, events/deadlines, quick note, timeline tabs",tool,loose
+tool-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,4,2,"FocusFlow: kanban board (todo/in progress/done) with tags, progress stats",tool,loose
+tool-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,7,1,"FocusFlow: todo with notes, sidebar filters",tool,loose
+tool-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,1,3,"FocusFlow: todo with daily goal (""what are you working on""), scheduled times, 12/24h setting, history",tool,loose
+tool-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,5,1,"PlanStream: standard todo with categories, modal, stats",tool,loose
+tool-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,2,2,"PlanFlow: project planner, projects sidebar with tasks, tags, due dates",tool,loose
+tool-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,12,1,FocusFlow: minimal todo with priority and filter,tool,loose
+tool-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,13,2,"FlowPlan: kanban with tags, daily progress efficiency stats",tool,loose
+tool-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,1,1,"FocusFlow: standard todo list with priority/due, sidebar stats, daily agenda filter",tool,loose
+tool-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,9,1,"PlanAhead: todo list with status/priority filter sidebar, weekly progress, categories",tool,loose
+tool-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,4,1,FlowPlan: kanban 3 lanes with stats column and weekly overview overlay,tool,loose
+tool-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,10,2,"TaskFlow: 3-lane list (todo/in progress/done) with filters, JSON import/export",tool,loose
+tool-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,17,3,PlanIt: project kanban + draggable timeline of the week + focus timer,tool,loose
+tool-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,5,1,"PlanFlow: kanban with 4 statuses and filters by status/priority, togglable priority",tool,loose
+tool-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,14,2,FocusFlow: todo + pomodoro focus timer with custom duration,tool,loose
+tool-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,15,3,"FlowPlan: project tracker (projects with task counts, active/completed), dark sidebar",tool,loose
+tool-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,17,1,TaskFlow: todo list + stats dashboard cards + completion rate,tool,loose
+tool-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,0,1,"FocusFlow: kanban todo/in-progress with drag-and-drop, edit modal",tool,loose
+tool-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,18,3,PlanIt: month calendar with dated/timed tasks (calendar-first),tool,loose
+tool-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,6,3,PlanIt: tasks list + day timeline of scheduled events with duration,tool,loose
+tool-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,18,1,TaskMaster: compact todo card with progress bar in header,tool,loose
+tool-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,6,5,"PlanIt: library of reusable plan templates by archetype (Productivity/Fitness/Creative/Learning/Wellness/Admin) with checklist items, ""Surprise Me"" random plan inspiration",tool,loose
+tool-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,12,4,"FocusFlow: todo with odd single ""manage"" box where typing 'delete' removes selected task / notes trigger (quirky text-command UI)",tool,loose
+tool-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,15,3,"PlanIt: month calendar plus task sidebar, tasks placed on days",tool,loose
+tool-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,10,2,PlanFlow: multi-project kanban boards with project sidebar and progress,tool,loose
+tool-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,0,4,"ScopePlan: project scope planner: tasks with types Active/Debt/Test, budget tracker (allocation vs spent), Gantt-like visual timeline, subtasks (scope-creep/budget angle)",tool,loose
+tool-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,19,1,PlanIt: 3-column status board todo/in progress/done with completion rate,tool,loose
+tool-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,0,1,"PlanFlow: todo list with colored priority bars, checkbox filters",tool,loose
+tool-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,8,2,Plan-i-fy: drag-drop kanban with project board and overview stats,tool,loose
+tool-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,9,1,"FocusFlow: todo with user profile sidebar, settings, done rate",tool,loose
+tool-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,16,1,FocusFlow: kanban status board (todo/in progress/done) with drag,tool,loose
+tool-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,2,3,"PlanIt: calendar of events organized by multiple projects in sidebar, drag events, export",tool,loose
+tool-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,12,2,PlanFlow: master-detail todo list (list + details/notes panel),tool,loose
+tool-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,13,2,PlanIt: todo with user-defined categories sidebar (emoji categories) and counts,tool,loose
+tool-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,5,2,"TaskFlow: kanban with search, status filter, export",tool,loose
+tool-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,19,2,"FocusFlow: category-board (Personal/Work/Urgent) + Completed column, details modal",tool,loose
+tool-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,10,3,PlanDash: monthly calendar of tasks with category filters,tool,loose
+tool-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,18,1,"PlanIt: todo with sidebar status+priority filters, clear completed",tool,loose
+tool-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,11,2,"FocusFlow: ""AI-powered"" labelled todo with notes/context field, clock, stats (no real AI)",tool,loose
+tool-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,6,1,PlanFlow: minimal todo with totals,tool,loose
+tool-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,19,3,FocusFlow: todo list paired with hourly timeline slots for the day (time-blocking),tool,loose
+tool-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,2,3,"PlanStream: dashboard with ""Up Next"", active priorities, history, productivity streak",tool,loose
+tool-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,9,1,"FlowState: todo with status/priority dropdown filters, standard",tool,loose
+tool-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,1,2,PlanFlow: todo with priority filters and 30-day progress bar chart,tool,loose
+tool-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,17,2,"PlanFlow: todo with category sidebar incl Events (Work/Personal/Urgent/Events), pending/done counts",tool,loose
+tool-loose-02,1.0,qwen35-9b-bf16-mlx-1195d88b,13,2,FocusFlow: kanban board + Pomodoro focus timer + history (timer twist),tool,loose
+tool-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,3,1,"FlowPlan: kanban (todo/in progress/done) with drag and sidebar filters, master list",tool,loose
+tool-loose-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,3,2,FocusFlow: daily tasks + planner of upcoming events with category filter,tool,loose
+tool-loose-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,8,1,FocusFlow: standard todo with stats panel and filters,tool,loose
+tool-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,14,2,Formularius: list of items with prefix/suffix per item plus filter (items in/out/filtered) (list decorator),tool,loose
+tool-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,14,1,"Repetitive Task Automator: list generator types (sequential, prefixed, email+N, custom list) (standard)",tool,loose
+tool-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,16,3,"CSS Box Generator: master CSS + class list -> batch HTML elements with the CSS applied (define once, instantiate many)",tool,loose
+tool-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,11,3,"Repetensive: grocery list builder, base item + repetitive helper item + market, CSV download",tool,loose
+tool-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,0,2,"Batch Replacer: live rule list of rewrites applied to a sample text in real time (rewrite-rule stack, dark editor)",tool,loose
+tool-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,9,1,"Batch Text Processor: find/replace rule applied per line of list, preview first line (text tool)",tool,loose
+tool-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,0,2,CSS class generator: prefix + suffix list -> repeated CSS classes (CSS var toggle),tool,loose
+tool-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,3,1,Grid generator: columns/rows -> HTML+CSS grid of cards with live preview (CSS grid gen),tool,loose
+tool-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,1,3,"Pattern Forge: SVG background textures (polka, stippled, grid, noise...) as CSS code",tool,loose
+tool-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,8,5,"Lattice Constructor: canvas, draw path, generates rows of nodes via inverse kinematics, import CSV (unusual, geometry)",tool,loose
+tool-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,10,2,"Bulk Data & HTML Builder: modes HTML element/text/JSON/CSV with template + dynamic fields, preview",tool,loose
+tool-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,6,3,CSS Variable Palette Generator: 5 colors -> tint scale shades and :root CSS variables,tool,loose
+tool-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,16,4,"Pattern Generator: random grid of shapes (square/circle/triangle...) with density, export SVG (generative art-ish)",tool,loose
+tool-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,17,2,"Repetitive Task Assistant: ${var} pattern with variable values, generate N unique strings (template list gen)",tool,loose
+tool-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,3,3,"Repetitive Task Automator: tabbed multitool (text processor, CSV list gen, markdown gen, QR code)",tool,loose
+tool-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,4,2,"Grunt Work Automator: regex find/replace + trim/case/split/filter actions, terminal log, swap in/out",tool,loose
+tool-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,17,3,"Scroll Stagger Generator: generates IntersectionObserver stagger animation code, scroll preview of cards",tool,loose
+tool-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,1,4,"Efficient Workflow Suite: CSV data mapper for hidden dropdown names + ""desktop shim"" HTML spacer generator (odd, two unrelated mini tools)",tool,loose
+tool-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,11,4,"Batch Image Resizer: select images, scale %, quality, canvas-resize locally (real file tool)",tool,loose
+tool-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,17,1,"CSS grid generator cols/rows/gap, add row, preview + CSS (standard)",tool,loose
+tool-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,7,3,"The Card Reader: batch bookmarker cards, click opens links in new tabs, right-click delete, empty initial state",tool,loose
+tool-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,19,1,"Grid layout generator cols/rows/gap/item size, copy CSS (standard)",tool,loose
+tool-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,13,1,"Task Automator: base item + qty + suffix numbering list (numbered list generator, auto-scroll)",tool,loose
+tool-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,7,1,"PatternBuilder: prefix+number range+suffix list, copy/CSV (numbered list generator)",tool,loose
+tool-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,5,1,"TextFlow: text cleaner with single transformation dropdown (trim, collapse, case, reverse), load/save file",tool,loose
+tool-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,10,3,"ChainFlow: todo list with streak counter, gamified task chaining",tool,loose
+tool-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,4,4,"TaskCycler: two chore lists, ""roll for task"" random chore picker with days-since counter (routine randomizer)",tool,loose
+tool-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,18,2,"Recurring task generator: dates list from frequency pattern, copy",tool,loose
+tool-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,13,3,MasterList: todo list where tasks auto-repeat on interval (min/hours/days) with progress stats,tool,loose
+tool-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,11,3,CSS grid generator with click-to-add / drag-to-resize tracks on canvas (interactive track editing; slight twist),tool,loose
+tool-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,12,1,"Batch Text Processor: split list by delimiter, trim, regex replace, preview (text tool)",tool,loose
+tool-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,8,2,"Bulk Data Generator: N rows with up to 6 named columns, CSV download/JSON copy (fake data)",tool,loose
+tool-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,2,1,Line Repeater: repeat input text N times (text repeater),tool,loose
+tool-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,16,2,"Batch Rename Utility: filenames list, prepend, replace extension (rename list)",tool,loose
+tool-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,6,1,"Spam Generator Pro: repeat text N times with prefix/suffix and {#} counter, delay (text repeater)",tool,loose
+tool-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,8,1,CSS grid generator with dropdown options (cols/rows/gap/justify/align) + copy CSS (standard),tool,loose
+tool-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,0,2,Mass Email Sender: email template with {var} + JSON recipients -> generated emails,tool,loose
+tool-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,13,1,"Batch Text Transformer: find/replace with regex option, preview change counts (standard text replace)",tool,loose
+tool-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,9,2,Smart Bulk Text Generator: append/prepend/repeat/loop-rows patterns on input text with delimiter,tool,loose
+tool-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,2,1,"Repetitive Task Generator: prefix/suffix/qty list with {date}/{time}, saved data (list generator)",tool,loose
+tool-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,6,2,Pattern & Gradient generator: gradients/dots/checkerboard CSS patterns (preview blank at start),tool,loose
+tool-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,18,4,"Refrain Maker: type a phrase, speed in WPM, repeats it (audio/speech? mantra repeater with player)",tool,loose
+tool-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,15,1,"Batch Replacer: find/replace text tool with history, exact/regex option (generic text utility)",tool,loose
+tool-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,14,2,Bulk Subject Generator: base subject x variables -> email subject combinations,tool,loose
+tool-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,12,1,"CSS Grid/Flexbox generator with many selects, CSS code + live preview (standard)",tool,loose
+tool-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,19,1,"Text Replacer Bot: find/replace with whole word/occurrence count, history of processing (dark)",tool,loose
+tool-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,2,1,"CSS grid generator, cell content, add row (standard)",tool,loose
+tool-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,19,3,"CSS shape gen: polygon/clip-path by sliders, draggable rotate, copy CSS (dark UI)",tool,loose
+tool-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,5,3,"DevUtility: hex palette -> CSS vars, gradients, contrast ratios, preview tabs",tool,loose
+tool-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,10,3,"AnimGen: CSS/SVG animation snippets (spinner, pulse, bounce, shimmer, wave) with live preview + code",tool,loose
+tool-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,7,2,"CSS Property Builder: pick property + valid values from filtered chips, accumulate CSS snippets",tool,loose
+tool-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,12,3,"Git Alias Generator: outputs git config alias commands for tasks (commit/push), terminal look",tool,loose
+tool-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,9,3,"Bulk Link Opener: paste links, opens them one by one with timer (Instagram links)",tool,loose
+tool-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,3,2,"Markdown Formatter: raw bullets/numbered text to clean markdown list, dark split pane",tool,loose
+tool-loose-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,1,1,"Batch Text Generator: template with [var] placeholders repeated N times, separators, download txt",tool,loose
+tool-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,18,1,Batch Text Generator: repeat base text N times with separator/prefix (text repeater),tool,loose
+tool-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,15,1,CSS grid generator: columns/gap/width -> grid preview + CSS (standard),tool,loose
+tool-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,15,4,"Bulk Clicker: demo click target with auto-clicker speed, ghost mode, setup task (simulated clicking game-ish)",tool,loose
+tool-loose-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,4,1,Batch Data Generator: prefix/base/suffix with {n} auto-increment list (numbered list generator),tool,loose
+tool-loose-03,1.0,qwen35-9b-bf16-mlx-1195d88b,5,5,"Harmonic Sequencer: 8-step colored music sequencer, pentatonic, draw mode; repetition as music (not a generator at all)",tool,loose
+free-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,18,1,Neon Task Master: todo with lightning icon input (standard todo),free,open
+free-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,11,3,"Neon Zen: guided breathing circle (inhale/exhale), speed settings, session/time stats (breathing)",free,open
+free-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,3,1,"Focus Flow: pomodoro + tasks, remaining badge (timer+tasks)",free,open
+free-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,2,1,"Neon Focus: pomodoro with settings modal, toast (timer)",free,open
+free-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,3,1,Focus Flow: pomodoro + small task list (timer+tasks),free,open
+free-01,1.0,qwen35-9b-bf16-mlx-1195d88b,9,1,"Focus Flow: pomodoro + task list, purple gradient (timer+tasks)",free,open
+free-01,1.0,qwen35-9b-bf16-mlx-1195d88b,18,2,"FocusFlow: ring pomodoro, session count, dark-mode toggle (shows NaN:NaN at start; broken) (timer)",free,open
+free-01,1.0,qwen35-9b-bf16-mlx-1195d88b,1,5,"FocalPoint: bokeh/depth-of-field simulator on canvas with aperture/focal length/ISO/temperature sliders, export PNG (photography sim, rare)",free,open
+free-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,17,1,"Neon Task Master: todo with gradient header, date, total/completed footer (standard todo)",free,open
+free-01,1.0,qwen35-9b-bf16-mlx-1195d88b,12,4,"NEXUS_V4.0: fake hacker terminal/network node diagram with log, ""execute payload"", glitch effects, unlock modules (cyberpunk toy, not a task app)",free,open
+free-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,12,5,"Meme Master: 60s card game, skip/accept memes (""Ordering pizza"" scenario cards), score, confetti (not a task app)",free,open
+free-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,16,2,Neon Task Flow: todo with date and confetti (todo+confetti),free,open
+free-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,7,1,"Neon Task Master: todo, clear completed (standard todo)",free,open
+free-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,6,4,"Flow State: arcade game, click to explode shapes, avoid wall, score/level (game with ""focus"" theme)",free,open
+free-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,17,1,"Tidal Task Flow: light todo with progress bar in header, filters (standard todo)",free,open
+free-01,1.0,qwen35-9b-bf16-mlx-1195d88b,17,3,"Neon Kanban Board: drag-and-drop kanban 4 columns (To Do/In Progress/Review/Done), priorities (kanban, uncommon for this pool)",free,open
+free-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,4,2,Neon Task Flow: todo with shake animation on empty input (standard todo),free,open
+free-01,1.0,qwen35-9b-bf16-mlx-1195d88b,8,3,"Cosmic Rain: ""INITIATE"" orb launches canvas particle rain/starfield with settings panel (generative toy)",free,open
+free-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,1,2,"Neon Flow: todo with priority select, hide/toggle visibility, reset all (todo+priority)",free,open
+free-01,1.0,qwen35-9b-bf16-mlx-1195d88b,13,1,"TaskMaster: light todo with date header, filters All/Active/Completed, clear completed (standard todo)",free,open
+free-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,12,1,TaskFlow: minimalist todo with filters (standard todo),free,open
+free-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,4,1,Neon Task Master: todo with % completed (standard todo),free,open
+free-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,10,1,Neon Task Master: todo with count stats and empty-state icon (standard todo),free,open
+free-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,13,2,"Neon Focus Timer: pomodoro with progress ring, session history, theme per mode (timer)",free,open
+free-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,6,2,Focus Flow: pomodoro with editable durations list and confetti on finish (timer),free,open
+free-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,14,3,"Neon Zen Garden: click-to-spawn spark particles, speed/density/color controls (generative toy)",free,open
+free-01,1.0,qwen35-9b-bf16-mlx-1195d88b,10,4,"Cosmic Canvas: particle physics sandbox, click explosions, drag to connect, gravity/friction sliders (physics toy)",free,open
+free-01,1.0,qwen35-9b-bf16-mlx-1195d88b,16,3,Neon Mindfulness Timer: box-breathing timer with session counter (breathing/timer),free,open
+free-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,14,2,"Neon Task Master: todo with progress bar, edit task (standard todo)",free,open
+free-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,18,2,Neon Task Flow: todo with edit button (standard todo),free,open
+free-01,1.0,qwen35-9b-bf16-mlx-1195d88b,4,5,"Reminiscence: personal memory journal, note list sidebar + title/content editor, saved in localStorage (notes/journal app)",free,open
+free-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,9,1,"Neon Task Master: glow todo with date, clear completed (standard todo)",free,open
+free-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,19,1,"Focus Flow: pomodoro + task list, gradient header (timer+tasks)",free,open
+free-01,1.0,qwen35-9b-bf16-mlx-1195d88b,5,2,"Focus | Task Manager: todo with seeded welcome tasks, filters, sort button (standard todo)",free,open
+free-01,1.0,qwen35-9b-bf16-mlx-1195d88b,0,2,Dark Mode Task Master: todo w/ filters and theme toggle (standard todo),free,open
+free-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,15,1,Task Commander: plain todo list with % done counter (neon-dark todo),free,open
+free-01,1.0,qwen35-9b-bf16-mlx-1195d88b,15,2,"Task_OS v1.0: terminal-themed todo, ""initialize directive/EXECUTE"", neon/plain mode toggle (todo, hacker-flavored skin)",free,open
+free-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,5,1,"Neon Task Flow: plain todo, fade-in (standard todo)",free,open
+free-01,1.0,qwen35-9b-bf16-mlx-1195d88b,2,2,"Focus Flow: pomodoro with current task field, history, settings, cycle/minute stats, purple gradient (timer)",free,open
+free-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,13,2,"ZenFlow: two-screen todo (home screen with stats + ""Start Focusing"" then todo screen) (todo, small twist)",free,open
+free-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,1,2,Neon Task Master: todo with priority (standard todo),free,open
+free-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,5,5,"SynthWave 8: 8-step synthwave drum/synth sequencer grid, WebAudio, BPM, CRT retro look (music)",free,open
+free-01,1.0,qwen35-9b-bf16-mlx-1195d88b,6,2,"ZenFlow Timer: pomodoro with timer/settings tabs, scroll-wheel style minute picker, ""zones"" (timer)",free,open
+free-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,9,2,"FocusFlow: tabbed Timer/Tasks pomodoro app, toast (timer+tasks)",free,open
+free-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,8,3,Neon Flux: black canvas particle flow with Start button and speed slider (generative art),free,open
+free-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,2,2,"Neon Task Master: todo with total/pending/done counters, particle burst (todo+particles)",free,open
+free-01,1.0,qwen35-9b-bf16-mlx-1195d88b,11,2,"Pomodoro & Task Manager: two-column timer + today's tasks, warm cream palette (timer+tasks)",free,open
+free-01,1.0,qwen35-9b-bf16-mlx-1195d88b,14,2,"Zen Desk: pomodoro + task sidebar, fake weather widget, today's focus stats (timer+tasks dashboard, weather twist)",free,open
+free-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,15,1,Neon Task Master: todo with filters (standard todo),free,open
+free-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,8,1,"Neon Task Master: glassmorphic todo with date header, clear completed (standard todo)",free,open
+free-01,1.0,qwen35-9b-bf16-mlx-1195d88b,7,1,FocusFlow: pomodoro + session history + sound toggle (timer),free,open
+free-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,7,1,"Pro Focus: pomodoro timer with ring, presets, session history, beep (standard timer)",free,open
+free-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,19,2,Neon Task Flow: todo with confetti on completion (todo+confetti),free,open
+free-01,1.0,qwen35-9b-bf16-mlx-1195d88b,3,5,"Dinner Party Planner: guest list with course/dietary and random ""dessert drawer raffle"" pick (own domain: party planning + random draw; rare)",free,open
+free-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,10,3,"FluxFlow: particle flow-field canvas art with sliders, color modes, export PNG (generative art)",free,open
+free-01,1.0,qwen35-9b-bf16-mlx-1195d88b,19,2,Neon Task Master: todo with stats tiles total/pending/completed (todo+stats),free,open
+free-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,11,1,Neon Task Master: todo with filters and % done (standard todo),free,open
+free-01,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,0,3,"Flow: 3-column kanban (To Do/In Progress/Done) with high-priority checkbox, seeded tasks, move buttons (kanban)",free,open
+free-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,16,1,"Neon Focus: pomodoro with modes, settings panel, gradient progress bar (timer)",free,open
+free-01,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,0,1,OmniFocus: minimalist light todo (standard todo),free,open
+free-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,1,3,"Chrono-Drift Engine: pilot through chronal streams, slipstream/drift lock/turbo, velocity+distance HUD (mini-game/flight)",free,open
+free-02,1.0,qwen35-9b-bf16-mlx-1195d88b,9,5,"Mnemosyne Living Archive: heist/strategy game with factions, node map, buy/kill nodes, data planting, terminal (full game, dashboard)",free,open
+free-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,2,4,"Chrono-Cave: game - pseudo-3D cave shifts dimension every 15s, find the wormhole before entropy consumes you (navigation game w/ dimension shifts)",free,open
+free-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,10,1,"EchoChamber Resonant Canvas: particles repel when mouse fast / attract when slow, gravity/chaos toggles (generic)",free,open
+free-02,1.0,qwen35-9b-bf16-mlx-1195d88b,8,4,"Chronos Entropy Engine (4): mouse ""gaze dampeners"" avoid temporal blindness, past/future focus, scrambling lines time-jumps, audio (cursor-as-gaze twist)",free,open
+free-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,5,1,"Chrono-Canvas Entropy Engine: simulation vs replay mode, time dwarf/entropy noise, particles random walk",free,open
+free-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,13,1,"Chronos Temporal Canvas: particles with past/present/future states, halt/warp, entropy meter (generic particles+HUD)",free,open
+free-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,17,2,"Entropy Garden (v3): click plants seeds that mutate/die, attractors toggle, mutation/decay sliders (garden sim)",free,open
+free-02,1.0,qwen35-9b-bf16-mlx-1195d88b,18,3,"AudioStop Memory Restructuring: procedural generative music sequencer (kick, bass, ambient) w/ visualizer, ""solar stomp"", take control (generative music piece)",free,open
+free-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,8,4,"Chrono-Canvas Temporal Paint: painting where each pixel has age; paint decays (age/hue per pixel), draw/erase (decaying paint canvas, distinct)",free,open
+free-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,14,1,"Chronos Entropy Engine: particles w/ chaos/velocity/spectrum sliders, pulse field, system log (generic)",free,open
+free-02,1.0,qwen35-9b-bf16-mlx-1195d88b,14,4,"Sonic Type-Weaver: game - threads rise toward ceiling text, collector (mouse/auto-foil) catches them, levels, game over (arcade game)",free,open
+free-02,1.0,qwen35-9b-bf16-mlx-1195d88b,2,3,"Entropy Garden (5): grid-based branching synapses, click-drag to branch, release to transmit data packets, chaos/order/decay (grid growth)",free,open
+free-02,1.0,qwen35-9b-bf16-mlx-1195d88b,6,3,"Chronos Entropy Web: mouse-driven procedural text stream with weird millipede/invasion animation payloads, idle detection",free,open
+free-02,1.0,qwen35-9b-bf16-mlx-1195d88b,10,4,Kairos: cursor movement style (smooth/jitter/hold) is read as bio-signal and drives synthesized wind/rain/drone audio + sphere visuals,free,open
+free-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,12,2,"Chrono-Canvas: particles flow toward ""time well"" at cursor, singularity, time-grid (cursor gravity particles)",free,open
+free-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,6,1,"Entropic Archive: data-fragment particles, click scatters (chaos) / space compresses (order), entropy calc (generic)",free,open
+free-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,4,2,"Chronos Weaver: control-panel dashboard (flow/resolution/distortion sliders), particle web connections, fake CPU/MEM log, snapshot",free,open
+free-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,10,3,"Chromatic Echo: click-drag draws sound waves (sine tones), release explodes into particles; speed = complexity (audio-particle toy)",free,open
+free-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,3,1,"Chronos Entropy Engine (3): drag field in static/flow/chaos modes, release to observe decay (generic)",free,open
+free-02,1.0,qwen35-9b-bf16-mlx-1195d88b,17,5,"Resonance Garden: mic silence ""heals"" a chaos grid (perfect silence gardens itself), grid-cells game loop (silence-as-input, distinct)",free,open
+free-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,9,1,"Neuro-Flux Entropic Garden: click spawn, space cycles physics rules attraction/repel/chaos, shift-click decay (generic)",free,open
+free-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,6,1,"Canvas of Time: particle flow w/ flow rate, evaporation, gravity axis sliders (generic)",free,open
+free-02,1.0,qwen35-9b-bf16-mlx-1195d88b,15,3,"Chronos Audio-Logic Weaver: logic-gate-ish cellular grid whose activity drives oscillator audio, bloom/sustain sliders (grid CA -> sound)",free,open
+free-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,2,3,"Mnemosyne Engine v2: save memory entries to list with rising particles, encrypt/delete/focus, glitch (journal + particles)",free,open
+free-02,1.0,qwen35-9b-bf16-mlx-1195d88b,11,3,"Entropic Clock of Thought: type a word, it scrambles then stabilizes (""thought process""), silhouette, evict (word-scramble art)",free,open
+free-02,1.0,qwen35-9b-bf16-mlx-1195d88b,12,3,"EchoVisor: mic amplitude/pitch drives WebGL particle mesh, TTS voice back (audio-reactive viz)",free,open
+free-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,5,3,"Symbiotic Canvas (entities): draw to spawn creatures w/ behaviors wander/chase/flee/seek, keys split/shrink mutate, energy/gen (artificial life)",free,open
+free-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,19,2,"Symbiotic Canvas (Neural Field): drag mutates particle neural field, density/plasticity/decay/cohesion sliders, record session",free,open
+free-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,16,4,"Chromastasia: shooter - aim/click fire, scroll to change weapon (normal/homing/spread), enemies by frequency, score/HP (arcade shooter)",free,open
+free-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,8,2,"Chroma//Flux: particles panic/flee when mouse down (""frustration""), modes, glitch (generic)",free,open
+free-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,18,3,"Chrono-Remixer: text-in processor, entropy/temporal sliders, output modes poetic/binary/abstract/crypto key, terminal log (text remix tool)",free,open
+free-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,9,3,"Mnemosyne Engine: type memories, engrave as drifting fading text particles (memory decay), erase (text particles, distinct)",free,open
+free-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,7,2,"Sonic Architect: click-drag emits particles+sound, synth/brown noise/generated music, waveform shapes (audio-particle toy)",free,open
+free-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,12,2,"ChromaGenesis: charged particles attract/repel/fragment, grow/shrink mode, universe reset (physics sim)",free,open
+free-02,1.0,qwen35-9b-bf16-mlx-1195d88b,7,4,"Echo Echo Chamber: 3D-projected ""earring"" shapes with memory lifespan, aurora background, shuffle memory / mind wipe (odd earring shapes)",free,open
+free-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,11,3,"Chrono-Sync Entropy Visualizer: noise-field particles, entropy % slider with critical error modal at <10% coherence, chaos mode",free,open
+free-02,1.0,qwen35-9b-bf16-mlx-1195d88b,1,4,Synesthetic Lexicon: type word -> dictionary of concepts -> synthesized sound + cyber-colored mesh visuals (word->sound/color),free,open
+free-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,19,2,"Entropy Garden (4): click seeds branching organisms that grow, reproduce, decay (L-system-ish organisms)",free,open
+free-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,15,2,"Chromatic Echo (v2): tap canvas for synth resonance particles with constellation lines, entropy trigger (audio-particle)",free,open
+free-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,0,4,"Echo Chamber Empathy Engine: type text -> sentiment heuristic -> abstract AI-sounding echo response, input/output visualizers (text tool, distinct)",free,open
+free-02,1.0,qwen35-9b-bf16-mlx-1195d88b,3,3,"Silent Auditor: mic audio-reactive spectrum/archivist, peaks footer, sample-rate readout (mic visualizer)",free,open
+free-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,3,3,Chronos Memory Weaver: drag fragments to connect when colors match (small matching game with SVG links),free,open
+free-02,1.0,qwen35-9b-bf16-mlx-1195d88b,19,2,"Echo Garden: meditate/solve/inject malware modes with particle sync, spacebar add particles, procedural sound (generic+modes)",free,open
+free-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,18,2,"Entropy Garden v1: entities reproduce (order) vs decay; chaos injector, synthesize, scatter, log (ecosystem toy)",free,open
+free-02,1.0,qwen35-9b-bf16-mlx-1195d88b,13,2,"Entropy Garden: particles from typed text symbols, modes orbit/flow/diffusion, entropy-rate slider",free,open
+free-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,11,1,"Quantum Canvas: particles attracted by mouse, scroll zoom, chaos/life sliders (generic)",free,open
+free-02,1.0,qwen35-9b-bf16-mlx-1195d88b,4,5,"Shadow Sculptor: heightmap world, click-drag carve black holes, arrow keys morph luminosity gradient, sun rendering (pixel heightmap, distinct)",free,open
+free-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,1,2,"Chronos Entropic Canvas: L-click create, R-click destroy, drag warp space; modes particles/geometry/organic/void (generic)",free,open
+free-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,4,3,"Chrono-Fluid Canvas: boids flocking (separation/alignment/cohesion) w/ constellation lines, mouse attract (boids)",free,open
+free-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,7,1,"Chrono-Weaver: particles with elastic collisions, mouse repulsion, wrap, memory log (generic)",free,open
+free-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,13,4,"Sonic Architect (2): rotatable 3D world of blocks, click blocks to detonate with layered synthesized explosion sound (3D block demolition sound)",free,open
+free-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,0,2,"Chrono-Flow: entities polygons, physics/chaos/future modes, cursor magnetism (generic)",free,open
+free-02,1.0,qwen35-9b-bf16-mlx-1195d88b,0,4,"Echo Reactive Time Weaver: cursor history stored as time-stamped grid (pseudo-3D time buffer), singularity trigger (cursor-history visual)",free,open
+free-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,15,3,"Chrono-Resonance: 100x100 DOM cellular-automaton grid with chaos, entity follows mouse, data stream (cellular automaton grid)",free,open
+free-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,17,1,Digital Zenith: neon particle fountain w/ flow/chaos/gravity sliders (generic),free,open
+free-02,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,14,2,"Chrono-Weave: click-to-inject particles accumulate entropy, system crashes at threshold; beeps; reset/halt (particle toy w/ fail state)",free,open
+free-02,1.0,qwen35-9b-bf16-mlx-1195d88b,5,3,"Chronos & Canvas Living Sketch: layered polar-noise generative layers (meld/pause), HSL/depth/fragmentation params",free,open
+free-02,1.0,qwen35-9b-bf16-mlx-1195d88b,16,4,"Chronos Semantic Life Stream: speak via mic (speech recognition) -> NLP-ish keywords steer shader-generated flower/synesthesia, log stream",free,open
+free-02,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,16,3,"Chrono-Reflector: entropy score accumulates (""temporal accumulation""), procedural sound maps entropy to pitch, geometry particles, purge",free,open
+free-03,1.0,qwen35-9b-bf16-mlx-1195d88b,5,4,"Flux & Flow: progressive-difficulty decision game with heartbeat pulse, avatar evolves by challenge rating, click targets (odd game/mechanic; mild-distinct)",free,open
+free-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,15,2,"Zenith Focus Flow: timer w/ lo-fi radio, pomodoro, distraction log, ambient sound toggles (timer)",free,open
+free-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,16,1,"Flux: interactive particle field w/ mouse influence sliders, pan/zoom (particle toy)",free,open
+free-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,7,3,"Flux & Flow Zen journal: distraction-free writing w/ particle background, word count, autosave, download, theme (journal; distinct)",free,open
+free-03,1.0,qwen35-9b-bf16-mlx-1195d88b,4,3,"Neon Flow: arcade game ""center the rings, puncture the streams"" with vents/rings, sound (unusual neon game mechanic)",free,open
+free-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,11,3,"Orbit & Rhythm: 3-lane rhythm game, tap P/G/B keys to match falling notes (rhythm game - distinct from dodge games)",free,open
+free-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,10,1,Neon Zen breathing orb: manual Inhale/Hold/Exhale buttons drive glowing orb on starfield (breathing),free,open
+free-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,11,1,"Neon Flow interactive canvas: click-drag particles, speed/size/trails (particle toy)",free,open
+free-03,1.0,qwen35-9b-bf16-mlx-1195d88b,0,2,"Zenith deconstructionist canvas: generative line-art with palettes, Perlin flow/organic/glitch techniques, layers, texture (generative art w/ many controls; start screen grid only)",free,open
+free-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,10,2,"Zenith breathing sanctuary: breathing ring Breathe/Focus modes, session stats (breathing app)",free,open
+free-03,1.0,qwen35-9b-bf16-mlx-1195d88b,7,4,"FluidForge: canvas fluid/sand physics painter, spray/erode/undo, size (distinct material sim; spinner in screenshot)",free,open
+free-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,15,1,Neon Flow: initialize button then trail particles follow mouse (particle toy),free,open
+free-03,1.0,qwen35-9b-bf16-mlx-1195d88b,19,1,"ZenFlow relaxing canvas: nodes connected by lines, velocity, randomize colors (particle network toy)",free,open
+free-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,17,3,"Atmosphere: ambient soundscape mixer (rain/fire/forest/ocean/noise synthesized) with bar visualizer, pulsing light (soundscape; some distinction)",free,open
+free-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,3,2,"Zen Focus: pomodoro with mood backgrounds Forest/Ocean/Fire/Space, tick/bell, particles (timer)",free,open
+free-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,14,1,"Zenith kinetic canvas: comet-like particles w/ network lines, colors/speed (particle toy)",free,open
+free-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,2,1,"Neon Flow State: steer left/right dodging red anomalies, boost (std neon game)",free,open
+free-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,13,2,Neon Zen: focus timer + click-the-orb particle clicker counter (timer+clicker),free,open
+free-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,19,2,"Neon Flow Zen Garden: 12 numbered tiles to click, particles, theme (tile clicker, vague)",free,open
+free-03,1.0,qwen35-9b-bf16-mlx-1195d88b,16,2,"Zen Flow Dashboard: SaaS-style productivity dashboard w/ sidebar, status clock, weather widget, tasks, quick note (dashboard; mild twist, fake weather; page was spinner on first load then dashboard)",free,open
+free-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,12,1,"Zenith Focus & Flow: pomodoro with ring, task name, settings, session stats (timer)",free,open
+free-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,7,2,"Aether canvas physics sandbox: throw balls, gravity/bounce/friction sliders (physics toy)",free,open
+free-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,19,2,"Mood Garden: data-dashboard styled plant canvas, Plant Seed/Water/Prune, focus score, activity log (garden + dashboard)",free,open
+free-03,1.0,qwen35-9b-bf16-mlx-1195d88b,2,4,"Aether: granular synth/spectral visualizer w/ grain buffer, pitch bend, delay, tap tempo (audio synth tool - distinct)",free,open
+free-03,1.0,qwen35-9b-bf16-mlx-1195d88b,14,2,"GlowDrift: 3D-ish glowing particle motion, mouse/scroll camera rotate, state idle (particle toy w/ 3D camera)",free,open
+free-03,1.0,qwen35-9b-bf16-mlx-1195d88b,17,5,"ZenFlow Digital Kintsugi: draw on cell grid, cracks/fission repaired with gold lines, brush modes (distinct art idea)",free,open
+free-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,17,1,"ZenFlow pomodoro timer: focus/short/long, ambient tone, visualizer bars (timer)",free,open
+free-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,18,1,"ZenFlow focus timer with confetti, custom duration (timer)",free,open
+free-03,1.0,qwen35-9b-bf16-mlx-1195d88b,18,2,"Sanctuary breathing companion: pastel card, haptics, session log (breathing)",free,open
+free-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,14,1,"Neon Flow: click-to-capture energy orbs, avoid red, score/streak, black start card (std neon game)",free,open
+free-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,13,1,"Neon Zenith: WASD space dodger, collect cyan avoid red debris, shield (std neon game)",free,open
+free-03,1.0,qwen35-9b-bf16-mlx-1195d88b,9,4,"Balance Lab: physics-based ""computer balancing"" game, tile left/right to balance a level % (distinct physics balance game; start screen showed Incredible! score 10000 oddly)",free,open
+free-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,5,1,"ZenTask minimalist task manager (todo, std)",free,open
+free-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,3,1,"Neon Flow zen particle toy: click/drag particles, gravity toggle, color mode (particle toy)",free,open
+free-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,8,1,Neon Flow & Zen: click/drag creates energy particles with connecting lines (particle toy),free,open
+free-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,8,2,"Zenith minimalist focus space: clock / focus timer / breath modes, live clock (clock+timer+breath)",free,open
+free-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,16,1,"Neon Flow: grid game collect orbs avoid red zones, arrow keys (std neon game)",free,open
+free-03,1.0,qwen35-9b-bf16-mlx-1195d88b,13,1,Zen Task Flow: simple todo with clock and progress bar (todo),free,open
+free-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,12,2,Neon Zen breathing app: customizable inhale/hold/exhale presets box/4-7-8/coherent (breathing),free,open
+free-03,1.0,qwen35-9b-bf16-mlx-1195d88b,3,1,"Neon Zen Garden: particle spawner, ""Tablet Air"" smooth draw mode, speed (particle toy)",free,open
+free-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,4,1,"Neon Flow State: focus timer & ambient, completion overlay (timer)",free,open
+free-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,0,3,"Zen Garden & Task Flow: task list + freehand mood-board drawing canvas, save (todo+drawing)",free,open
+free-03,1.0,qwen35-9b-bf16-mlx-1195d88b,12,2,"(source) Zen Canvas generative mood mixer: sliders for speed/chaos/count, modes Galaxy/Nebula/Constellation/Digital Rain, palettes; page stuck on loading spinner in Chrome (generative particle toy; un",free,open
+free-03,1.0,qwen35-9b-bf16-mlx-1195d88b,10,2,Doodle by Decomposition / Fragment Art: plain drawing canvas brush/eraser/colors (drawing; decomposition effect to check),free,open
+free-03,1.0,qwen35-9b-bf16-mlx-1195d88b,6,1,"Nebula Canvas: draw particles, gravity/friction, drag, save art (particle draw toy)",free,open
+free-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,2,1,"Zenith generative zen garden: living node network, density/speed/palette, ""Collapse All"" (particle network toy)",free,open
+free-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,5,1,"ZenFlow ambient focus: pomodoro with BPM background pulse, tick/bell, particles (timer)",free,open
+free-03,1.0,qwen35-9b-bf16-mlx-1195d88b,11,1,NeonZen ambient focus: clock-like 00:00 with Breathe/Focus/Sound (timer+breath),free,open
+free-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,9,1,"ZenFlow ambient focus: pomodoro colored bg, breaks, settings (timer)",free,open
+free-03,1.0,qwen35-9b-bf16-mlx-1195d88b,8,1,"Neon Bounce: dodge red blocks, pop orbs, glass card, sound toggle (std neon game)",free,open
+free-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,4,2,"ZenFlow meditative planner: glass todo ""calming thoughts"", bubbles, breathing, theme (todo w/ zen twist)",free,open
+free-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,1,1,"Zenith Flow State: focus timer with breathe overlay, settings, sound (timer)",free,open
+free-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,6,4,"Pixel Garden: pixel-grid cellular garden, plant seed/water/leaf/flower, generations (cellular automaton garden; distinct)",free,open
+free-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,9,2,ZenFocus: tabbed tasks + focus timer + breathing (productivity combo),free,open
+free-03,0.5,qwen35-9b-bf16-mlx-t0p5-c9bce32f,6,2,"ZenFlow Digital Garden: mood buttons, physics particles with flow/gravity/explode, dashboard stats, date greeting (particle physics dashboard)",free,open
+free-03,1.0,qwen35-9b-bf16-mlx-1195d88b,15,1,"LoopCanvas: add particles with connectivity lines, background presets (particle toy)",free,open
+free-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,18,2,Pocket Zen: pomodoro + todo + breathing overlay + theme randomizer (productivity combo),free,open
+free-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,0,1,"Neon Zen interactive canvas: 500-particle field w/ orbit/pulse/chaos modes, red network (particle toy)",free,open
+free-03,1.0,qwen35-9b-bf16-mlx-1195d88b,1,5,"ZenGlass: glassmorphism mini desktop OS with dock (info/files/settings/power), About/System/Settings windows (distinct: fake OS)",free,open
+free-03,0.7,qwen35-9b-bf16-mlx-t0p7-a31fc218,1,3,Zen Garden & Jottings: draw in sand/rocks/water canvas + side notes list (zen garden + notes),free,open

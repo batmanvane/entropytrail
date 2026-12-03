@@ -219,3 +219,15 @@ source. `collect_ratings`, then `compare_temperatures.py` (T = 0.7 and 0.5 vs 1.
 0.109 vs 0.159 (p 1·10⁻⁵), C3 calibrated novelty 1.72 vs 1.83 (p 0.031) — all three supported (at
 T = 0.7, C3 was not). H1 and H2 hold at T = 0.5. Secondary surprise links weaken. Exploratory P(works and
 new): 0.2 % / 1.0 % / 0.7 % at T = 1.0 / 0.7 / 0.5. REPORT.md extended.
+
+## 2026-12-04 — cross-temperature blind novelty (milestone E, part 1, D-041)
+
+`novelty_cross.py build`, blind server on 127.0.0.1:8771, one sonnet agent per prompt (60 pooled apps,
+every app opened in Chrome). The first edu-tight-01 agent skipped the Chrome survey (scripted source
+skim); its file was moved to `_novelty-cross/superseded/` and the prompt re-run. edu-tight-02 was stopped
+once by a model safeguard and re-run unchanged (Robert's choice); free-01 was resumed after the session
+process exited. All 21 score files cover 60 ids. `novelty_cross.py collect` on a clean tree: mean novelty
+on the common scale 2.16 / 1.59 / 1.40 at T = 1.0 / 0.7 / 0.5 (vs T = 1.0: −0.57, p 2·10⁻²⁴; −0.76,
+p 1·10⁻⁴²), lower in 20 of 21 prompts; novelty ≥ 4 in 14.3 % / 3.6 % / 1.9 %. The per-temperature
+calibration had hidden this (C3 at T = 0.7 not supported). Exploratory "works and new" with the common
+scale: 0.5 % / 0.2 % / 0 %. REPORT section added.

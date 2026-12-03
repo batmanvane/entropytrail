@@ -70,6 +70,22 @@ Working and novel apps are rare at every temperature and rarer than independence
 
 Rating-process notes (T = 0.5): app server on 127.0.0.1:8772 (8770 now belongs to another service); one rater (tool-tight-02) did not read the console, so console_errors there is from source reading; one rater (tool-tight-03) judged ui from source with few screenshots; calibration depth as before (mostly start screen plus source).
 
+## Cross-temperature blind novelty (D-041) — exploratory
+
+*Exploratory, defined after the frozen C3 result was seen; not in any Holm family. Claude ratings, not human ratings.* For each prompt the 60 apps of the three temperatures were pooled, shuffled and served under blind ids (`scripts/novelty_cross.py`, key in `/Volumes/Data/entropytrail/_novelty-cross/`); one sonnet agent per prompt opened every app in Chrome (start-screen screenshot plus source) and scored novelty 1–5 on **one common scale** for the pool, without knowing temperatures. Numbers from `novelty-cross.json`, per app in `novelty-cross.csv`.
+
+| | T = 1.0 | T = 0.7 | T = 0.5 |
+|---|---|---|---|
+| mean novelty (common scale) | 2.16 | 1.59 | 1.40 |
+| effect vs T = 1.0 (MixedLM, prompt random effect) | | −0.57 (−0.68 – −0.46), p 2·10⁻²⁴ | −0.76 (−0.87 – −0.65), p 1·10⁻⁴² |
+| share with novelty ≥ 4 | 14.3 % | 3.6 % | 1.9 % |
+| mean novelty, tight / loose / open prompts | 1.73 / 2.36 / 2.87 | 1.34 / 1.69 / 2.03 | 1.17 / 1.49 / 1.78 |
+| "works and new" (functionality ≥ 4 and cross novelty ≥ 4) | 0.5 % (2 apps) | 0.2 % (1) | 0 % (0) |
+
+On a common scale the loss of novelty with lower temperature is large and holds in 20 of 21 prompts — C3's null result at T = 0.7 came from calibrating each temperature on its own scale, as the frozen plan's caveat warned. With the common scale the exploratory "works and new" share no longer favours lower T: lower T trades novelty for function almost one for one, and function and novelty stay negatively related within each temperature (Spearman ρ −0.26 / −0.16 / −0.13).
+
+Process notes: the first agent for edu-tight-01 scored mostly from scripted source reading; its file was moved to `_novelty-cross/superseded/` and the prompt re-run with every app opened in Chrome (all later agents were told so). One run (edu-tight-02) was stopped by a model safeguard and re-run unchanged; one (free-01) was resumed after the session process exited. Most agents took one start-screen screenshot per app and no interaction shots.
+
 ## Stopping and entropy over position (D-042) — exploratory
 
 *Exploratory, defined after the frozen analyses, not in any Holm family.* Every grid app of the three
