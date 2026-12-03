@@ -240,3 +240,15 @@ classes; all 21 cluster files cover 60 ids once. `semantic_entropy.py collect` o
 41 / 53 / 60 %); paired by prompt −0.57 bits (18 of 21 lower, Wilcoxon p 4·10⁻⁶) and −0.94 bits (19 of 21,
 p 2·10⁻⁶). Tight prompts nearly collapse to one idea at T = 0.5 (0.44 bits). Class granularity varies by
 agent (1 to 37 classes per pool). REPORT section added. Milestone E complete; all queued milestones done.
+
+## 2026-12-04 — human rating session closed; H4/H5 on Claude ratings (D-046)
+
+Robert decided to close the human rating site and to rely on model ratings only. The Worker now
+answers `/next` and `/rate` with 410 "closed" (deployed with wrangler) and GitHub Pages shows a
+closed notice (gh-pages pushed from `site/`). The database held only Robert's two pilot ratings;
+exported and archived under /Volumes/Data/entropytrail/_human-ratings/. `analyze.py` now tests H4/H5
+on the Claude ratings with the D-030 outcomes (functionality, calibrated novelty) when no human ratings
+exist; DECISIONS D-046 and a METHODS amendment state the deviation and its costs. Run on a clean tree
+(commit 4dac1b4): all five hypotheses tested, Holm m = 5: H1 supported (Holm 4·10⁻²⁵), H2 supported
+(8·10⁻⁵), H3 not supported (0.30), H4 supported (7·10⁻⁶; −0.31 functionality points per SD of late JS
+surprise), H5 supported (0.024; +0.11 novelty points per SD of fork surprise). REPORT updated.
