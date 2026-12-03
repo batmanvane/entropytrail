@@ -30,12 +30,18 @@ async function counts(db) {
   return Object.fromEntries(results.map((r) => [r.app, r.n]));
 }
 
+const CLOSED = true;
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
     const db = env.DB;
     if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: cors(req) });
     try {
+      // The rating session is closed (2026-12-04, Robert's decision D-046): no new apps or ratings.
+      if (CLOSED && (url.pathname === "/next" || url.pathname === "/rate")) {
+        return json(req, { error: "closed" }, 410);
+      }
       if (req.method === "GET" && url.pathname === "/progress") {
         return json(req, progress(APPS, await counts(db)));
       }
