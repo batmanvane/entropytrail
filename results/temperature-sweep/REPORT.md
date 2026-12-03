@@ -86,6 +86,23 @@ On a common scale the loss of novelty with lower temperature is large and holds 
 
 Process notes: the first agent for edu-tight-01 scored mostly from scripted source reading; its file was moved to `_novelty-cross/superseded/` and the prompt re-run with every app opened in Chrome (all later agents were told so). One run (edu-tight-02) was stopped by a model safeguard and re-run unchanged; one (free-01) was resumed after the session process exited. Most agents took one start-screen screenshot per app and no interaction shots.
 
+## Semantic entropy over ideas (D-042) — exploratory
+
+*Exploratory, defined after the frozen analyses; not in any Holm family; Claude clustering, not human.* The one-line idea descriptions written by the D-041 raters (60 pooled apps per prompt) were grouped into idea classes by one sonnet agent per prompt, blind to temperature (`docs/semantic-cluster-brief.md`, `scripts/semantic_entropy.py`; clusters in `/Volumes/Data/entropytrail/_novelty-cross/clusters/`). Semantic entropy H_sem is the entropy (bits) of the class distribution of a temperature's 20 apps of a prompt; H_sem_mm with Miller–Madow correction. Numbers from `semantic-entropy.json`, per prompt in `semantic-entropy.csv`.
+
+| | T = 1.0 | T = 0.7 | T = 0.5 |
+|---|---|---|---|
+| H_sem, mean over prompts (bits) | 2.50 | 1.93 | 1.56 |
+| H_sem, Miller–Madow | 2.79 | 2.13 | 1.71 |
+| idea classes among 20 apps, mean | 9.1 | 6.7 | 5.2 |
+| share of the largest class | 41 % | 53 % | 60 % |
+| H_sem tight / loose / open prompts | 1.29 / 3.28 / 3.75 | 0.65 / 2.80 / 3.15 | 0.44 / 2.30 / 2.69 |
+| vs T = 1.0, paired by prompt | | −0.57 bits (median −0.42), lower in 18 of 21, Wilcoxon p 4·10⁻⁶ | −0.94 bits (median −0.85), lower in 19 of 21, p 2·10⁻⁶ |
+
+Lowering the temperature narrows the space of *ideas*, not only of tokens: at T = 0.5 a prompt's 20 apps fall into about five ideas, with 60 % in the most common one. Openness dominates temperature (tight prompts collapse to nearly one idea at T = 0.5; open prompts keep ~2.7 bits). This agrees with H2 (loose > tight spread) and with the cross-temperature novelty above, measured on a different input (idea lines instead of scores).
+
+Caveats: clustering rests on one-line descriptions written by the D-041 raters (mostly start screen plus source), so it sees ideas only as finely as those lines; one agent per prompt, no second rater, so class granularity varies between prompts (game-tight-01: 1 class for 60 apps; tool-loose-03: 37 classes). Both temperatures of a prompt are clustered in the same pool, so the comparison within a prompt is on one granularity.
+
 ## Stopping and entropy over position (D-042) — exploratory
 
 *Exploratory, defined after the frozen analyses, not in any Holm family.* Every grid app of the three

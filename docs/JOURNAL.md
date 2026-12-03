@@ -231,3 +231,12 @@ on the common scale 2.16 / 1.59 / 1.40 at T = 1.0 / 0.7 / 0.5 (vs T = 1.0: −0.
 p 1·10⁻⁴²), lower in 20 of 21 prompts; novelty ≥ 4 in 14.3 % / 3.6 % / 1.9 %. The per-temperature
 calibration had hidden this (C3 at T = 0.7 not supported). Exploratory "works and new" with the common
 scale: 0.5 % / 0.2 % / 0 %. REPORT section added.
+
+## 2026-12-04 — semantic entropy over ideas (milestone E, part 2, D-042)
+
+One sonnet agent per prompt (no Chrome) grouped the 60 pooled idea lines of the D-041 pass into idea
+classes; all 21 cluster files cover 60 ids once. `semantic_entropy.py collect` on a clean tree: H_sem
+2.50 / 1.93 / 1.56 bits at T = 1.0 / 0.7 / 0.5 (idea classes per 20 apps 9.1 / 6.7 / 5.2; largest class
+41 / 53 / 60 %); paired by prompt −0.57 bits (18 of 21 lower, Wilcoxon p 4·10⁻⁶) and −0.94 bits (19 of 21,
+p 2·10⁻⁶). Tight prompts nearly collapse to one idea at T = 0.5 (0.44 bits). Class granularity varies by
+agent (1 to 37 classes per pool). REPORT section added. Milestone E complete; all queued milestones done.
