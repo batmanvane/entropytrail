@@ -5,3 +5,4 @@ __pycache__/
 /data/
 .wrangler/
 worker/.wrangler/
+node_modules/
