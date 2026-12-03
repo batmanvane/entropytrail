@@ -12,6 +12,7 @@ from datetime import datetime
 from pathlib import Path
 
 import pandas as pd
+import yaml
 
 from entropytrail.analysis.stopping import summarise, unit_stop
 from entropytrail.rescore import grid_units, is_rescored
@@ -24,8 +25,10 @@ CONDITIONS = {1.0: "qwen35-9b-bf16-mlx-1195d88b", 0.7: "qwen35-9b-bf16-mlx-t0p7-
 
 def main() -> int:
     apps, curves = [], []
+    # grid prompts only (the condition dir of T = 1.0 also holds the smoke-test units, smoke-tool-01)
+    prompt_ids = [p["id"] for p in yaml.safe_load((ROOT / "prompts" / "prompts.yaml").read_text())["prompts"]]
     for t, cid in CONDITIONS.items():
-        units = grid_units(DATA / cid)
+        units = grid_units(DATA / cid, prompt_ids)
         missing = [u for u in units if not is_rescored(u)]
         if len(units) != 420 or missing:
             print(f"{cid}: {len(units)} units, {len(missing)} not rescored", file=sys.stderr)
