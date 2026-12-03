@@ -1,0 +1,47 @@
+{
+  "label": "exploratory (D-042) - semantic entropy over Claude-clustered idea lines of the D-041 pool; defined after the frozen analyses; not part of any Holm family",
+  "effects": {
+    "0.7": {
+      "mean_diff_bits": -0.5672020892402114,
+      "median_diff_bits": -0.41518812618990764,
+      "n_prompts": 21,
+      "n_lower": 18,
+      "n_higher": 1,
+      "wilcoxon_p_one_sided_lower": 3.814697265625e-06
+    },
+    "0.5": {
+      "mean_diff_bits": -0.9399118461692458,
+      "median_diff_bits": -0.8534296259822608,
+      "n_prompts": 21,
+      "n_lower": 19,
+      "n_higher": 1,
+      "wilcoxon_p_one_sided_lower": 1.9073486328125e-06
+    }
+  },
+  "means": {
+    "0.5": {
+      "H_sem": 1.5570364576497064,
+      "H_sem_mm": 1.7081759381237884,
+      "n_clusters": 5.190476190476191,
+      "top_cluster_share": 0.6047619047619047
+    },
+    "0.7": {
+      "H_sem": 1.9297462145787407,
+      "H_sem_mm": 2.1341280120380106,
+      "n_clusters": 6.666666666666667,
+      "top_cluster_share": 0.530952380952381
+    },
+    "1.0": {
+      "H_sem": 2.4969483038189524,
+      "H_sem_mm": 2.7906397942856342,
+      "n_clusters": 9.142857142857142,
+      "top_cluster_share": 0.41428571428571426
+    }
+  },
+  "test": "paired Wilcoxon signed-rank over prompts, H_sem(T) - H_sem(1.0), one-sided lower",
+  "provenance": {
+    "git_commit": "0d1c1ef95a0e2d465cd1178934b94e813836e05f",
+    "decision": "D-042",
+    "created_at": "2026-12-03T23:41:04+01:00"
+  }
+}

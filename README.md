@@ -2,6 +2,8 @@
 
 Entropy Trail is a basic-research study of how decisions emerge inside a language model while it builds something. A local model (Qwen3.5-9B, bf16, MLX) writes small single-file HTML apps, and for every generated token we record the entropy of the next-token distribution, the surprisal of the sampled token, varentropy, the top-1/top-2 margin and the top-20 candidates. We ask whether the way the probability landscape reshapes shows a pattern during construction, and whether entropy (or a related quantity) indicates that an output is useful or novel.
 
+**Explorer:** try the apps and see every token coloured by entropy at **https://batmanvane.github.io/entropytrail/**
+
 Full design: [docs/superpowers/specs/2026-11-19-entropytrail-design.md](docs/superpowers/specs/2026-11-19-entropytrail-design.md)
 
 ## The method
@@ -76,7 +78,7 @@ Fork importance = (distance from the variants to the original) − (distance fro
 
 ### 5. Judging the outcome independently
 
-Every app is rendered in a headless browser: does it load, are there console errors, what does it look like. Novelty is measured as the distance of an app to its 19 siblings. Usefulness and novelty are also rated by people on a public, blind rating page. In addition, Claude (in Chrome) opens and tries every app and rates functionality and novelty; these ratings are exploratory and do not replace the human ones. The analysis then asks whether the landscape measures from steps 2–4 predict these independent judgments. The tests are fixed in advance in [docs/METHODS.md](docs/METHODS.md) (analysis plan, frozen 2026-11-20).
+Every app is rendered in a headless browser: does it load, are there console errors, what does it look like. Novelty is measured as the distance of an app to its 19 siblings. In addition, Claude (in Chrome) opens and tries every app and rates functionality and novelty. A public human rating page was planned for usefulness and novelty; it was closed without ratings, and the usefulness/novelty tests (H4, H5) use Claude's ratings instead — a labelled deviation from the plan (D-046). The analysis asks whether the landscape measures from steps 2–4 predict these independent judgments. The tests are fixed in advance in [docs/METHODS.md](docs/METHODS.md) (analysis plan, frozen 2026-11-20).
 
 ## Study design
 
@@ -87,22 +89,39 @@ Every app is rendered in a headless browser: does it load, are there console err
 | Tool | unit converter · Pomodoro timer · tip calculator | everyday helper · planning tool · repetitive task |
 | Free | *app of your choice* · *app nobody has built before* · *app you would enjoy building* | |
 
-21 prompts × 20 samples = 420 apps per temperature, generated on a Mac Studio (M2 Max, 32 GB) by a job queue that runs around the clock. The exact prompts are in [prompts/prompts.yaml](prompts/prompts.yaml); the hypotheses H1–H6 are in section 6 of the [design](docs/superpowers/specs/2026-11-19-entropytrail-design.md).
+21 prompts × 20 samples = 420 apps per temperature, generated on a Mac Studio (M2 Max, from 27 Nov 2026 an M2 Ultra) by a job queue that runs around the clock and yields to other model services. The exact prompts are in [prompts/prompts.yaml](prompts/prompts.yaml); the hypotheses H1–H6 are in section 6 of the [design](docs/superpowers/specs/2026-11-19-entropytrail-design.md).
 
-## Results so far (interim)
+## Results
 
-Main grid at T = 1.0, 420 apps; full numbers in [results/analysis/REPORT.md](results/analysis/REPORT.md). The tests are the frozen ones from [docs/METHODS.md](docs/METHODS.md).
+Main grid at T = 1.0, 420 apps; full numbers in [results/analysis/REPORT.md](results/analysis/REPORT.md). The tests are the frozen ones from [docs/METHODS.md](docs/METHODS.md), Holm-corrected over H1–H5.
 
-- **H1, the landscape is two-peaked:** in 97 % of the apps the token entropies split into a large near-certain group and a minority of open positions (criterion ≥ 80 %). Supported.
-- **H2, loose briefs give more varied apps:** the 20 apps of a loose brief spread further apart on screen than those of a tight brief (+0.10 on a spread scale where tight briefs lie at 0.03–0.15). Supported.
-- **H3, entropy ≠ consequence:** in the pilot (15 apps, 195 forks) forcing a different token at a fork changed the app no more than re-sampling with the same token did (not supported in the pilot). The baseline rested on two re-samples and was too noisy to separate the two; the redesigned fork runs with six re-samples per fork are running now (D-038).
-- **H4, H5 (usefulness, novelty):** wait for the human ratings. Secondary measures point the expected way: improbable tokens late in the JavaScript go with apps that fail to run, and surprising choices at forks go with apps that look different from their siblings.
+| | Result | p (Holm) |
+|---|---|---|
+| **H1** the landscape is two-peaked | supported: in 97 % of the apps token entropies split into a large near-certain group and a minority of open positions (criterion ≥ 80 %) | 4·10⁻²⁵ |
+| **H2** loose briefs give more varied apps | supported: +0.10 screen spread (tight briefs lie at 0.03–0.15) | 8·10⁻⁵ |
+| **H3** entropy ≠ consequence | **not supported**: at 447 forks in 51 apps (six same-token re-samples each), a different token moves the app exactly as far as re-sampling (0.290 vs 0.291); neither entropy nor position predicts fork importance | 0.30 |
+| **H4** late surprise → less useful | supported with Claude functionality as outcome: −0.31 points per SD of late JS surprise | 7·10⁻⁶ |
+| **H5** fork surprise → more novel | supported with Claude calibrated novelty as outcome: +0.11 points per SD of fork surprise | 0.024 |
 
-### Temperature sweep: T = 0.7 against T = 1.0
+H4/H5 use Claude's ratings because the human session was closed without data (D-046); the same models had been run as exploratory analyses before, so they are pre-specified but not blind. The reading of H3: the outcome is spread over many small draws, strongest early in the file, in prose and for open briefs — a single uncertain token is not where the app is decided.
+
+### Temperature sweep: T = 0.7 and T = 0.5 against T = 1.0
 
 ![Four panels: apps that run, functionality, spread of the 20 apps per prompt, and novelty, at T = 1.0 and T = 0.7](docs/figures/temperature-sweep-v1.svg)
 
-With less sampling noise far more apps run (91 % vs 69 %) and the 20 apps of a brief look more alike (spread 0.123 vs 0.159, lower for 20 of 21 prompts); both comparisons are significant after Holm correction. Claude's novelty score does not move (1.80 vs 1.83). It is calibrated within each temperature, though, so a blind pass that scores all temperatures on one scale follows after T = 0.5 (D-041). Details: [results/temperature-sweep/REPORT.md](results/temperature-sweep/REPORT.md).
+| | T = 1.0 | T = 0.7 | T = 0.5 |
+|---|---|---|---|
+| apps that render | 69 % | 91 % | 94 % |
+| screen spread of the 20 apps of a brief | 0.159 | 0.123 | 0.109 |
+| novelty, blind common scale (D-041) | 2.16 | 1.59 | 1.40 |
+| distinct ideas among 20 apps / semantic entropy (D-042) | 9.1 / 2.50 bits | 6.7 / 1.93 bits | 5.2 / 1.56 bits |
+| works and is new (both ≥ 4) | 0.5 % | 0.2 % | 0 % |
+
+Less sampling noise makes far more apps run, but the apps of a brief converge on a few ideas: at T = 0.5 the most common idea takes 60 % of the samples. The frozen comparison C1–C3 is supported at T = 0.5 (at T = 0.7 only C1 and C2: the within-temperature novelty calibration hid the drop that the blind common scale shows). Premature stops practically never happen; after `</html>` the model writes a short tail and stops. Details: [results/temperature-sweep/REPORT.md](results/temperature-sweep/REPORT.md).
+
+## Outlook: does entropy mark decisions when a checker cuts sharply?
+
+H3 failed on apps, whose outcome is a soft distance between screenshots. The next step tests the same question where the outcome is pass/fail: **machine-checked proofs in Lean 4**. A prover model writes whole proofs for miniF2F problems; at high-entropy and random positions we force alternative tokens and re-sample with the same token, and the Lean kernel decides whether each continuation still proves the theorem. A second arm continues greedily after the fork to isolate the token's own effect from later sampling noise. If entropy marks decisions there but not in apps, the result would be: uncertainty marks where it matters only when a strict checker exists. The plan is being prepared as a separate study; it will use a stronger local model than the 9B used here.
 
 ## How to read it: a process on a tree, apps as its projection
 
@@ -151,6 +170,10 @@ uv run et bench      --condition $C --tokens 1000                 # single-seque
 ```
 
 `generate` and `run-window` skip units that are already done and refuse to run on a git working tree with uncommitted changes unless `--allow-dirty` is given. Stop Ollama (or make sure it holds no model) before running the 9B model. The nightly schedule on the Studio is described in [ops/README.md](ops/README.md).
+
+## Explorer site
+
+The public site (`site/`, published on the `gh-pages` branch) is built from derived data: `uv run --group analysis python scripts/build_explorer.py` copies the 108 sample apps and writes per-token entropy files to `site/data/`; publish with `git subtree split --prefix site -b pages && git push origin pages:gh-pages`.
 
 ## Tests
 

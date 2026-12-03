@@ -155,11 +155,14 @@ def generate_recorded(
     from mlx_lm.generate import generate_step
     from mlx_lm.sample_utils import make_sampler
 
+    from entropytrail.pause import wait_if_paused
+
     mx.random.seed(seed)
     t0 = time.monotonic()
     ids: list[int] = []
     stats = []
     finish = "max_tokens"
+    paused = 0.0
     for token, logprobs in generate_step(
         mx.array(prompt_ids), model, max_tokens=max_tokens,
         sampler=make_sampler(temp=temperature),
@@ -168,7 +171,8 @@ def generate_recorded(
             raise Interrupted()
         token = int(token)
         ids.append(token)
-        stats.append(token_stats(logprobs, token))
+        stats.append(token_stats(logprobs, token))  # evaluates on the device: a safe pause point
+        paused += wait_if_paused(should_stop)
         if token in eos_ids:
             finish = "eos"
             break
@@ -181,5 +185,5 @@ def generate_recorded(
         off += len(txt)
     return Recording(
         prompt_ids=list(prompt_ids), tokens=records, text="".join(texts),
-        finish_reason=finish, seconds=time.monotonic() - t0,
+        finish_reason=finish, seconds=time.monotonic() - t0 - paused,
     )

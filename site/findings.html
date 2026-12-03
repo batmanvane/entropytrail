@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entropy Trail – Findings</title>
+<meta name="description" content="Results of the Entropy Trail study: entropy landscape, forks, usefulness, novelty and temperature.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><nav>
+  <a class="brand" href="./">Entropy Trail</a>
+  <a href="./">About</a>
+  <a href="apps.html">Apps</a>
+  <a class="on" href="findings.html">Findings</a>
+  <a href="https://github.com/batmanvane/entropytrail">Code &amp; data</a>
+</nav></header>
+<main class="narrow">
+  <h1>Findings</h1>
+  <p class="lead">Four of five pre-registered hypotheses are supported; the one that is not — that
+  high-entropy tokens are where the app is decided — is the most informative result.</p>
+  <p class="small muted">Main grid: Qwen3.5-9B (bf16, MLX), 21 prompts × 20 samples at temperature 1.0.
+  Tests and criteria were fixed before the data existed (<a href="https://github.com/batmanvane/entropytrail/blob/main/docs/METHODS.md">METHODS.md</a>);
+  Holm correction over the five tests. Full numbers:
+  <a href="https://github.com/batmanvane/entropytrail/blob/main/results/analysis/REPORT.md">analysis report</a>,
+  <a href="https://github.com/batmanvane/entropytrail/blob/main/results/temperature-sweep/REPORT.md">temperature report</a>.</p>
+
+  <h2>The five hypotheses</h2>
+  <table>
+    <tr><th>Hypothesis</th><th>Result</th><th>p (Holm)</th></tr>
+    <tr><td><b>H1</b> The entropy landscape is two-peaked</td><td><span class="tag ok">supported</span> 97 % of 420 apps (criterion ≥ 80 %)</td><td class="num">4·10⁻²⁵</td></tr>
+    <tr><td><b>H2</b> Loose briefs give more varied apps</td><td><span class="tag ok">supported</span> +0.10 screen spread (tight briefs: 0.03–0.15)</td><td class="num">8·10⁻⁵</td></tr>
+    <tr><td><b>H3</b> High entropy marks consequential choices</td><td><span class="tag bad">not supported</span> a different token at a fork changes the app no more than re-sampling (0.290 vs 0.291)</td><td class="num">0.30</td></tr>
+    <tr><td><b>H4</b> Improbable late code tokens go with less useful apps*</td><td><span class="tag ok">supported</span> −0.31 functionality points per SD</td><td class="num">7·10⁻⁶</td></tr>
+    <tr><td><b>H5</b> Surprising choices at forks go with newer apps*</td><td><span class="tag ok">supported</span> +0.11 novelty points per SD</td><td class="num">0.024</td></tr>
+  </table>
+  <p class="note small">* H4 and H5 were planned with human ratings. The human rating session was closed
+  without data, so they use Claude's ratings (functionality, novelty within a prompt). These models had
+  already been run as exploratory analyses, so H4/H5 are pre-specified but not blind (deviation D-046).</p>
+
+  <h3>The landscape</h3>
+  <figure><img src="figures/token-strips-v2.svg" alt="Two recorded generations, every token coloured by entropy">
+    <figcaption>Most tokens are near-certain; the open positions are few and sit at content words and at the start of code lines.</figcaption></figure>
+  <figure><img src="figures/entropy-histogram-v2.svg" alt="Histogram of token entropy">
+    <figcaption>Token entropy of a pilot prompt: 72 % of tokens below 0.1 bits, a second bump around 1 bit, 4.5 % forks.</figcaption></figure>
+
+  <h3>Why H3 fails</h3>
+  <p>At 447 forks in 51 apps we forced three alternative tokens and re-ran the original token six times.
+  The alternatives moved the app exactly as far as re-sampling did. What decides the app is not a single
+  uncertain token but the accumulation of many small draws — strongest early in the file, in prose and
+  for open briefs (noise floor 0.40 early vs 0.15 late; 0.38 open vs 0.16 tight briefs).</p>
+  <figure><img src="figures/entropy-vs-spread-v1.svg" alt="Token entropy per app against spread of apps per prompt">
+    <figcaption>Hundreds to thousands of bits of token entropy per app, but 20 samples can tell apart at most 4.3 bits of different apps: most of the entropy is spent on how something is written, not on what is built.</figcaption></figure>
+
+  <h2>Temperature: reliability against ideas</h2>
+  <p>The same grid was generated again at T = 0.7 and T = 0.5 and judged the same way.</p>
+  <table>
+    <tr><th></th><th class="num">T = 1.0</th><th class="num">T = 0.7</th><th class="num">T = 0.5</th></tr>
+    <tr><td>apps that render</td><td class="num">69 %</td><td class="num">91 %</td><td class="num">94 %</td></tr>
+    <tr><td>Claude functionality ≥ 4</td><td class="num">16 %</td><td class="num">30 %</td><td class="num">37 %</td></tr>
+    <tr><td>novelty, blind common scale (1–5)</td><td class="num">2.16</td><td class="num">1.59</td><td class="num">1.40</td></tr>
+    <tr><td>distinct ideas among 20 apps</td><td class="num">9.1</td><td class="num">6.7</td><td class="num">5.2</td></tr>
+    <tr><td>semantic entropy of ideas (bits)</td><td class="num">2.50</td><td class="num">1.93</td><td class="num">1.56</td></tr>
+    <tr><td>works and is new (both ≥ 4)</td><td class="num">0.5 %</td><td class="num">0.2 %</td><td class="num">0 %</td></tr>
+  </table>
+  <p>Lowering the temperature makes far more apps work, but the apps of a prompt converge on the same
+  few ideas — at T = 0.5 the most common idea takes 60 % of the samples. Apps that both work and are new
+  are rare at every temperature, and function and novelty are negatively related within each temperature.</p>
+  <figure><img src="figures/temperature-sweep-v1.svg" alt="Temperature sweep T = 1.0 against T = 0.7">
+    <figcaption>T = 1.0 against T = 0.7: more apps run, the 20 apps of a brief look more alike.</figcaption></figure>
+
+  <h3>When the model stops</h3>
+  <p>Premature endings practically never happen (median probability 2·10⁻⁴ at T = 1.0). After
+  <code>&lt;/html&gt;</code> the model always writes a short tail of about three tokens and then stops.
+  Entropy falls through the JavaScript of most apps, and not only because of closing brackets.</p>
+
+  <h2>Limits</h2>
+  <ul class="small">
+    <li>One model (9B), one kind of output (single-file HTML apps), 21 prompts.</li>
+    <li>Usefulness and novelty are Claude's judgements, not those of people; novelty is relative to the other apps of a prompt.</li>
+    <li>"Change of the app" is measured on screenshots; a sharper, pass/fail outcome might show what screenshots blur. A follow-up with machine-checked proofs (Lean) is planned.</li>
+  </ul>
+</main>
+<footer><div>Entropy Trail · <a href="https://github.com/batmanvane/entropytrail">github.com/batmanvane/entropytrail</a></div></footer>
+</body>
+</html>

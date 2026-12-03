@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entropy Trail</title>
+<meta name="description" content="Where is a language model uncertain while it writes a small web app, and does that uncertainty matter for the result?">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><nav>
+  <a class="brand" href="./">Entropy Trail</a>
+  <a class="on" href="./">About</a>
+  <a href="apps.html">Apps</a>
+  <a href="findings.html">Findings</a>
+  <a href="https://github.com/batmanvane/entropytrail">Code &amp; data</a>
+</nav></header>
+<main class="narrow">
+  <h1>Where is a language model uncertain while it writes an app — and does it matter?</h1>
+  <p class="lead">We let a 9-billion-parameter model (Qwen3.5-9B, run locally) write hundreds of small,
+  self-contained web apps and recorded, for every single token, how uncertain the model was. Then we
+  asked which of those uncertain moments actually change the app.</p>
+
+  <div class="stats">
+    <div class="stat"><b>1,260</b>apps (21 prompts × 20 samples × 3 temperatures)</div>
+    <div class="stat"><b>4.9 M</b>tokens with entropy recorded</div>
+    <div class="stat"><b>4,023</b>fork rollouts</div>
+    <div class="stat"><b>1,260</b>apps tried out by Claude in a browser</div>
+  </div>
+
+  <h2>Method in three steps</h2>
+  <ol>
+    <li><b>Record the landscape.</b> For each token the model writes, we store its entropy
+      <i>H</i> (how spread the next-token distribution is, in bits) and the surprise <i>S</i> of the token it
+      actually picked. Positions with <i>H</i> ≥ 2 bits are called <i>forks</i>.</li>
+    <li><b>Test the forks.</b> At selected positions we re-ran the model from the same prefix, once with a
+      different token and several times with the same token, and measured how much the finished app changed.</li>
+    <li><b>Judge the apps.</b> Every app was rendered, screenshotted and tried out in a browser by Claude
+      (functionality, look, usability, novelty), and the apps of each prompt were compared with each other.</li>
+  </ol>
+
+  <h2>What we found</h2>
+  <ul>
+    <li><b>The landscape is two-peaked.</b> Almost every app is mostly near-certain tokens with a thin set of open positions (97 % of apps).</li>
+    <li><b>Open briefs give more varied apps</b> than tight ones.</li>
+    <li><b>Uncertainty does not mark where the app is decided.</b> Forcing a different token at a high-entropy position changes the app no more than simply re-sampling — the outcome is spread over many small draws, not decided at single forks.</li>
+    <li><b>The surprise of the chosen token matters:</b> improbable tokens late in the JavaScript go with apps that work less well; surprising choices at forks go with apps rated as newer. Both effects are small.</li>
+    <li><b>Lower temperature trades ideas for reliability.</b> At T = 0.5, 94 % of apps run (69 % at T = 1.0), but the 20 apps of a prompt collapse to about five ideas and are rated much less novel.</li>
+  </ul>
+  <p><a href="findings.html">All findings with numbers and caveats →</a> &nbsp;·&nbsp; <a href="apps.html">Try the apps and see their entropy →</a></p>
+
+  <h2>About</h2>
+  <p class="muted small">A basic-research project. The analysis plan was frozen in the public repository before the data existed; deviations are logged there. A planned human rating session was replaced by model-based ratings (documented as deviation D-046), so the usefulness and novelty results reflect Claude's judgement, not that of people.</p>
+</main>
+<footer><div>Entropy Trail · model outputs shown as generated · <a href="https://github.com/batmanvane/entropytrail">github.com/batmanvane/entropytrail</a></div></footer>
+</body>
+</html>
