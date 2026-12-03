@@ -165,3 +165,16 @@ pause (`src/entropytrail/pause.py`): while `~/.config/entropytrail/yield-pause` 
 waits after the current token (generation), unit (rescore) or batch (eval). Live check with the
 9B model: 400 tokens with and without a 20 s pause in the middle gave identical tokens and
 entropies; the pause is excluded from `seconds`/tokens_per_s.
+
+## 2026-12-03 — H3 on the redesigned fork data (milestone B)
+
+The queue finished plan-main (2268 rollouts, 2026-12-02 21:22) and eval-forks (22:58,
+3048 rollouts evaluated, none failed). `collect_forks.py` for plan-pilot-s6 (195 sites) and
+plan-main (252 sites), then `analyze.py` on a clean tree (D-038). H3 is **not supported**:
+LRT importance ~ H vs ~ H + rel_pos + section 4.9 on 4 df, p 0.30 (Holm 0.90); ρ(H, importance)
+= −0.10 (95 % CI −0.20 to 0.00). Importance is centred on zero (mean −0.002, SD 0.16; pilot SD
+0.36), alternative-vs-same 0.290 vs same-vs-same 0.291. The structure sits in the noise floor
+(0.40 early → 0.15 late; JS 0.22 vs text 0.48; tight 0.16 vs loose/open 0.38). Same reading as
+the pilot, now with a stable baseline. The exploratory code-only interim of 2026-12-02 (4-gram
+Jaccard, importance ≈ 0.006, LRT p 0.016) points to a tiny position/section effect outside the
+frozen outcome measure. REPORT.md updated. Queue continues with the T = 0.5 grid.
