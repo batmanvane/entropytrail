@@ -282,7 +282,8 @@ def cmd_rescore(args) -> int:
     done = skipped = failed = 0
     from entropytrail.pause import wait_if_paused
 
-    for unit in grid_units(data_root() / cond.condition_id, args.prompt_ids):
+    # only units of the prompt set (the smoke-test units, e.g. smoke-tool-01, are not part of the grid)
+    for unit in grid_units(data_root() / cond.condition_id, args.prompt_ids or list(by_id)):
         wait_if_paused()
         if is_rescored(unit):
             skipped += 1
