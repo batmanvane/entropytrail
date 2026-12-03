@@ -178,3 +178,20 @@ LRT importance ~ H vs ~ H + rel_pos + section 4.9 on 4 df, p 0.30 (Holm 0.90); �
 the pilot, now with a stable baseline. The exploratory code-only interim of 2026-12-02 (4-gram
 Jaccard, importance ≈ 0.006, LRT p 0.016) points to a tiny position/section effect outside the
 frozen outcome measure. REPORT.md updated. Queue continues with the T = 0.5 grid.
+
+## 2026-12-03 — rescore started (milestone C); T = 0.5 ratings started (milestone D)
+
+The queue finished the T = 0.5 grid (420/420, 11:51) and its eval (12:14, none failed) and reported
+"queue complete". The three rescore jobs (D-042) were appended and the queue restarted. The T = 1.0
+rescore wrote 420 rescore.json but exited 1: the 20 smoke-test units (`smoke-tool-01`, not in prompt
+set v1) raised a KeyError, so the job would have been retried forever. `et rescore` now only visits
+units of the prompt set (commit 8e5f0b6); no grid data affected. Forced vs recorded H: per-unit p99
+|dH| median 0.055 bits (max 0.079), max |dH| median 0.16 bits — the known bf16 chunked-prefill noise
+of D-021 (0.044 p99 at chunk 512; rescore uses chunk 256), not a fault. Stop probabilities from the
+rescore carry this noise level.
+
+T = 0.5 grid results collected (commit 53d03b9); pre-check: no syntax errors, 5 apps rated
+automatically (broken on load). Chrome ratings started with the T = 0.7 dispatch text, one sonnet
+agent per prompt in sequence. Operational change: TurboBlade's LLM gateway now listens on
+127.0.0.1:8770, so the app server runs on 127.0.0.1:8772 and the agents are told so; nothing else in
+the protocol changed.
