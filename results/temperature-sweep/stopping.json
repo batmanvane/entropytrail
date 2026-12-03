@@ -1,0 +1,121 @@
+{
+  "label": "exploratory (D-042) - teacher-forced stop probabilities and entropy over position; defined after the frozen analyses; not part of any Holm family",
+  "per_temperature": {
+    "0.5": {
+      "n_apps": 420,
+      "finish_reason": {
+        "eos": 419,
+        "max_tokens": 1
+      },
+      "length": {
+        "mean": 3529.6261904761905,
+        "sd": 1435.6516389533247,
+        "quantiles": {
+          "0.1": 1983.0,
+          "0.25": 2324.75,
+          "0.5": 3377.5,
+          "0.75": 4392.75,
+          "0.9": 5369.1
+        },
+        "max": 16000,
+        "most_common_length_count": 2
+      },
+      "premature_stop": {
+        "mean": 2.5621810895605066e-07,
+        "median": 2.320239750349905e-09,
+        "share_gt_0_1": 0.0
+      },
+      "premature_stop_T1_median": 8.667417385841619e-05,
+      "p_stop_after_close_median": 3.504166762987302e-12,
+      "n_tail_median": 3.0,
+      "p_stop_final_median": 1.0,
+      "js_slope_H": {
+        "median": -0.06404883626058822,
+        "share_negative": 0.7523809523809524
+      },
+      "js_slope_H_trim10": {
+        "median": -0.05144691827439148,
+        "share_negative": 0.6857142857142857
+      }
+    },
+    "0.7": {
+      "n_apps": 420,
+      "finish_reason": {
+        "eos": 419,
+        "max_tokens": 1
+      },
+      "length": {
+        "mean": 3732.638095238095,
+        "sd": 1547.096550012572,
+        "quantiles": {
+          "0.1": 1984.8000000000002,
+          "0.25": 2426.75,
+          "0.5": 3576.5,
+          "0.75": 4807.5,
+          "0.9": 5646.5
+        },
+        "max": 16000,
+        "most_common_length_count": 2
+      },
+      "premature_stop": {
+        "mean": 4.3205390583494764e-05,
+        "median": 1.1451253169376242e-06,
+        "share_gt_0_1": 0.0
+      },
+      "premature_stop_T1_median": 0.00010081874076902869,
+      "p_stop_after_close_median": 1.0001828542988145e-08,
+      "n_tail_median": 3.0,
+      "p_stop_final_median": 1.0,
+      "js_slope_H": {
+        "median": -0.05976433609247003,
+        "share_negative": 0.7142857142857143
+      },
+      "js_slope_H_trim10": {
+        "median": -0.049676091266945874,
+        "share_negative": 0.65
+      }
+    },
+    "1.0": {
+      "n_apps": 420,
+      "finish_reason": {
+        "eos": 419,
+        "max_tokens": 1
+      },
+      "length": {
+        "mean": 4402.645238095238,
+        "sd": 2090.3254158170403,
+        "quantiles": {
+          "0.1": 2144.0,
+          "0.25": 2722.75,
+          "0.5": 3998.0,
+          "0.75": 5619.5,
+          "0.9": 7104.7
+        },
+        "max": 16000,
+        "most_common_length_count": 2
+      },
+      "premature_stop": {
+        "mean": 0.0007571085539062321,
+        "median": 0.00021329852940873037,
+        "share_gt_0_1": 0.0
+      },
+      "premature_stop_T1_median": 0.00021329849200662918,
+      "p_stop_after_close_median": 1.094090808131452e-05,
+      "n_tail_median": 3.0,
+      "p_stop_final_median": 0.9999984502817083,
+      "js_slope_H": {
+        "median": -0.04024691424234206,
+        "share_negative": 0.6166666666666667
+      },
+      "js_slope_H_trim10": {
+        "median": -0.027015485279513862,
+        "share_negative": 0.5547619047619048
+      }
+    }
+  },
+  "provenance": {
+    "git_commit": "24bd3faa7dbcc4282d2aac8704aef2d1995c8a5e",
+    "decision": "D-042",
+    "created_at": "2026-12-03T21:55:59+01:00"
+  }
+}

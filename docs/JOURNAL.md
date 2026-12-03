@@ -195,3 +195,15 @@ automatically (broken on load). Chrome ratings started with the T = 0.7 dispatch
 agent per prompt in sequence. Operational change: TurboBlade's LLM gateway now listens on
 127.0.0.1:8770, so the app server runs on 127.0.0.1:8772 and the agents are told so; nothing else in
 the protocol changed.
+
+## 2026-12-03 — rescore complete; stopping analysis (milestone F)
+
+All three rescore jobs finished (T = 1.0 after the smoke-unit fix 20:02, T = 0.7 20:47, T = 0.5 21:47;
+420/420 each, none failed); per-app p99 |dH| median 0.050/0.049 bits for T = 0.7/0.5 (D-021 noise).
+"queue complete" at 21:47 — the Studio's GPU is idle for entropytrail. `stopping_analysis.py` also
+walked into the 20 smoke units of the T = 1.0 dir and refused to run; it now uses the prompt-set ids
+(commit 24bd3fa) and was run on a clean tree. Exploratory section "Stopping and entropy over position
+(D-042)" added to results/temperature-sweep/REPORT.md: premature stops essentially never happen
+(median 2·10⁻⁴ at T = 1.0, 2·10⁻⁹ at T = 0.5, no app > 0.1); after `</html>` the model emits a
+3-token tail and stops with P ≈ 1; lower T gives shorter, less variable apps; within-JS entropy falls in
+62–75 % of apps and the fall survives dropping the last 10 % of JS (not only closing boilerplate).
