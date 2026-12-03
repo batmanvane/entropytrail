@@ -4,10 +4,10 @@
 
 Refuses to run until docs/DECISIONS.md has D-036 (Robert's answers to the open readings
 R1-R3 of the frozen plan, plan 2 Part C): the confirmatory tests must not be computed
-before their reading is fixed. H3 runs when results/forks/importance-*.csv exist; H4/H5
-primary only when results/ratings-human.csv exists (WP7). Holm uses m = 5 throughout and
-the summary is flagged interim until all five p-values exist. Claude ratings (D-030) go
-into a separate exploratory file and never into Holm.
+before their reading is fixed. H3 runs when results/forks/importance-*.csv exist. H4/H5 use
+results/ratings-human.csv if it exists; since D-046 (human session closed without ratings)
+they otherwise use the Claude ratings (D-030 outcomes), labelled as a deviation. Holm uses
+m = 5 throughout and the summary is flagged interim until all five p-values exist.
 """
 
 import argparse
@@ -55,7 +55,8 @@ def _safe(fn, *a, **k):
 
 
 def build_summary(meas: pd.DataFrame, ens: pd.DataFrame, frames: dict, importance: pd.DataFrame | None,
-                  human: pd.DataFrame | None, ens_sensitivity: pd.DataFrame | None = None) -> dict:
+                  human: pd.DataFrame | None, ens_sensitivity: pd.DataFrame | None = None,
+                  claude: pd.DataFrame | None = None) -> dict:
     s: dict = {}
     trunc = set(zip(meas.loc[meas["finish_reason"] == "max_tokens", "prompt_id"],
                     meas.loc[meas["finish_reason"] == "max_tokens", "sample"]))
@@ -85,9 +86,22 @@ def build_summary(meas: pd.DataFrame, ens: pd.DataFrame, frames: dict, importanc
                    "sensitivity": _safe(rating_test, nt, "usefulness_mean", "late_js_surprise", "-")}
         s["H5"] = {"status": "done", **rating_test(d, "novelty_mean", "fork_surprise", "+"),
                    "sensitivity": _safe(rating_test, nt, "novelty_mean", "fork_surprise", "+")}
+    elif claude is not None and len(claude):
+        # D-046: the human rating session was closed without ratings; H4/H5 use the Claude ratings
+        # with the outcomes and app set fixed in D-030 (functionality, calibrated novelty; all grid
+        # apps rated in Chrome, auto-precheck excluded). Labelled as a deviation from the frozen plan.
+        c = claude[claude["rater"] != "auto-precheck"][["prompt_id", "sample", "functionality",
+                                                        "novelty_calibrated"]]
+        d = meas.merge(c, on=["prompt_id", "sample"])
+        nt = d[d["finish_reason"] != "max_tokens"]
+        src = {"outcome_source": "Claude ratings (D-030 protocol), not human ratings - deviation D-046"}
+        s["H4"] = {"status": "done", **rating_test(d, "functionality", "late_js_surprise", "-", None), **src,
+                   "sensitivity": _safe(rating_test, nt, "functionality", "late_js_surprise", "-", None)}
+        s["H5"] = {"status": "done", **rating_test(d, "novelty_calibrated", "fork_surprise", "+", None), **src,
+                   "sensitivity": _safe(rating_test, nt, "novelty_calibrated", "fork_surprise", "+", None)}
     else:
-        s["H4"] = {"status": "waiting for human ratings (WP7)"}
-        s["H5"] = {"status": "waiting for human ratings (WP7)"}
+        s["H4"] = {"status": "waiting for ratings"}
+        s["H5"] = {"status": "waiting for ratings"}
 
     pv = {h: s[h]["p_primary"] for h in ("H1", "H2", "H3", "H4", "H5") if s[h]["status"] == "done"}
     s["holm"] = holm(pv)
@@ -151,7 +165,11 @@ def main():
     human = pd.read_csv(human_f, dtype={"sample": int}) if human_f.exists() else None
     inputs += imp_files + ([human_f] if human is not None else [])
 
-    summary = build_summary(meas, ens, frames, importance, human, _ens_without_truncated(a.root, meas))
+    claude_f = res / "ratings-claude.csv"
+    claude = pd.read_csv(claude_f, dtype={"sample": int}) if claude_f.exists() else None
+    if human is None and claude is not None:
+        inputs.append(claude_f)
+    summary = build_summary(meas, ens, frames, importance, human, _ens_without_truncated(a.root, meas), claude)
     summary["secondary"] = secondary(meas, outcomes)
     commit = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
     dirty = bool(subprocess.run(["git", "status", "--porcelain"], cwd=ROOT, capture_output=True, text=True).stdout)
@@ -159,7 +177,7 @@ def main():
         "git_commit": commit, "git_dirty": dirty,
         "inputs": {str(p.relative_to(ROOT)): _sha(p) for p in inputs},
         "packages": {k: md.version(k) for k in ("numpy", "pandas", "scipy", "statsmodels", "diptest")},
-        "decisions": ["D-028", "D-029", "D-034", "D-035", "D-036"],
+        "decisions": ["D-028", "D-029", "D-034", "D-035", "D-036", "D-038", "D-046"],
         "created_at": datetime.now().astimezone().isoformat(timespec="seconds"),
     }
     OUT.mkdir(parents=True, exist_ok=True)

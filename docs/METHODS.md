@@ -142,3 +142,7 @@ Approved by Robert on 2026-11-23 (D-037), before any app of a sweep condition ex
 ## Amendment 2026-11-24 (D-038): data of the primary H3 test
 
 Before any data of the new design existed: the primary H3 test (model, criterion, Holm slot and the D-036 readings unchanged) uses the redesigned fork data — all sites of `results/forks/plan-pilot-s6.json` and `results/forks/plan-main.json`, fork importance with **six** same-token re-samples per site (noise floor = mean distance over the 15 pairs). The pilot result with two re-samples (not supported; LRT p 0.16, ρ −0.14) is kept and reported as the pilot.
+
+## Amendment D-046 (2026-12-04): H4/H5 without human ratings
+
+The human rating session (D-043/D-044) was closed without ratings. H4 and H5 are tested on the Claude ratings (D-030): H4 outcome = Claude functionality, H5 outcome = Claude calibrated novelty, on all T = 1.0 grid apps rated in Chrome (auto-precheck excluded), same predictors, model, direction, one-sided test and Holm slot as above, no ≥ 3-ratings rule (one rating per app). This is a labelled deviation: the outcomes are model judgements, and the exploratory versions of these tests had been seen before the change (see DECISIONS.md D-046). The human–Claude agreement analysis of D-043 is dropped.
