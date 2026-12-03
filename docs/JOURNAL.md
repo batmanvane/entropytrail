@@ -207,3 +207,15 @@ walked into the 20 smoke units of the T = 1.0 dir and refused to run; it now use
 (median 2·10⁻⁴ at T = 1.0, 2·10⁻⁹ at T = 0.5, no app > 0.1); after `</html>` the model emits a
 3-token tail and stops with P ≈ 1; lower T gives shorter, less variable apps; within-JS entropy falls in
 62–75 % of apps and the fall survives dropping the last 10 % of JS (not only closing boilerplate).
+
+## 2026-12-03/04 — T = 0.5 ratings and comparison (milestone D)
+
+21 sonnet rating agents (Claude in Chrome, T = 0.7 dispatch text, server on 127.0.0.1:8772 because
+TurboBlade's gateway now holds 8770) rated all 420 T = 0.5 apps (5 auto-rated by the pre-check), then
+21 calibration agents added calibrated novelty to all 420. Notes: one tab froze (closed); tool-tight-02's
+rater did not read the console (console_errors from source); tool-tight-03's rater judged ui mostly from
+source. `collect_ratings`, then `compare_temperatures.py` (T = 0.7 and 0.5 vs 1.0) and `analyze.py --root
+…t0p5` on clean trees. T = 0.5 vs 1.0, own Holm family: C1 renders 94.0 % vs 68.6 % (p 2·10⁻³²), C2 spread
+0.109 vs 0.159 (p 1·10⁻⁵), C3 calibrated novelty 1.72 vs 1.83 (p 0.031) — all three supported (at
+T = 0.7, C3 was not). H1 and H2 hold at T = 0.5. Secondary surprise links weaken. Exploratory P(works and
+new): 0.2 % / 1.0 % / 0.7 % at T = 1.0 / 0.7 / 0.5. REPORT.md extended.

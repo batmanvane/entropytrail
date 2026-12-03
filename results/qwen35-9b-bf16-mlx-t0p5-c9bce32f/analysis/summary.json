@@ -1,0 +1,124 @@
+{
+  "H1": {
+    "status": "done",
+    "n": 420,
+    "share_rejecting": 0.9428571428571428,
+    "support_frozen": true,
+    "p_primary": 6.936064722398091e-17,
+    "share_rejecting_code_only": 0.919047619047619,
+    "dip_p_method": "diptest.diptest table interpolation",
+    "sensitivity": {
+      "n": 419,
+      "share_rejecting": 0.9427207637231504,
+      "support_frozen": true,
+      "p_primary": 8.181002321608507e-17,
+      "share_rejecting_code_only": 0.918854415274463,
+      "dip_p_method": "diptest.diptest table interpolation"
+    }
+  },
+  "H2": {
+    "status": "done",
+    "n": 21,
+    "estimate": 0.07307877777777774,
+    "ci": [
+      0.041517771358856044,
+      0.10463978419669945
+    ],
+    "p_two_sided": 0.00015743572227362932,
+    "p_primary": 7.871786113681466e-05,
+    "model": "OLS ensemble_spread ~ loose + C(domain)",
+    "secondary_relpos": {
+      "n": 418,
+      "estimate": -0.046689551428812835,
+      "p_two_sided": 0.2544744932933367,
+      "p_one_sided_earlier": 0.12723724664666836,
+      "model": "MixedLM median_relpos_top10_forks ~ loose + C(domain) + (1|prompt)"
+    },
+    "sensitivity": {
+      "n": 21,
+      "estimate": 0.07311339835030299,
+      "ci": [
+        0.04152538266801555,
+        0.10470141403259042
+      ],
+      "p_two_sided": 0.00015803484516701573,
+      "p_primary": 7.901742258350787e-05,
+      "model": "OLS ensemble_spread ~ loose + C(domain)",
+      "secondary_relpos": {
+        "n": 417,
+        "estimate": -0.04468691455257935,
+        "p_two_sided": 0.2802409331638889,
+        "p_one_sided_earlier": 0.14012046658194444,
+        "model": "MixedLM median_relpos_top10_forks ~ loose + C(domain) + (1|prompt)"
+      }
+    }
+  },
+  "H3": {
+    "status": "waiting for fork experiments (WP5)"
+  },
+  "H4": {
+    "status": "waiting for human ratings (WP7)"
+  },
+  "H5": {
+    "status": "waiting for human ratings (WP7)"
+  },
+  "holm": {
+    "H1": {
+      "p": 6.936064722398091e-17,
+      "p_holm": 3.4680323611990455e-16,
+      "reject": true
+    },
+    "H2": {
+      "p": 7.871786113681466e-05,
+      "p_holm": 0.00031487144454725864,
+      "reject": true
+    }
+  },
+  "interim": true,
+  "secondary": {
+    "H4_renders": {
+      "n": 420,
+      "estimate": -392.3129039736426,
+      "p_two_sided": 0.0841355477211107,
+      "p_one_sided": 0.04206777386055535,
+      "model": "Logit renders ~ late_js_surprise + loose + C(domain), cluster-robust SE by prompt"
+    },
+    "H5_rarity_outcome": {
+      "n": 418,
+      "n_prompts": 21,
+      "estimate": 0.00906310445544424,
+      "ci": [
+        -0.0046656972529848,
+        0.02279190616387328
+      ],
+      "p_two_sided": 0.19570847506725064,
+      "p_primary": 0.09785423753362532,
+      "sign": "+",
+      "model": "MixedLM ensemble_rarity ~ fork_surprise + loose + C(domain) + (1|prompt)"
+    }
+  },
+  "provenance": {
+    "git_commit": "1f23892f9c1835e87710078cc06170f356b7afeb",
+    "git_dirty": false,
+    "inputs": {
+      "results/qwen35-9b-bf16-mlx-t0p5-c9bce32f/app-measures.csv": "93798b5526bfe16b1bfd9a599375c593ca4cc2007b7e80c39e1a2761b8b08ee3",
+      "results/qwen35-9b-bf16-mlx-t0p5-c9bce32f/ensemble.csv": "f1a6366f6531dc53387bd9b6f3b9921a568028365d4c20375890e4a8861a06b2",
+      "results/qwen35-9b-bf16-mlx-t0p5-c9bce32f/outcomes.csv": "d3cd06ce420292219057538fe2f601e65433568ae09ef881f3939b5760aa89df"
+    },
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "scipy": "1.18.1",
+      "statsmodels": "0.15.0",
+      "diptest": "0.12.0"
+    },
+    "decisions": [
+      "D-028",
+      "D-029",
+      "D-034",
+      "D-035",
+      "D-036"
+    ],
+    "created_at": "2026-12-03T22:24:15+01:00"
+  }
+}

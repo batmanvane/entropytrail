@@ -1,4 +1,4 @@
-# Temperature sweep: T = 0.7 vs T = 1.0
+# Temperature sweep: T = 0.7 and T = 0.5 vs T = 1.0
 
 Frozen comparison plan: `docs/METHODS.md`, section "Temperature sweep comparison (frozen 2026-11-23)", D-037. Numbers from `summary.json` (this folder, `scripts/compare_temperatures.py`); per-temperature H-tests in `results/analysis/` (T = 1.0) and `results/qwen35-9b-bf16-mlx-t0p7-a31fc218/analysis/` (T = 0.7).
 
@@ -30,6 +30,45 @@ Lowering the temperature from 1.0 to 0.7 makes far more apps run and makes the 2
 Per-temperature H-tests (T = 0.7, secondary): H1 holds (96.4 % of apps reject unimodality vs 97.1 %); H2 holds (loose prompts +0.074 screen spread, CI 0.042 – 0.107, vs +0.098 at T = 1.0); late JS surprise lowers the odds of rendering (p one-sided 0.003); with Claude ratings (exploratory) late JS surprise lowers functionality (p 0.016) and fork surprise raises calibrated novelty (p 0.004), as at T = 1.0.
 
 Rating-process notes: first-pass raters at T = 0.7 wrote each file right after the test (from the 4th prompt on) and game raters were told how to hold keys via dispatched events; calibration depth matched T = 1.0 (about 1–2 minutes per prompt, mostly start screen plus source).
+
+## T = 0.5 vs T = 1.0 (added 2026-12-03, Robert's decision D-040)
+
+Same frozen plan, its own Holm family (m = 3, one-sided). Data: `qwen35-9b-bf16-mlx-t0p5-c9bce32f`, 420 apps; Claude ratings with the T = 0.7 dispatch text (protocol field v1.2, calibration v1.3). H-tests for T = 0.5 in `results/qwen35-9b-bf16-mlx-t0p5-c9bce32f/analysis/`.
+
+| | Effect of T = 0.5 | 95 % CI | p (one-sided) | p Holm | Result |
+|---|---|---|---|---|---|
+| C1 apps that render | +2.09 log-odds (94.0 % vs 68.6 %) | 1.74 – 2.43 | 2·10⁻³² | 5·10⁻³² | supported |
+| C2 ensemble screen spread | −0.050 (0.109 vs 0.159) | −0.070 – −0.031 | 1·10⁻⁵ | 2·10⁻⁵ | supported |
+| C3 calibrated novelty (Claude) | −0.11 (1.72 vs 1.83) | −0.22 – 0.01 | 0.031 | 0.031 | supported |
+
+At T = 0.5 all three hold: more apps run, the apps of a prompt look even more alike, and now Claude's calibrated novelty also drops (small: a tenth of a scale point; same caveat as above — each temperature is calibrated on its own scale, so the drop is, if anything, understated).
+
+| measure (mean) | T = 1.0 | T = 0.7 | T = 0.5 |
+|---|---|---|---|
+| app tokens | 4,390 | 3,721 | 3,519 |
+| fork share (H ≥ 2 bits) | 0.023 | 0.011 | 0.010 |
+| late JS surprise | 0.014 | 0.002 | 0.0002 |
+| fork surprise | 2.74 | 1.95 | 1.65 |
+| path action per token | 0.335 | 0.137 | 0.102 |
+| Claude functionality (1–5) | 2.14 | 2.75 | 2.94 |
+| Claude ui / ux | 3.07 / 1.97 | 3.26 / 2.45 | 3.30 / 2.63 |
+| checklist share (tight prompts) | 0.71 | 0.83 | 0.86 |
+
+Per-temperature H-tests (T = 0.5, secondary): H1 holds (94.3 % of apps reject unimodality; code only 91.9 %); H2 holds (loose prompts +0.073 screen spread, CI 0.042 – 0.105). The secondary links weaken as the tails thin out: late JS surprise → fewer renders p one-sided 0.042; fork surprise → ensemble rarity p 0.098; with Claude ratings (exploratory) late JS surprise → functionality p 0.043, fork surprise → calibrated novelty p 0.45 (at T = 1.0 and 0.7 this was significant).
+
+**Exploratory: "works and new" (not pre-registered).** P(F) = share with Claude functionality ≥ 4, P(N) = calibrated novelty ≥ 4, P(G) = both; per-prompt means, 95 % bootstrap over the 21 prompts.
+
+| | T = 1.0 | T = 0.7 | T = 0.5 |
+|---|---|---|---|
+| P(F) | 0.155 (0.076 – 0.245) | 0.300 (0.214 – 0.388) | 0.367 (0.250 – 0.488) |
+| P(N) | 0.057 | 0.062 | 0.040 |
+| P(G) | 0.002 (1 app) | 0.010 (4 apps) | 0.007 (3 apps) |
+| P(F)·P(N) (independence) | 0.009 | 0.019 | 0.015 |
+| Spearman ρ(functionality, novelty) | −0.25 | −0.15 | −0.20 |
+
+Working and novel apps are rare at every temperature and rarer than independence predicts (function and novelty trade off). Lower T keeps raising P(F) but P(N) falls at 0.5, so P(G) does not keep growing; with 1–4 hits per temperature the counts cannot locate an optimum.
+
+Rating-process notes (T = 0.5): app server on 127.0.0.1:8772 (8770 now belongs to another service); one rater (tool-tight-02) did not read the console, so console_errors there is from source reading; one rater (tool-tight-03) judged ui from source with few screenshots; calibration depth as before (mostly start screen plus source).
 
 ## Stopping and entropy over position (D-042) — exploratory
 
