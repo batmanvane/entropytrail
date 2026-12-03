@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entropy Trail – App</title>
+<meta name="description" content="One app written by Qwen3.5-9B, with every token coloured by the model's uncertainty.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><nav>
+  <a class="brand" href="./">Entropy Trail</a>
+  <a href="./">About</a>
+  <a class="on" href="apps.html">Apps</a>
+  <a href="findings.html">Findings</a>
+  <a href="https://github.com/batmanvane/entropytrail">Code &amp; data</a>
+</nav></header>
+<main>
+  <p class="small"><a href="apps.html">← all apps</a></p>
+  <h1 id="title">App</h1>
+  <p id="prompt" class="lead"></p>
+  <div id="facts" class="stats"></div>
+  <div class="appview">
+    <section>
+      <h3>Try it</h3>
+      <iframe id="frame" class="frame" sandbox="allow-scripts" title="app"></iframe>
+      <p class="small muted">Runs in a sandbox. Click into the frame before using the keyboard.</p>
+    </section>
+    <section>
+      <h3>What the model wrote, coloured by entropy</h3>
+      <div class="legend"><span>H = 0</span><span class="ramp"></span><span>≥ 4 bits</span>
+        <span class="fk"></span><span>fork (H ≥ 2 bits)</span>
+        <label style="margin-left:auto">colour by <select id="mode"><option value="h">entropy H</option><option value="s">surprise S of the drawn token</option></select></label></div>
+      <div id="code" class="code" aria-label="model output"></div>
+      <p class="small muted">Hover a token for its values. H says how open the position was; S how unexpected the token that was actually drawn was.</p>
+    </section>
+  </div>
+</main>
+<div id="tip"></div>
+<script>
+const $ = (s) => document.querySelector(s);
+const id = new URLSearchParams(location.search).get("id") || "a001";
+const esc = (s) => String(s).replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]);
+let TOK = null;
+function paint() {
+  const by = $("#mode").value;
+  const v = TOK[by];
+  $("#code").innerHTML = TOK.t.map((t, i) => {
+    const a = Math.min(v[i] / 4, 1) * 0.85;
+    const f = TOK.h[i] >= 2 ? ' class="f"' : "";
+    return `<span${f} data-i="${i}" style="background:rgba(var(--heat),${a.toFixed(3)})">${esc(t)}</span>`;
+  }).join("");
+}
+Promise.all([fetch("data/apps.json").then((r) => r.json()), fetch(`data/${id}.json`).then((r) => r.json())])
+  .then(([apps, tok]) => {
+    const a = apps.find((x) => x.id === id);
+    if (!a) { $("#title").textContent = "Unknown app"; return; }
+    TOK = tok;
+    document.title = `Entropy Trail – ${a.id}`;
+    $("#title").textContent = a.what || `${a.prompt_id} / ${String(a.sample).padStart(3, "0")}`;
+    $("#prompt").textContent = `Brief: “${a.prompt}”`;
+    const forks = tok.h.filter((h) => h >= 2).length;
+    const fact = (b, l) => `<div class="stat"><b>${b}</b>${l}</div>`;
+    $("#facts").innerHTML =
+      fact(a.n_tokens.toLocaleString("en"), "tokens") +
+      fact(a.mean_H.toFixed(2), "mean entropy (bits)") +
+      fact(forks, "forks, H ≥ 2 bits") +
+      fact(a.renders ? "yes" : "no", "renders in a browser") +
+      fact(`${a.functionality ?? "–"} / ${a.novelty ?? "–"}`, "Claude: works / new (1–5)");
+    $("#frame").src = `apps/${a.id}.html`;
+    paint();
+  });
+$("#mode").addEventListener("change", paint);
+const tip = $("#tip");
+$("#code").addEventListener("mousemove", (e) => {
+  const i = e.target.dataset && e.target.dataset.i;
+  if (i === undefined || !TOK) { tip.style.display = "none"; return; }
+  tip.textContent = `H ${TOK.h[i].toFixed(2)} bits · S ${TOK.s[i].toFixed(2)} bits`;
+  tip.style.left = `${e.clientX + 12}px`; tip.style.top = `${e.clientY + 12}px`; tip.style.display = "block";
+});
+$("#code").addEventListener("mouseleave", () => { tip.style.display = "none"; });
+</script>
+</body>
+</html>
