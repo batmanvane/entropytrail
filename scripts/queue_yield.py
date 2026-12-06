@@ -141,6 +141,7 @@ class Watchdog:
         self.last_busy = 0.0
         self.paused = False
         self.hard_stopped = False
+        self.restart_after = False
         self.last_hard = 0.0
 
     def step(self, now: float) -> None:
@@ -162,15 +163,20 @@ class Watchdog:
         if hard:
             self.last_hard = now
             if not self.hard_stopped and (queue_loaded() or et):
+                # restart later only if a job was actually running (a finished queue stays finished)
+                self.restart_after = bool(et)
                 self.resume(None)
                 subprocess.run(["/bin/zsh", str(WINDOW), "stop"], capture_output=True)
                 self.hard_stopped = True
                 log("large model needs the memory -> queue stopped")
             return
         if self.hard_stopped and now - self.last_hard >= HARD_CLEAR_S:
-            subprocess.run(["/bin/zsh", str(WINDOW), "start", "--force"], capture_output=True)
             self.hard_stopped = False
-            log("large model gone -> queue restarted")
+            if self.restart_after:
+                subprocess.run(["/bin/zsh", str(WINDOW), "start", "--force"], capture_output=True)
+                log("large model gone -> queue restarted")
+            else:
+                log("large model gone -> queue was idle, not restarted")
             return
 
         if busy and not self.paused:
