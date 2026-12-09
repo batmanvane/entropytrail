@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entropy Trail – Apps</title>
+<meta name="description" content="108 apps written by Qwen3.5-9B, with the entropy of every token.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><nav>
+  <a class="brand" href="./">Entropy Trail</a>
+  <a href="./">About</a>
+  <a class="on" href="apps.html">Apps</a>
+  <a href="findings.html">Findings</a>
+  <a href="https://github.com/batmanvane/entropytrail">Code &amp; data</a>
+</nav></header>
+<main>
+  <h1>Apps</h1>
+  <p class="lead">108 apps from the main grid (T = 1.0): a sample of 5 per prompt plus 3 reference apps.
+  Open one to try it and to see where the model was uncertain while writing it.</p>
+  <div class="filters">
+    <label>Domain <select id="f-domain"><option value="">all</option><option>education</option><option>game</option><option>tool</option><option>free</option></select></label>
+    <label>Brief <select id="f-open"><option value="">all</option><option value="tight">tight</option><option value="loose">loose</option><option value="open">free</option></select></label>
+    <label>Runs <select id="f-renders"><option value="">all</option><option value="1">renders</option><option value="0">does not render</option></select></label>
+    <label>Sort <select id="f-sort">
+      <option value="id">id</option><option value="mean_H">mean entropy</option><option value="fork_share">fork share</option>
+      <option value="functionality">Claude functionality</option><option value="novelty">Claude novelty</option></select></label>
+    <span id="count" class="muted small"></span>
+  </div>
+  <div id="grid" class="grid"></div>
+</main>
+<footer><div>Apps are shown as the model wrote them; many have bugs. They run in a sandboxed frame without access to this site.</div></footer>
+<script>
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+let APPS = [];
+function render() {
+  const d = $("#f-domain").value, o = $("#f-open").value, r = $("#f-renders").value, k = $("#f-sort").value;
+  let list = APPS.filter((a) => (!d || a.domain === d) && (!o || a.openness === o) &&
+                               (!r || String(+a.renders) === r));
+  if (k !== "id") list = [...list].sort((a, b) => (b[k] ?? -1) - (a[k] ?? -1));
+  $("#count").textContent = `${list.length} apps`;
+  $("#grid").innerHTML = list.map((a) => `
+    <a class="card" href="app.html?id=${a.id}">
+      <div class="row"><span class="tag">${a.id}</span><span class="tag">${a.domain} · ${a.openness === "open" ? "free" : a.openness}</span>
+        <span class="tag ${a.renders ? "ok" : "bad"}">${a.renders ? "renders" : "does not render"}</span></div>
+      <div class="what">${esc(a.what || a.prompt_id + " / " + String(a.sample).padStart(3, "0"))}</div>
+      <div class="prompt">${esc(a.prompt)}</div>
+      <div class="row small muted">mean H ${a.mean_H.toFixed(2)} bits · forks ${a.fork_share.toFixed(1)} % ·
+        Claude: works ${a.functionality ?? "–"}/5, new ${a.novelty ?? "–"}/5</div>
+    </a>`).join("");
+}
+fetch("data/apps.json").then((r) => r.json()).then((d) => {
+  APPS = d;
+  for (const id of ["#f-domain", "#f-open", "#f-renders", "#f-sort"]) $(id).addEventListener("change", render);
+  render();
+});
+</script>
+</body>
+</html>

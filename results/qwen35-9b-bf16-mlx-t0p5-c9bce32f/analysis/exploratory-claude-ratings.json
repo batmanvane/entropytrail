@@ -1,0 +1,29 @@
+{
+  "label": "exploratory - Claude ratings, not human ratings; not part of the Holm family",
+  "H4_functionality": {
+    "n": 415,
+    "n_prompts": 21,
+    "estimate": -115.11881763685086,
+    "ci": [
+      -246.92210071417935,
+      16.68446544047761
+    ],
+    "p_two_sided": 0.08692251594491075,
+    "p_primary": 0.043461257972455376,
+    "sign": "-",
+    "model": "MixedLM functionality ~ late_js_surprise + loose + C(domain) + (1|prompt)"
+  },
+  "H5_novelty_calibrated": {
+    "n": 413,
+    "n_prompts": 21,
+    "estimate": 0.017678070028130183,
+    "ci": [
+      -0.2879449249211604,
+      0.32330106497742084
+    ],
+    "p_two_sided": 0.9097374780341609,
+    "p_primary": 0.45486873901708047,
+    "sign": "+",
+    "model": "MixedLM novelty_calibrated ~ fork_surprise + loose + C(domain) + (1|prompt)"
+  }
+}

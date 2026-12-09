@@ -368,3 +368,37 @@ Format: `## D-NNN · YYYY-MM-DD · title` with Decision / Reason / Alternatives.
 **Reason:** the notes ask whether entropy falls because of lock-in or because of boilerplate, when the model considers an app finished, and whether token entropy reflects differences in meaning; both additions answer this from existing data without new sampling.
 
 **Billing:** the cluster agents run inside Claude Code on Robert's subscription, not the API.
+
+## D-043 · 2026-11-26 · Human ratings from one rating session; human–Claude agreement
+
+**Decision (Robert, 2026-11-26, option "C"):** the human ratings for H4/H5 come from one blind rating session with students instead of a public Reddit rating phase (replaces D-014 for the rater source). Unchanged from the frozen plan (METHODS.md): the rating sample of 5 apps per prompt (≈ 100 apps, D4), the questions (usefulness 1–5, novelty "seen something like this before" → "new to me" 1–5, works yes / partly / no; spec §5.6), the ≥ 3 ratings per app rule with stratified reduction, the H4/H5 models and the Holm family. Added before any human rating exists: a frozen human–Claude agreement analysis (METHODS.md, "Human ratings and agreement with Claude").
+
+**Sample:** drawn now with `scripts/draw_rating_sample.py` (seed 43, uniform within each prompt of the T = 1.0 grid, rendering or not): `results/rating-sample.csv`, 105 apps. Check: 72 % render (all 420: 69 %), Claude functionality mean 2.11 (all: 2.14).
+
+**Session conditions:** voluntary and anonymous (no names, e-mail or IP stored; a random rater id per browser), not graded; apps in a sandboxed iframe, order randomised per rater, no model or entropy information; each rater rates a share of the sample so that every app reaches ≥ 3 ratings. The public app gallery and any findings that could bias raters stay offline until the session has taken place.
+
+**Reason:** the Claude ratings (D-030) cover all apps but their agreement with human judgment is unknown, and they cannot become the primary outcome after their results were seen. A public Reddit phase is costly (website, backend, recruitment) with an uncertain number of raters; one supervised session reaches the planned sample with known effort and additionally measures how far the Claude ratings can stand in for human ones.
+
+**Alternatives:** keep the Reddit phase (A); drop human ratings and report H4/H5 as not tested as planned (B).
+
+## D-044 · 2026-11-26 · Anchor apps and rater-adjusted analysis of the human ratings
+
+**Decision (Robert, 2026-11-26, after rating a few apps himself: "everybody has a different scale"):** before any rating of the session exists, three changes to the human ratings of D-043.
+
+1. **Anchor apps.** Every rater first rates the same three apps (warm-up, "no right answers"), in random order, then the sample apps. They are T = 1.0 grid apps outside the rating sample, fixed by an automatic rule (no Claude ratings involved, so the human scale is not pulled toward Claude's): k1 = `free-02/002` (does not render, emptiest load screenshot), k2 = `tool-tight-01/010` (renders without any page or console error, fewest characters), k3 = `free-03/018` (renders without error, highest screenshot entropy). List: `results/rating-anchors.csv`. No expected scores are shown.
+2. **Verbal scale points** on the page for 1, 3 and 5 (usefulness: "I would not use it for anything" / "does the job in a basic way" / "I would actually use this"; novelty: "the standard version of this kind of app" / "some ideas I had not seen" / "new to me"), German and English.
+3. **Analysis:** the H4/H5 primary models are fitted per rating with crossed random intercepts for rater, app and prompt (METHODS.md, amendment D-044); the frozen per-app mean model becomes a sensitivity analysis.
+
+**Pilot ratings excluded:** Robert's two ratings (rater id `r-1d0e1b61-fba9-49d4-92a3-66e1a478e616`, 2026-11-26 11:58–11:59, apps a027 and a086) were made before this change by someone who knows the hypotheses; they stay in the database (so his browser does not get those apps again) and are excluded from every analysis.
+
+**Reason:** raters use the 1–5 scales differently (strict vs generous, narrow vs wide). With open-ended rating and least-rated-first assignment, raters overlap only partly; common anchors make each rater's offset estimable, and the per-rating model removes it instead of letting it add noise to the app means. Numeric example scores were rejected because they would have to come from us or from Claude and would bias the human–Claude agreement upward.
+
+## D-046 · 2026-12-04 · Human rating session closed; H4/H5 on Claude ratings (deviation)
+
+**Decision (Robert, 2026-12-04: "mach mal die rating seite aus. wir machen es rein ai based rating"):** the human rating session of D-043/D-044 is closed without data: the Worker answers `/next` and `/rate` with 410 "closed" and the page on GitHub Pages shows a closed notice (commit f94dbdb). The only ratings in the database are Robert's two excluded pilot ratings; they were exported and archived outside the repository (`/Volumes/Data/entropytrail/_human-ratings/`). The Worker, the D1 database and the apps stay in place.
+
+**H4/H5 primary, labelled deviation from the frozen plan:** without human ratings, H4 and H5 are tested on the Claude ratings with the outcomes and app set already fixed for the exploratory Claude analysis in D-030 — H4: Claude functionality ~ late JS surprise (negative), H5: Claude calibrated novelty (per-prompt calibration pass, D-032) ~ fork surprise (positive); all T = 1.0 grid apps rated in Chrome (auto-precheck ratings excluded), model `outcome ~ predictor + loose + C(domain) + (1|prompt)`, one-sided, Holm slot and m = 5 unchanged. The human–Claude agreement check of D-043 cannot be done.
+
+**What this costs, stated in every report:** (1) the outcome is a model's judgement of another model's output, not a human's; the hypotheses speak of usefulness and novelty for people. (2) The exploratory versions of exactly these tests were already seen (REPORT, 2026-11-22: H4 p 2·10⁻⁶, H5 p 0.012) when this decision was taken, so H4/H5 are no longer blind confirmatory tests; they are reported as "pre-specified in D-030, promoted after the human session was dropped". (3) Functionality is not usefulness; the closest Claude outcome was taken instead of choosing among functionality, ui and ux after seeing results. (4) Calibrated novelty is relative to the 20 apps of a prompt (D-041 showed that this scale hides between-condition differences; within T = 1.0 it is the scale that was pre-specified).
+
+**Not changed:** H1–H3, all secondary tests, the temperature-sweep comparisons and every exploratory analysis.

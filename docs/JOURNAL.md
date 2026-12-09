@@ -128,3 +128,127 @@ Discussed with Robert how the attainable region of dynamic systems carries over:
 ## 2026-11-26 (README updated)
 
 README brought up to date: temperature sweep and six fork re-samples in the method, Claude ratings named as exploratory, new sections "Results so far (interim)" (H1–H3, H4/H5 status, T = 0.7 sweep) and "How to read it" (short version of docs/THEORY.md). Two new figures from the committed results via `scripts/make_readme_figures.py`: `temperature-sweep-v1.svg` (renders, functionality, per-prompt spread, novelty at T = 1.0 vs 0.7) and `entropy-vs-spread-v1.svg` (per prompt, mean ΣH of an app vs ensemble spread at T = 1.0: 300–4,600 bits per app, Spearman ρ 0.51 with spread, driven mostly by length, ρ 0.88).
+
+## 2026-11-26 (D-043: human rating session instead of Reddit)
+
+Robert chose option C: human ratings from one blind session with students, plus a frozen human–Claude agreement analysis (METHODS.md). Rating sample drawn before any human rating: `results/rating-sample.csv`, 105 apps (seed 43, 5 per prompt), representative (72 % render vs 69 %, Claude functionality 2.11 vs 2.14). Open: session date and size, rating page and backend; the public app gallery waits until after the session.
+
+## 2026-11-26 (D-043: rating site live)
+
+Rating page live at https://batmanvane.github.io/entropytrail/ (branch `gh-pages`, built from `site/` with `git subtree split --prefix site`). Backend: Cloudflare Worker `entropytrail-ratings` + D1 `entropytrail-ratings` (`worker/`); the 105 sample apps are served by the Worker (other origin than the page, so apps keep normal browser storage as in the Claude ratings). Visitors rate as many apps as they like; the next app is the least-rated one they have not rated (random among ties); one rating per app per browser; no IP or personal data. German/English interface, prompts in English. Tested locally and live in Chrome; test ratings deleted. Export: `scripts/export_ratings.py` (key in ~/.config/entropytrail/export_key). Ratings are not shown to raters; entropy information is withheld until after the session.
+
+## 2026-11-26 (D-044: anchor apps on the rating page)
+
+Robert rated two apps and found the scales hard to use consistently. Added before the session: three anchor apps rated first by everyone (k1 free-02/002 blank, k2 tool-tight-01/010 plain converter, k3 free-03/018 polished app; automatic rule, no Claude ratings), verbal scale points 1/3/5, and a per-rating analysis with rater, app and prompt random intercepts (METHODS amendment D-044). Robert's two ratings are kept as an excluded pilot. Size-based anchor rules were tried first and rejected after looking at the screenshots (the "broken" app looked fine on load, the largest error-free app showed an empty canvas). Worker and page redeployed; tested locally (anchors first, then sample apps); test ratings deleted.
+
+## 2026-12-02 — queue only at night
+
+Robert asked to run entropytrail only 23:00-06:00 and free the memory by day (the Studio is
+used for other model tests). New `scripts/queue-window.sh` with LaunchAgents
+`de.entropytrail.queue-start` (23:00) and `-stop` (06:00); during the day the queue agent is
+disabled. Stopped today at 17:36 with plan-main at 2227/2268 rollouts. No change to plans or
+conditions; the remaining jobs (plan-main rest, eval-forks, T = 0.5 grid and eval, rescore)
+continue in the nightly windows.
+
+Later the same day, at Robert's suggestion, the night window was replaced by a yield
+watchdog (`scripts/queue_yield.py`, LaunchAgent `de.entropytrail.queue-yield`): the queue runs
+around the clock, the running `et` job is frozen (SIGSTOP) while Ollama generates for the
+Studio's services (TurboBlade, WEM demo) and continues 60 s after Ollama is idle; a large
+model (MLX server or Ollama model >= 60 GB) stops the queue completely until 5 min after it is
+gone. GPU work cannot be prioritised on macOS, so freezing is the only way to give the
+services full speed. Seeds are fixed, so results are unaffected. First real yield 19:54-19:58.
+
+Correction the same evening: freezing the job with SIGSTOP is not safe for MLX — after one
+freeze the T = 0.7 grid skip check died with `[METAL] Command buffer execution failed: GPU
+Timeout Error` (no data lost; only the skip check ran). The watchdog now uses a cooperative
+pause (`src/entropytrail/pause.py`): while `~/.config/entropytrail/yield-pause` exists, a job
+waits after the current token (generation), unit (rescore) or batch (eval). Live check with the
+9B model: 400 tokens with and without a 20 s pause in the middle gave identical tokens and
+entropies; the pause is excluded from `seconds`/tokens_per_s.
+
+## 2026-12-03 — H3 on the redesigned fork data (milestone B)
+
+The queue finished plan-main (2268 rollouts, 2026-12-02 21:22) and eval-forks (22:58,
+3048 rollouts evaluated, none failed). `collect_forks.py` for plan-pilot-s6 (195 sites) and
+plan-main (252 sites), then `analyze.py` on a clean tree (D-038). H3 is **not supported**:
+LRT importance ~ H vs ~ H + rel_pos + section 4.9 on 4 df, p 0.30 (Holm 0.90); ρ(H, importance)
+= −0.10 (95 % CI −0.20 to 0.00). Importance is centred on zero (mean −0.002, SD 0.16; pilot SD
+0.36), alternative-vs-same 0.290 vs same-vs-same 0.291. The structure sits in the noise floor
+(0.40 early → 0.15 late; JS 0.22 vs text 0.48; tight 0.16 vs loose/open 0.38). Same reading as
+the pilot, now with a stable baseline. The exploratory code-only interim of 2026-12-02 (4-gram
+Jaccard, importance ≈ 0.006, LRT p 0.016) points to a tiny position/section effect outside the
+frozen outcome measure. REPORT.md updated. Queue continues with the T = 0.5 grid.
+
+## 2026-12-03 — rescore started (milestone C); T = 0.5 ratings started (milestone D)
+
+The queue finished the T = 0.5 grid (420/420, 11:51) and its eval (12:14, none failed) and reported
+"queue complete". The three rescore jobs (D-042) were appended and the queue restarted. The T = 1.0
+rescore wrote 420 rescore.json but exited 1: the 20 smoke-test units (`smoke-tool-01`, not in prompt
+set v1) raised a KeyError, so the job would have been retried forever. `et rescore` now only visits
+units of the prompt set (commit 8e5f0b6); no grid data affected. Forced vs recorded H: per-unit p99
+|dH| median 0.055 bits (max 0.079), max |dH| median 0.16 bits — the known bf16 chunked-prefill noise
+of D-021 (0.044 p99 at chunk 512; rescore uses chunk 256), not a fault. Stop probabilities from the
+rescore carry this noise level.
+
+T = 0.5 grid results collected (commit 53d03b9); pre-check: no syntax errors, 5 apps rated
+automatically (broken on load). Chrome ratings started with the T = 0.7 dispatch text, one sonnet
+agent per prompt in sequence. Operational change: TurboBlade's LLM gateway now listens on
+127.0.0.1:8770, so the app server runs on 127.0.0.1:8772 and the agents are told so; nothing else in
+the protocol changed.
+
+## 2026-12-03 — rescore complete; stopping analysis (milestone F)
+
+All three rescore jobs finished (T = 1.0 after the smoke-unit fix 20:02, T = 0.7 20:47, T = 0.5 21:47;
+420/420 each, none failed); per-app p99 |dH| median 0.050/0.049 bits for T = 0.7/0.5 (D-021 noise).
+"queue complete" at 21:47 — the Studio's GPU is idle for entropytrail. `stopping_analysis.py` also
+walked into the 20 smoke units of the T = 1.0 dir and refused to run; it now uses the prompt-set ids
+(commit 24bd3fa) and was run on a clean tree. Exploratory section "Stopping and entropy over position
+(D-042)" added to results/temperature-sweep/REPORT.md: premature stops essentially never happen
+(median 2·10⁻⁴ at T = 1.0, 2·10⁻⁹ at T = 0.5, no app > 0.1); after `</html>` the model emits a
+3-token tail and stops with P ≈ 1; lower T gives shorter, less variable apps; within-JS entropy falls in
+62–75 % of apps and the fall survives dropping the last 10 % of JS (not only closing boilerplate).
+
+## 2026-12-03/04 — T = 0.5 ratings and comparison (milestone D)
+
+21 sonnet rating agents (Claude in Chrome, T = 0.7 dispatch text, server on 127.0.0.1:8772 because
+TurboBlade's gateway now holds 8770) rated all 420 T = 0.5 apps (5 auto-rated by the pre-check), then
+21 calibration agents added calibrated novelty to all 420. Notes: one tab froze (closed); tool-tight-02's
+rater did not read the console (console_errors from source); tool-tight-03's rater judged ui mostly from
+source. `collect_ratings`, then `compare_temperatures.py` (T = 0.7 and 0.5 vs 1.0) and `analyze.py --root
+…t0p5` on clean trees. T = 0.5 vs 1.0, own Holm family: C1 renders 94.0 % vs 68.6 % (p 2·10⁻³²), C2 spread
+0.109 vs 0.159 (p 1·10⁻⁵), C3 calibrated novelty 1.72 vs 1.83 (p 0.031) — all three supported (at
+T = 0.7, C3 was not). H1 and H2 hold at T = 0.5. Secondary surprise links weaken. Exploratory P(works and
+new): 0.2 % / 1.0 % / 0.7 % at T = 1.0 / 0.7 / 0.5. REPORT.md extended.
+
+## 2026-12-04 — cross-temperature blind novelty (milestone E, part 1, D-041)
+
+`novelty_cross.py build`, blind server on 127.0.0.1:8771, one sonnet agent per prompt (60 pooled apps,
+every app opened in Chrome). The first edu-tight-01 agent skipped the Chrome survey (scripted source
+skim); its file was moved to `_novelty-cross/superseded/` and the prompt re-run. edu-tight-02 was stopped
+once by a model safeguard and re-run unchanged (Robert's choice); free-01 was resumed after the session
+process exited. All 21 score files cover 60 ids. `novelty_cross.py collect` on a clean tree: mean novelty
+on the common scale 2.16 / 1.59 / 1.40 at T = 1.0 / 0.7 / 0.5 (vs T = 1.0: −0.57, p 2·10⁻²⁴; −0.76,
+p 1·10⁻⁴²), lower in 20 of 21 prompts; novelty ≥ 4 in 14.3 % / 3.6 % / 1.9 %. The per-temperature
+calibration had hidden this (C3 at T = 0.7 not supported). Exploratory "works and new" with the common
+scale: 0.5 % / 0.2 % / 0 %. REPORT section added.
+
+## 2026-12-04 — semantic entropy over ideas (milestone E, part 2, D-042)
+
+One sonnet agent per prompt (no Chrome) grouped the 60 pooled idea lines of the D-041 pass into idea
+classes; all 21 cluster files cover 60 ids once. `semantic_entropy.py collect` on a clean tree: H_sem
+2.50 / 1.93 / 1.56 bits at T = 1.0 / 0.7 / 0.5 (idea classes per 20 apps 9.1 / 6.7 / 5.2; largest class
+41 / 53 / 60 %); paired by prompt −0.57 bits (18 of 21 lower, Wilcoxon p 4·10⁻⁶) and −0.94 bits (19 of 21,
+p 2·10⁻⁶). Tight prompts nearly collapse to one idea at T = 0.5 (0.44 bits). Class granularity varies by
+agent (1 to 37 classes per pool). REPORT section added. Milestone E complete; all queued milestones done.
+
+## 2026-12-04 — human rating session closed; H4/H5 on Claude ratings (D-046)
+
+Robert decided to close the human rating site and to rely on model ratings only. The Worker now
+answers `/next` and `/rate` with 410 "closed" (deployed with wrangler) and GitHub Pages shows a
+closed notice (gh-pages pushed from `site/`). The database held only Robert's two pilot ratings;
+exported and archived under /Volumes/Data/entropytrail/_human-ratings/. `analyze.py` now tests H4/H5
+on the Claude ratings with the D-030 outcomes (functionality, calibrated novelty) when no human ratings
+exist; DECISIONS D-046 and a METHODS amendment state the deviation and its costs. Run on a clean tree
+(commit 4dac1b4): all five hypotheses tested, Holm m = 5: H1 supported (Holm 4·10⁻²⁵), H2 supported
+(8·10⁻⁵), H3 not supported (0.30), H4 supported (7·10⁻⁶; −0.31 functionality points per SD of late JS
+surprise), H5 supported (0.024; +0.11 novelty points per SD of fork surprise). REPORT updated.

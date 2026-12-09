@@ -79,6 +79,32 @@ Thresholds (2 bits, 4 bits, last third) are fixed here so they cannot be tuned a
 - Changes after freezing get a dated entry in DECISIONS.md with the reason, and the original stays visible in git.
 - Ratings: apps shown in random order, blind (spec §9); the rating sample is stratified by prompt (≈ 5 apps per prompt → ≈ 100 apps, D4). If fewer than 3 ratings per app are reached, the sample is reduced stratified by prompt rather than relaxing the ≥ 3 rule; the reduction is logged in DECISIONS.md.
 
+## Human ratings and agreement with Claude (frozen 2026-11-26, D-043)
+
+Added before any human rating exists. Raters: one blind session with students instead of a public phase; everything else in H4/H5 and the rules above is unchanged. Sample: `results/rating-sample.csv` (105 apps, seed 43, 5 per prompt, T = 1.0).
+
+**Primary (unchanged):** H4 and H5 exactly as above, on the sample apps with ≥ 3 human ratings.
+
+**Secondary – agreement (not in the Holm family):** per sample app, the human mean is compared with the Claude rating of the same app (`results/ratings-claude.csv`):
+
+| human (mean per app) | Claude | statistic |
+|---|---|---|
+| usefulness | functionality | Spearman ρ, 95 % CI by bootstrap over prompts (resample prompts, 2,000 draws, seed 43) |
+| novelty | novelty_calibrated | same |
+| works (yes = 1, partly = 0.5, no = 0) | functionality | same |
+
+Human inter-rater reliability per question: ICC(1,k) with k = mean number of ratings per app (one-way random effects; apps with ≥ 3 ratings). **Reading:** the Claude rating counts as an adequate stand-in for a question if ρ ≥ 0.5; it is reported together with the human ICC as the ceiling. If adequate, the exploratory Claude-based H4/H5 analyses on all 420 apps (and the temperature sweep's Claude outcomes) are reported as backed by this agreement; they stay exploratory.
+
+**Also reported:** H4/H5 models fitted with the Claude ratings restricted to the sample apps, side by side with the human result (exploratory).
+
+### Amendment D-044 (2026-11-26, before any session rating): rater adjustment
+
+- **Data:** all ratings except the pilot rater (`r-1d0e1b61-fba9-49d4-92a3-66e1a478e616`, D-044). Anchor apps k1–k3 (`results/rating-anchors.csv`) are rated by everyone first.
+- **H4/H5 primary (replaces the per-app mean model):** linear mixed model per rating, `rating ~ predictor + domain + openness + (1 | prompt) + (1 | app) + (1 | rater)` (statsmodels MixedLM, crossed random intercepts as variance components), fitted on the ratings of the sample apps **and** the anchor apps (the anchors are T = 1.0 grid apps with their own landscape measures; they link the raters). Predictor, direction, one-sided test and Holm slot unchanged. The ≥ 3 ratings rule applies to the sample apps.
+- **Sensitivity:** (a) the frozen per-app mean model (sample apps with ≥ 3 ratings); (b) the per-rating model without anchor ratings.
+- **Agreement with Claude:** the human value per app is the rater-adjusted app score, i.e. the app's random intercept plus the intercept from `rating ~ 1 + (1 | app) + (1 | rater)` fitted on sample and anchor ratings; the plain mean per app is reported alongside. Statistics and the ρ ≥ 0.5 reading unchanged. Anchor apps are excluded from the agreement correlation.
+- **Reliability:** ICC as before, plus the rater variance share from the per-rating model.
+
 ## Implementation notes (WP6, 2026-11-22)
 
 Code: `src/entropytrail/analysis/measures.py`; table: `results/app-measures.csv` (one row per app).
@@ -116,3 +142,7 @@ Approved by Robert on 2026-11-23 (D-037), before any app of a sweep condition ex
 ## Amendment 2026-11-24 (D-038): data of the primary H3 test
 
 Before any data of the new design existed: the primary H3 test (model, criterion, Holm slot and the D-036 readings unchanged) uses the redesigned fork data — all sites of `results/forks/plan-pilot-s6.json` and `results/forks/plan-main.json`, fork importance with **six** same-token re-samples per site (noise floor = mean distance over the 15 pairs). The pilot result with two re-samples (not supported; LRT p 0.16, ρ −0.14) is kept and reported as the pilot.
+
+## Amendment D-046 (2026-12-04): H4/H5 without human ratings
+
+The human rating session (D-043/D-044) was closed without ratings. H4 and H5 are tested on the Claude ratings (D-030): H4 outcome = Claude functionality, H5 outcome = Claude calibrated novelty, on all T = 1.0 grid apps rated in Chrome (auto-precheck excluded), same predictors, model, direction, one-sided test and Holm slot as above, no ≥ 3-ratings rule (one rating per app). This is a labelled deviation: the outcomes are model judgements, and the exploratory versions of these tests had been seen before the change (see DECISIONS.md D-046). The human–Claude agreement analysis of D-043 is dropped.
