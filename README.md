@@ -2,6 +2,8 @@
 
 Entropy Trail is a basic-research study of how decisions emerge inside a language model while it builds something. A local model (Qwen3.5-9B, bf16, MLX) writes small single-file HTML apps, and for every generated token we record the entropy of the next-token distribution, the surprisal of the sampled token, varentropy, the top-1/top-2 margin and the top-20 candidates. We ask whether the way the probability landscape reshapes shows a pattern during construction, and whether entropy (or a related quantity) indicates that an output is useful or novel.
 
+**Follow-up:** [Lean Forks](https://github.com/batmanvane/lean-forks) asks the same question for Lean proofs, where a kernel decides.
+
 **Explorer:** try the apps and see every token coloured by entropy at **https://batmanvane.github.io/entropytrail/**
 
 Full design: [docs/superpowers/specs/2026-11-19-entropytrail-design.md](docs/superpowers/specs/2026-11-19-entropytrail-design.md)
@@ -121,7 +123,7 @@ Less sampling noise makes far more apps run, but the apps of a brief converge on
 
 ## Outlook: does entropy mark decisions when a checker cuts sharply?
 
-H3 failed on apps, whose outcome is a soft distance between screenshots. The next step tests the same question where the outcome is pass/fail: **machine-checked proofs in Lean 4**. A prover model writes whole proofs for miniF2F problems; at high-entropy and random positions we force alternative tokens and re-sample with the same token, and the Lean kernel decides whether each continuation still proves the theorem. A second arm continues greedily after the fork to isolate the token's own effect from later sampling noise. If entropy marks decisions there but not in apps, the result would be: uncertainty marks where it matters only when a strict checker exists. The plan is being prepared as a separate study; it will use a stronger local model than the 9B used here.
+H3 failed on apps, whose outcome is a soft distance between screenshots. The follow-up study **[Lean Forks](https://github.com/batmanvane/lean-forks)** tests the same question where the outcome is pass/fail: **machine-checked proofs in Lean 4**. A prover model (Goedel-Prover-V2-8B) writes whole proofs for miniF2F problems. Along each proof it estimates the chance that the proof can still be completed, locates the tokens where this chance jumps, and checks whether entropy marks them; then it hands the decisive line to the model as a hint and tests whether that helps more than the highest-entropy line or a random line of the same proof. It uses this repository's recorder as a library. If entropy marks decisions there but not in apps, the result would be: uncertainty marks where it matters only when a strict checker exists. Its README has a worked example in the style of the one above; the plan was frozen on 7 December 2026 and the main run is in progress.
 
 ## How to read it: a process on a tree, apps as its projection
 
